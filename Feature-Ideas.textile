@@ -10,6 +10,9 @@ http://www.codeproject.com/KB/vista/Vista_TaskDialog_Wrapper.aspx
 Update DockPanel Suite
 http://sourceforge.net/projects/dockpanelsuite/
 
+Overview page
+http://4sysops.com/wp-content/uploads/2007/10/vrd.png
+
 Ribbon?
 http://www.codeproject.com/KB/toolbars/WinFormsRibbon.aspx
 

@@ -3,3 +3,14 @@ http://blog.getpaint.net/2008/08/21/the-second-paintnet-v4-screenshot/
 
 Windows 7 Jump List
 http://blogs.msdn.com/coding4fun/archive/2009/12/09/9933039.aspx
+
+Use Task Dialogs where applicable
+http://www.codeproject.com/KB/vista/Vista_TaskDialog_Wrapper.aspx
+
+Update DockPanel Suite
+http://sourceforge.net/projects/dockpanelsuite/
+
+Ribbon?
+http://www.codeproject.com/KB/toolbars/WinFormsRibbon.aspx
+
+Find open source replacement for DotNetMagic

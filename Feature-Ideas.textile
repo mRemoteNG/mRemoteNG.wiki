@@ -16,6 +16,9 @@ http://4sysops.com/wp-content/uploads/2007/10/vrd.png
 MSI Installer
 http://wix.sourceforge.net/
 
+Support RealVNC Personal/Enterprise Edition security
+http://www.realvnc.com/products/personal/index.html#iss
+
 Ribbon?
 http://www.codeproject.com/KB/toolbars/WinFormsRibbon.aspx
 

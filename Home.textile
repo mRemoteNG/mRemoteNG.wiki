@@ -1,6 +1,6 @@
 Documentation for mRemoteNG will go here.
 
-*Requirements:*
+*System Requirements:*
 * Microsoft Windows 2000 SP4 or Higher
 * Microsoft Windows Installer 3.0 or Higher
 * Microsoft .NET Framework 2.0 or Higher

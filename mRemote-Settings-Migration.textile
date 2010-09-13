@@ -11,3 +11,5 @@ mRemoteNG does not automatically migrate settings from old (non-NG) versions of 
 ** C:\Users\[username]\AppData\Local\Felix_Deimel\mRemote
 * To this folder:
 ** C:\Users\[username]\AppData\Local\mRemoteNG
+
+If you keep both programs installed on your computer, changes within one program will not affect the other.

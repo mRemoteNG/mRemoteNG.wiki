@@ -19,7 +19,7 @@ http://wix.sourceforge.net/
 Support RealVNC Personal/Enterprise Edition security
 http://www.realvnc.com/products/personal/index.html#iss
 
-Ribbon?
-http://www.codeproject.com/KB/toolbars/WinFormsRibbon.aspx
+Ribbon? (Included with Visual Studio registration benefits)
+http://www.telerik.com/products/winforms/ribbonbar.aspx
 
 Find open source replacement for DotNetMagic

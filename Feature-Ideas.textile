@@ -1,2 +1,5 @@
 Better updating
 http://blog.getpaint.net/2008/08/21/the-second-paintnet-v4-screenshot/
+
+Windows 7 Jump List
+http://blogs.msdn.com/coding4fun/archive/2009/12/09/9933039.aspx

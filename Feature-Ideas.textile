@@ -7,19 +7,13 @@ http://blogs.msdn.com/coding4fun/archive/2009/12/09/9933039.aspx
 Use Task Dialogs where applicable
 http://www.codeproject.com/KB/vista/Vista_TaskDialog_Wrapper.aspx
 
-Update DockPanel Suite
-http://sourceforge.net/projects/dockpanelsuite/
-
 Overview page
 http://4sysops.com/wp-content/uploads/2007/10/vrd.png
 
 MSI Installer
-http://wix.sourceforge.net/
 
 Support RealVNC Personal/Enterprise Edition security
 http://www.realvnc.com/products/personal/index.html#iss
 
 Ribbon? (Included with Visual Studio registration benefits)
 http://www.telerik.com/products/winforms/ribbonbar.aspx
-
-Find open source replacement for DotNetMagic

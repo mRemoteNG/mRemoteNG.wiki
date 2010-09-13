@@ -1,3 +1,4 @@
 Documentation for mRemoteNG will go here.
 
-- "Citrix Online plug-in - web" from citrix.com is the download required to enable Citrix ICA functionality.
+*Tips:*
+* "Citrix Online plug-in - web" from citrix.com is the download required to enable Citrix ICA functionality.  You can "download it here":http://www.citrix.com/English/ss/downloads/details.asp?downloadId=1858087.

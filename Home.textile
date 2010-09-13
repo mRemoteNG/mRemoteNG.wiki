@@ -1,4 +1,12 @@
 Documentation for mRemoteNG will go here.
 
+*Requirements:*
+* Microsoft Windows 2000 SP4 or Higher
+* Microsoft Windows Installer 3.0 or Higher
+* Microsoft .NET Framework 2.0 or Higher
+* For Remote Desktop/Terminal Services (RDP):
+* * Windows XP SP2 or Higher
+* * Terminal Services Client 6.0
+
 *Tips:*
 * "Citrix Online plug-in - web" from citrix.com is the download required to enable Citrix ICA functionality.  You can "download it here":http://www.citrix.com/English/ss/downloads/details.asp?downloadId=1858087.

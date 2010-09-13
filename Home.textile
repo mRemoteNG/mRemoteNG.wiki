@@ -1,4 +1,4 @@
-mRemote is a full-featured, multi-tab remote connections manager.  mRemoteNG is the next generation of mRemote.
+mRemoteNG is the next generation of mRemote, a full-featured, multi-tab remote connections manager.
 
 It allows you to store all your remote connections in a simple yet powerful interface.
 

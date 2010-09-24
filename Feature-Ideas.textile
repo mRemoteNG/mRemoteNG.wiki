@@ -17,3 +17,5 @@ http://www.realvnc.com/products/personal/index.html#iss
 
 Ribbon? (Included with Visual Studio registration benefits)
 http://www.telerik.com/products/winforms/ribbonbar.aspx
+
+Connection Icons also displayed in the connection tree, Adding Icons should be possible

@@ -35,7 +35,7 @@
 
 * Download the [English text for the installer](http://github.com/rmcardle/mRemoteNG/raw/master/Installer/Language/english.nsi).
 * Rename the file to the name of your language.
-* Edit the file
+* Edit the file.
     * Change ${LANG_ENGLISH} to your language.
     * Translate the text inside the quotation marks.
 * Once you have completed the translation, [post the resx file you created to the forum](http://forum.mremoteng.org/viewforum.php?f=9) or [e-mail it to me](mailto:riley@mremoteng.org). Include your full name so that I can give you credit in CREDITS.TXT.

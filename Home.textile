@@ -1,3 +1,4 @@
 mRemoteNG Documentation
 
+* [[How to Help Translating mRemoteNG]]
 * [[mRemote Settings Migration]]

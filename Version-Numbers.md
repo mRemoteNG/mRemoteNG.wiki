@@ -4,4 +4,5 @@
 <tr><td>1.67.4165.29351</td><td>1.67 Release Candidate 3</td><td>2011-05-28</td></tr>
 <tr><td>1.67.4169.30996</td><td>1.67 Release Candidate 4</td><td>2011-06-01</td></tr>
 <tr><td>1.67.4173.21061</td><td>1.67 Release Candidate 5</td><td>2011-06-05</td></tr>
+<tr><td>1.67.4173.21061</td><td>1.67</td><td>2011-06-05</td></tr>
 </table>

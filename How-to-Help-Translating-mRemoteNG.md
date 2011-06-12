@@ -1,15 +1,15 @@
 ## Translate mRemoteNG
 
 * Download and install [Zeta Resource Editor](http://www.zeta-resource-editor.com/).
-* Download the latest [Resources.resx](http://github.com/rmcardle/mRemoteNG/raw/master/mRemoteV1/My%20Project/Resources.resx) (right-click and choose "Save target as" or "Save Link As") file from GitHub.
-* Check the [mRemoteNG repository on GitHub](http://github.com/rmcardle/mRemoteNG/tree/master/mRemoteV1/Language) to see if a translation has already been started for your language. If so, download it to the same folder as Resources.resx.
+* Download the latest [Language.resx](http://github.com/rmcardle/mRemoteNG/raw/master/mRemoteV1/Language/Language.resx) (right-click and choose "Save target as" or "Save Link As") file from GitHub.
+* Check the [mRemoteNG repository on GitHub](http://github.com/rmcardle/mRemoteNG/tree/master/mRemoteV1/Language) to see if a translation has already been started for your language. If so, download it to the same folder as Language.resx.
 * Open Zeta Resource Editor.
 * Click "Create new project" in the ribbon bar.
 * Name it "mRemoteNG".
 * Click "OK".
 * On the left side, in the Project files pane, right-click on "mRemoteNG".
 * Select "Add file group to project".
-* Browse for and open "Resources.resx".
+* Browse for and open "Language.resx".
 * Click "Close resource files" in the ribbon bar.
 * If you are starting a new translation:
     * On the left side, in the Project files pane, right-click on the file group that was created under "mRemoteNG".

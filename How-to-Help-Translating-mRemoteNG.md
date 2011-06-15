@@ -31,6 +31,28 @@
     * Save often by clicking "Save all files" in the ribbon bar.
 * Once you have completed the translation, [post the resx file you created to the forum](http://forum.mremoteng.org/viewforum.php?f=9) or [e-mail it to us](mailto:translations@mremoteng.org). Include your full name so that I can give you credit in CREDITS.TXT.
 
+## Test the Translation
+
+To compile the resx file yourself, you will need two programs from the Windows SDK, resgen.exe and al.exe.
+
+You can download the Windows SDK Installer here:
+
+http://www.microsoft.com/downloads/en/details.aspx?FamilyID=6B6C21D2-2006-4AFA-9702-529FA782D63B
+
+The option you will need to install is .NET Development\Tools. You don't need to install anything else.
+
+First, use resgen.exe to compile the .resx file into a .resources file (replace [XX] with the language code):
+
+     resgen.exe /compile Language.[XX].resx
+
+Then, use al.exe to compile the .resources file into a .dll file:
+
+     al.exe /out:mRemoteNG.resources.dll /culture:pl /embedresource:Language.[XX].resources
+
+Create a folder under your mRemoteNG installation named the same as the language code and put this .dll file in it.
+
+Finally, edit the SupportedUICultures section at the very bottom of mRemoteNG.exe.config. Add a comma and the language code to the end of the list. Save the .config file and open mRemoteNG.
+
 ## Translate the Installer
 
 * Download the [English text for the installer](http://github.com/rmcardle/mRemoteNG/raw/master/Installer/Language/english.nsi).

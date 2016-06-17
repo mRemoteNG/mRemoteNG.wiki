@@ -52,12 +52,3 @@ Then, use al.exe to compile the .resources file into a .dll file:
 Create a folder under your mRemoteNG installation named the same as the language code and put this .dll file in it.
 
 Finally, edit the SupportedUICultures section at the very bottom of mRemoteNG.exe.config. Add a comma and the language code to the end of the list. Save the .config file and open mRemoteNG.
-
-## Translate the Installer
-
-* Download the [English text for the installer](http://github.com/rmcardle/mRemoteNG/raw/master/Installer/Language/english.nsi).
-* Rename the file to the name of your language.
-* Edit the file.
-    * Change ${LANG_ENGLISH} to your language.
-    * Translate the text inside the quotation marks.
-* Once you have completed the translation, [post the resx file you created to the forum](http://forum.mremoteng.org/viewforum.php?f=9) or [e-mail it to us](mailto:translations@mremoteng.org). Include your full name so that I can give you credit in CREDITS.TXT.

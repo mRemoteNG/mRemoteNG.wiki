@@ -1,5 +1,5 @@
 - [Home](.)
-- User Manual
+- [User Manual](User Manual)
 - [Frequently Asked Questions (FAQ)](FAQ)
 - Development
  - [Development Environment](Development Environment)

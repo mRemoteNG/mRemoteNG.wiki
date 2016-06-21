@@ -1,6 +1,7 @@
 ## Useful Tools
 | Link | Comments |
 |------|----------|
+| [ReSharper](https://www.jetbrains.com/resharper/) | ReSharper is a productivity extension to Visual Studio that helps maintain and improve code |
 | [Windows 10 SDK](https://developer.microsoft.com/en-US/windows/downloads/windows-10-sdk) | Useful performance tools. |
 | [WiX Toolset](http://wixtoolset.org/releases/) | Toolset used to create the mRemoteNG installer. |
 

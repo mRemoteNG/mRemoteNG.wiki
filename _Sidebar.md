@@ -1,8 +1,6 @@
 - [Home](.)
 - User Manual
-- Known Issues
- - [ATI Tray Tools](ATI Tray Tools)
- - [mRemote Settings Migration](mRemote Settings Migration)
+- [Frequently Asked Questions (FAQ)](FAQ)
 - Development
  - [Development Environment](Development Environment)
  - [Development Resources](Development Resources)

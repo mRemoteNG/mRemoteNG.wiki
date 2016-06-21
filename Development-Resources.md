@@ -14,5 +14,12 @@
 | [Dive into Citrix ICA protocol – Part1](https://pawelserwan.wordpress.com/2014/09/24/dive-into-citrix-ica-protocol-part1/) | Good intro/overview of the ICA protocol |
 
 # Testing Methodologies
+| Link | Comments |
+|------|----------|
+| [Coded UI Tests (CUITs)](https://msdn.microsoft.com/en-us/library/dd286726.aspx) | Microsoft article on CUITs in Visual Studio 2015 |
 
 # Installer Documentation
+| Link | Comments |
+|------|----------|
+| [Windows Installer Guide](https://msdn.microsoft.com/en-us/library/aa372845%28v=vs.85%29.aspx) | Microsoft documentation on the Windows installer |
+| [WiX Tutorial](https://www.firegiant.com/wix/tutorial/) | Tutorial on using WiX to create Windows installer files |

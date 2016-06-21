@@ -1,10 +1,10 @@
-# Useful Tools
+## Useful Tools
 | Link | Comments |
 |------|----------|
 | [Windows 10 SDK](https://developer.microsoft.com/en-US/windows/downloads/windows-10-sdk) | Useful performance tools. |
 | [WiX Toolset](http://wixtoolset.org/releases/) | Toolset used to create the mRemoteNG installer. |
 
-# External Libraries
+## External Libraries
 | Link | Comments |
 |------|----------|
 | [Microsoft Remote Desktop Services](https://msdn.microsoft.com/en-us/library/windows/desktop/bb892075%28v=vs.85%29.aspx) | General info |
@@ -13,12 +13,12 @@
 | [Mozilla Gecko](https://developer.mozilla.org/en-US/docs/Mozilla/Gecko) | Documentation on the Gecko web rendering engine |
 | [Dive into Citrix ICA protocol – Part1](https://pawelserwan.wordpress.com/2014/09/24/dive-into-citrix-ica-protocol-part1/) | Good intro/overview of the ICA protocol |
 
-# Testing Methodologies
+## Testing Methodologies
 | Link | Comments |
 |------|----------|
 | [Coded UI Tests (CUITs)](https://msdn.microsoft.com/en-us/library/dd286726.aspx) | Microsoft article on CUITs in Visual Studio 2015 |
 
-# Installer Documentation
+## Installer Documentation
 | Link | Comments |
 |------|----------|
 | [Windows Installer Guide](https://msdn.microsoft.com/en-us/library/aa372845%28v=vs.85%29.aspx) | Microsoft documentation on the Windows installer |

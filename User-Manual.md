@@ -5,10 +5,13 @@
 - Getting started
  - [Prerequisites](Prerequisites)
  - [Installation](Installation)
- - [Configuration](Configuration)
    - [Migrating Settings from mRemote](Migrating Settings from mRemote)
- - [SQL Configuration](SQL Configuration)
+ - [Creating Connections](Creating Connections)
+ - [Opening and Closing Connections](Opening and Closing Connections)
+ - [Folders and Inheritance](Folders and Inheritance)
  - [Command-Line Switches](Command-Line Switches)
+- Configuring a Connection Database
+ - [SQL Configuration](SQL Configuration)
 - User Interface
  - [Main Menu](Main Menu)
  - [Connections](Connections)

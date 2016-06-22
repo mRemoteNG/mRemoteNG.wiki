@@ -1,7 +1,7 @@
 - [Home](.)
 - [User Manual](User Manual)
 - [Frequently Asked Questions (FAQ)](FAQ)
-- Development
+- [Development](Development)
  - [Development Environment](Development Environment)
  - [Development Resources](Development Resources)
  - [Git Workflow](Git Workflow)

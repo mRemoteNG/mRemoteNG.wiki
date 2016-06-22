@@ -13,13 +13,13 @@ Supporting document: <http://nvie.com/posts/a-successful-git-branching-model/>
 ## Master Branch
 The master branch (origin/master) represents production-ready code. Each commit in master represents a stable version of the application that has been released to the public.
 
-Committing code directly to the master branch is not allowed.
+_Committing code directly to the master branch is not allowed._
 
 
 ## Develop Branch
 The develop branch represents the most recent stable development changes. Bugs will inevitably creep into this branch, however the expectation is that the develop branch will always be build-able and run-able. Major issues with new features or improvements should be caught in the feature branches before being merged to develop.
 
-Committing code directly to the develop branch is acceptable for very small and very low-risk changes.
+_Committing code directly to the develop branch is acceptable for very small and very low-risk changes._
 
 
 ## Feature Branches
@@ -44,4 +44,5 @@ Release branches are used to segregate versions of the code that will soon be re
    - `release-1_73`
     - `release-2_0`
 
+_Note: Our Jenkins instance cannot handle Git folders. Please do not name release branches `release/vX.XX`_
 

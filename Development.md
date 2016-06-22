@@ -4,6 +4,7 @@ If you are new to the project, please take the time to go through the following 
 
 - [Development Environment](Development Environment)
 - [Git Workflow](Git Workflow)
+- [Code Testing](Code Testing)
 - [Pull Requests](Pull Requests)
 
 

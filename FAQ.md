@@ -1,5 +1,10 @@
 This page is meant to be a collection of common questions and odd quirks that you may experience when using mRemoteNG.
 
+If your question is not covered here, you can also check the following places:
+
+- [mRemoteNG Support Forum](http://forum.mremoteng.org/viewforum.php?f=3)
+- [ServerFault](http://serverfault.com/search?q=mremoteng)
+
 
 ***
 #### I can't open more than X number of RDP sessions. New sessions fail with error code 3334

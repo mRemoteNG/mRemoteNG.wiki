@@ -3,8 +3,9 @@
 - [Frequently Asked Questions (FAQ)](FAQ)
 - [Development](Development)
  - [Development Environment](Development Environment)
- - [Development Resources](Development Resources)
  - [Git Workflow](Git Workflow)
+ - [Pull Requests](Pull Requests)
+ - [Development Resources](Development Resources)
  - [Setting up Jenkins build agents](Setting up Jenkins build agents)
 - How to Contribute
  - [How to Help Translating mRemoteNG](How to Help Translating mRemoteNG)

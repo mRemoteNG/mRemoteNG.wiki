@@ -4,6 +4,7 @@
 - [Development](Development)
  - [Development Environment](Development Environment)
  - [Git Workflow](Git Workflow)
+ - [Code Testing](Code Testing)
  - [Pull Requests](Pull Requests)
  - [Development Resources](Development Resources)
  - [Setting up Jenkins build agents](Setting up Jenkins build agents)

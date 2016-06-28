@@ -1,4 +1,5 @@
 - [Home](.)
+- [Installing](Installing)
 - [User Manual](User Manual)
 - [Frequently Asked Questions (FAQ)](FAQ)
 - [Development](Development)

@@ -1,4 +1,5 @@
 - [Home](.)
+- [Prerequisites](Prerequisites)
 - [Installing](Installing)
 - [User Manual](User Manual)
 - [Frequently Asked Questions (FAQ)](FAQ)

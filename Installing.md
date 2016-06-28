@@ -4,5 +4,5 @@ The mRemoteNG installer is built with the Windows Installer XML framework and is
 
 | Property | Accepted Values | Description |
 |----------|-----------------|-------------|
-| `IGNOREPREREQUISITES` | 0 (off), 1 (on) | When the `IGNOREPREREQUISITES` property is set to 1, the installer will not be halted if any prerequisite check is not met. You must still run the installer as Admin - this flag will not remove that requirement. |
+| `IGNOREPREREQUISITES` | 0<br>1 | When the `IGNOREPREREQUISITES` property is set to 1, the installer will not be halted if any prerequisite check is not met. You must still run the installer as Admin - this flag will not remove that requirement. |
 

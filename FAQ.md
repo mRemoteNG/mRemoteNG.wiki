@@ -22,3 +22,18 @@ If your question is not covered here, you can also check the following places:
 > mRemoteNG is not compatible with ATI Tray Tools. We are aware of the issue and hope to have it fixed in a future version. We recommend that you disable or uninstall ATI Tray Tools while using mRemoteNG.
 
 ***
+
+#### mRemoteNG crashes with the error "Class not registered" when trying to connect using RDP
+
+> If you are running mRemoteNG on Windows 7 or Server 2008:
+> - You may be missing one or more required windows updates (see the page on [Prerequisites]).
+> - A common issue is that [KB2574819](https://support.microsoft.com/en-us/kb/2574819) is either missing or has been installed after [KB2592687](https://support.microsoft.com/en-us/kb/2592687). They must be installed in the correct order. If you do not have [KB2574819](https://support.microsoft.com/en-us/kb/2574819), follow these instructions:
+>   - Uninstall [KB2592687](https://support.microsoft.com/en-us/kb/2592687)
+>   - Install [KB2574819](https://support.microsoft.com/en-us/kb/2574819)
+>   - (Re)Install [KB2592687](https://support.microsoft.com/en-us/kb/2592687)
+>   - Reboot your machine
+
+> If you are running mRemoteNG on Windows 8/10 or Server 2012+:
+> - Try to repair the mRemoteNG installation using the installer or uninstall/reinstall. Receiving this error on these OS's is just an install fluke (or you've fiddled with your registry).
+
+***

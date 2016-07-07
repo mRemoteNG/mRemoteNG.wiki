@@ -1,7 +1,7 @@
 ## Supported Operating Systems
 
-- [Windows 7 SP1](https://en.wikipedia.org/wiki/Windows_7) + KB2592687 or KB2923545
-- [Windows Server 2008 R2](https://en.wikipedia.org/wiki/Windows_Server_2008_R2) + KB2592687 or KB2923545
+- [Windows 7 SP1](https://en.wikipedia.org/wiki/Windows_7) + [KB2592687](https://support.microsoft.com/en-us/kb/2592687) or KB2923545
+- [Windows Server 2008 R2](https://en.wikipedia.org/wiki/Windows_Server_2008_R2) + [KB2592687](https://support.microsoft.com/en-us/kb/2592687) or KB2923545
 - [Windows 8.1](https://en.wikipedia.org/wiki/Windows_8.1)
 - [Windows Server 2012](https://en.wikipedia.org/wiki/Windows_Server_2012)
 - [Windows Server 2012 R2](https://en.wikipedia.org/wiki/Windows_Server_2012_R2)
@@ -13,9 +13,25 @@
 - [Microsoft .NET Framework 4.0](https://www.microsoft.com/en-us/download/details.aspx?id=17851)
 - Microsoft Terminal Services Client 8.0 or later.
  - Needed if you use RDP. mstscax.dll and/or msrdp.ocx must be registered.
- - Included with newer Windows versions. KB2592687 or KB2923545 is required for Windows 7/Windows Server 2008 R2
+ - Included with newer Windows versions. [KB2592687](https://support.microsoft.com/en-us/kb/2592687) or KB2923545 is required for Windows 7/Windows Server 2008 R2
 - [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
  - Needed if you use Telnet, SSH, Rlogin or RAW. Included in all packages.
  - An approprite and integrated version is included with mRemoteNG.
 - [Citrix ICA Client](https://www.citrix.com/downloads/citrix-receiver.html)
  - Needed if you use ICA. wfica.ocx must be registered.
+
+## Full list of required Windows updates for Windows 7 / Server 2008 clients
+
+The following updates **must be present** on any Windows 7 or Server 2008 client that will be running mRemoteNG. (They must have been installed in the order provided below):
+- [KB2574819 - _An update is available that adds support for DTLS in Windows 7 SP1 and Windows Server 2008 R2 SP1_ ](https://support.microsoft.com/en-us/kb/2574819)
+- [KB2592687 - _Remote Desktop Protocol (RDP) 8.0 update for Windows 7 and Windows Server 2008 R2 _](https://support.microsoft.com/en-us/kb/2592687)
+
+The following are suggested (but not required) for Windows 7 / Server 2008 clients:
+- [KB2857650 - _Update that improves the RemoteApp and Desktop Connections features is available for Windows 7_](https://support.microsoft.com/en-us/kb/2857650)
+- [KB2830477 - _Update for RemoteApp and Desktop Connections feature is available for Windows_](https://support.microsoft.com/en-us/kb/2830477)
+- [KB2913751 - _Smart card redirection in remote sessions fails in a Windows 7 SP1-based RDP 8.1 client_](https://support.microsoft.com/en-us/kb/2913751)
+- [KB2923545 - _Update for RDP 8.1 is available for Windows 7 SP1_](https://support.microsoft.com/en-us/kb/2923545)
+- [KB2965788 - _MS14-030: Description of the security update for Remote Desktop Security Release for Windows: June 10, 2014_](https://support.microsoft.com/en-us/kb/2965788)
+- [KB2985461 - _Error 0x800401f0 when you update RemoteApp and Desktop Connections feeds in Windows 7 or Windows Server 2008 R2_](https://support.microsoft.com/en-us/kb/2985461)
+- [KB2984972 - _Update for RDC 7.1 to support restricted administration logons on Windows 7 and Windows Server 2008 R2_](https://support.microsoft.com/en-us/kb/2984972)
+- [KB2984976 - _RDP 8.0 update for restricted administration on Windows 7 or Windows Server 2008 R2_](https://support.microsoft.com/en-us/kb/2984976)

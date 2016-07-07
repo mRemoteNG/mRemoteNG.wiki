@@ -1,7 +1,7 @@
 ## Supported Operating Systems
 
-- [Windows 7 SP1](https://en.wikipedia.org/wiki/Windows_7) + [KB2592687](https://support.microsoft.com/en-us/kb/2592687) or [KB2923545](https://support.microsoft.com/en-us/kb/2923545)
-- [Windows Server 2008 R2](https://en.wikipedia.org/wiki/Windows_Server_2008_R2) + [KB2592687](https://support.microsoft.com/en-us/kb/2592687) or [KB2923545](https://support.microsoft.com/en-us/kb/2923545)
+- [Windows 7 SP1](https://en.wikipedia.org/wiki/Windows_7) ([with required updates, see below](#full-list-of-required-windows-updates-for-windows-7--server-2008-clients))
+- [Windows Server 2008 R2](https://en.wikipedia.org/wiki/Windows_Server_2008_R2) ([with required updates, see below](#full-list-of-required-windows-updates-for-windows-7--server-2008-clients))
 - [Windows 8.1](https://en.wikipedia.org/wiki/Windows_8.1)
 - [Windows Server 2012](https://en.wikipedia.org/wiki/Windows_Server_2012)
 - [Windows Server 2012 R2](https://en.wikipedia.org/wiki/Windows_Server_2012_R2)
@@ -24,7 +24,7 @@
 
 The following updates **must be present** on any Windows 7 or Server 2008 client that will be running mRemoteNG. (They must have been installed in the order provided below):
 - [KB2574819 - _An update is available that adds support for DTLS in Windows 7 SP1 and Windows Server 2008 R2 SP1_ ](https://support.microsoft.com/en-us/kb/2574819)
-- [KB2592687 - _Remote Desktop Protocol (RDP) 8.0 update for Windows 7 and Windows Server 2008 R2 _](https://support.microsoft.com/en-us/kb/2592687)
+- [KB2592687 - _Remote Desktop Protocol (RDP) 8.0 update for Windows 7 and Windows Server 2008 R2_](https://support.microsoft.com/en-us/kb/2592687)
 
 The following are suggested (but not required) for Windows 7 / Server 2008 clients:
 - [KB2857650 - _Update that improves the RemoteApp and Desktop Connections features is available for Windows 7_](https://support.microsoft.com/en-us/kb/2857650)

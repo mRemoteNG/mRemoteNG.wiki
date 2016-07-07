@@ -26,7 +26,7 @@ If your question is not covered here, you can also check the following places:
 #### mRemoteNG crashes with the error "Class not registered" when trying to connect using RDP
 
 > If you are running mRemoteNG on Windows 7 or Server 2008:
-> - You may be missing one or more required windows updates (see the page on [Prerequisites]).
+> - You may be missing one or more required windows updates (see the page on [Prerequisites](Prerequisites)).
 > - A common issue is that [KB2574819](https://support.microsoft.com/en-us/kb/2574819) is either missing or has been installed after [KB2592687](https://support.microsoft.com/en-us/kb/2592687). They must be installed in the correct order. If you do not have [KB2574819](https://support.microsoft.com/en-us/kb/2574819), follow these instructions:
 >   - Uninstall [KB2592687](https://support.microsoft.com/en-us/kb/2592687)
 >   - Install [KB2574819](https://support.microsoft.com/en-us/kb/2574819)

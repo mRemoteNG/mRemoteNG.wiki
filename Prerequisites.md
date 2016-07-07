@@ -1,7 +1,7 @@
 ## Supported Operating Systems
 
-- [Windows 7 SP1](https://en.wikipedia.org/wiki/Windows_7) ([with required updates, see below](#full-list-of-required-windows-updates-for-windows-7--server-2008-clients))
-- [Windows Server 2008 R2](https://en.wikipedia.org/wiki/Windows_Server_2008_R2) ([with required updates, see below](#full-list-of-required-windows-updates-for-windows-7--server-2008-clients))
+- [Windows 7 SP1](https://en.wikipedia.org/wiki/Windows_7) (with required updates, [see below](#full-list-of-required-windows-updates-for-windows-7--server-2008-clients))
+- [Windows Server 2008 R2](https://en.wikipedia.org/wiki/Windows_Server_2008_R2) (with required updates, [see below](#full-list-of-required-windows-updates-for-windows-7--server-2008-clients))
 - [Windows 8.1](https://en.wikipedia.org/wiki/Windows_8.1)
 - [Windows Server 2012](https://en.wikipedia.org/wiki/Windows_Server_2012)
 - [Windows Server 2012 R2](https://en.wikipedia.org/wiki/Windows_Server_2012_R2)

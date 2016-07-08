@@ -24,6 +24,7 @@ If your question is not covered here, you can also check the following places:
 ***
 
 #### mRemoteNG crashes with the error "Class not registered" when trying to connect using RDP
+> You may also see a message like "System.Runtime.InteropServices.COMException (0x80040154)"
 
 > If you are running mRemoteNG on Windows 7 or Server 2008:
 > - You may be missing one or more required windows updates (see the page on [Prerequisites](Prerequisites)).

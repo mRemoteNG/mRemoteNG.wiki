@@ -1,5 +1,26 @@
-mRemoteNG Documentation
+Hello, and welcome to the mRemoteNG wiki!
 
-* [[How to Help Translating mRemoteNG]]
-* [[mRemote Settings Migration]]
-* [[Version Numbers]]
+
+## mRemoteNG Documentation
+
+* [[Prerequisites]]
+* [[Installing]]
+* [[User Manual]]
+
+## Support
+
+* [Frequently Asked Questions (FAQ)](FAQ)
+* [[Report a Bug]]
+* [[Request a Feature or Improvement]]
+
+## How to Contribute
+
+* [Become a developer!](Development)
+* [Translate mRemoteNG to a new language](How to Help Translating mRemoteNG)
+* [Donate](http://www.mremoteng.org/contribute)
+
+## Contact Us!
+
+* [Chat](https://gitter.im/mRemoteNG/PublicChat)
+* [mRemoteNG Forums](http://forum.mremoteng.org/index.php)
+* [Email](mailto:support@mremoteng.org)

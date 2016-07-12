@@ -38,3 +38,11 @@ If your question is not covered here, you can also check the following places:
 > - Try to repair the mRemoteNG installation using the installer or uninstall/reinstall. Receiving this error on these OS's is just an install fluke (or you've fiddled with your registry).
 
 ***
+
+#### VNC connections fail with the error "The server is using an unsupported version of the RFB protocol. The server is using version 4.1 but only version 3.x is supported."
+
+> RFB version 4.0 and higher is a proprietary version owned by [RealVNC Limited](https://www.realvnc.com). Building support for newer versions will likely result in licensing fees. Therefore, it is unlikely that mRemoteNG will have support for version 4.0+ anytime soon.
+
+> Unfortunately, the only way around this limitation is to use an open source implementation of VNC **server** such as [TightVNC](http://tightvnc.com/) or [UltraVNC](http://www.uvnc.com/)
+
+***

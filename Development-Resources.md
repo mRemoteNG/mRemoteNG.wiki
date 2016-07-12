@@ -12,6 +12,7 @@
 | [Remote Desktop ActiveX control interfaces](https://msdn.microsoft.com/en-us/library/aa383022(VS.85).aspx) | Relates to AxMSTSCLib.dll |
 | [About the .Net web browser](https://msdn.microsoft.com/en-us/library/aa741313(v=vs.85).aspx) | Relates to ShDocVw.dll and ActiveX components |
 | [Mozilla Gecko](https://developer.mozilla.org/en-US/docs/Mozilla/Gecko) | Documentation on the Gecko web rendering engine |
+| [GeckoFx](https://bitbucket.org/geckofx/geckofx/wiki/Home) | Documentation on the GeckoFx Library used to provide the Gecko rendering engine |
 | [Dive into Citrix ICA protocol – Part1](https://pawelserwan.wordpress.com/2014/09/24/dive-into-citrix-ica-protocol-part1/) | Good intro/overview of the ICA protocol |
 
 ## Testing Methodologies

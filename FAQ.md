@@ -16,6 +16,14 @@ If your question is not covered here, you can also check the following places:
 > - Consider removing KB2830477 if you have it installed. This seems to increase the likelyhood of getting 3334 error codes.
 
 ***
+#### RDP connections fail with error code 264
+
+> This issue is often caused by trying to retrieve session information.
+
+> Try doing the following:
+- Disable "Automatically get session information" (Tools -> Options -> Advanced)
+
+***
 
 #### ATI Tray Tools
 

@@ -1,4 +1,4 @@
-This page is meant to be a collection of common questions and odd quirks that you may experience when using mRemoteNG.
+This page is meant to be a collection of common questions, odd quirks, and known issues that you may experience when using mRemoteNG.
 
 If your question is not covered here, you can also check the following places:
 
@@ -54,3 +54,18 @@ If your question is not covered here, you can also check the following places:
 > Unfortunately, the only way around this limitation is to use an open source implementation of VNC **server** such as [TightVNC](http://tightvnc.com/) or [UltraVNC](http://www.uvnc.com/)
 
 ***
+
+#### Cannot click some UI elements in an RDP connection window.
+> It may seem like some elements are not clickable along the top and left sides of your RDP connection window. More information can be found in issue [#210](https://github.com/mRemoteNG/mRemoteNG/issues/210)
+
+> This is likely due to non-standard (>100%) DPI scaling on your local machine.
+
+> To turn this off:
+
+> **On Windows 7 / 8**
+- Start menu -> Control Panel -> Display
+- Ensure the option `Smaller - 100% (default)` is selected
+
+> **On Windows 10**
+- Start menu -> Settings -> Display
+- Ensure the slider under `Change the size of text, apps, and other items` is all the way to the left (at 100%)

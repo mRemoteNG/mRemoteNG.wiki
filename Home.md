@@ -6,6 +6,7 @@ Hello, and welcome to the mRemoteNG wiki!
 * [[Prerequisites]]
 * [[Installing]]
 * [[User Manual]]
+* [[Common External Tool Configurations]]
 
 ## Support
 

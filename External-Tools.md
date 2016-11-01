@@ -11,6 +11,8 @@ In mRemoteNG, you can launch applications and tell them what to do with the use 
 The external tools configuration is stored in %APPDATA%\mRemoteNG\extApps.xml
 
 
+You can find some common external tool configurations [here](Common External Tool Configurations).
+
 ## Variables
 
 Variables and arguments can be used to tell the external tool what to do.

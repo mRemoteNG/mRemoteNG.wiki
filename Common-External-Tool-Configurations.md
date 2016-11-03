@@ -52,7 +52,7 @@ The following is a list of external tool configurations that users have had succ
 ### [Internet Explorer](http://microsoft.com/ie)
 > Description
 
->- **Filename:** `rough path here`
+>- **Filename:** `C:\Program Files\Internet Explorer\iexplore.exe`
 - **Arguments:** `%Hostname%`
 - **Can integrate:** Unknown
 

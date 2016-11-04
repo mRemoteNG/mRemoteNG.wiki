@@ -69,3 +69,12 @@ If your question is not covered here, you can also check the following places:
 > **On Windows 10**
 - Start menu -> Settings -> Display
 - Ensure the slider under `Change the size of text, apps, and other items` is all the way to the left (at 100%)
+
+***
+
+#### SSH login fails when password contains extended ASCII characters
+> Initial login to SSH (or WinSCP) fails when the password contains extended ASCII characters (such as: €šœ£ÁØë). Typing the password into the SSH session directly works.
+
+> Investigation suggests that there is an issue in character encoding when mRemoteNG passes the value to the cmd line, which then invokes PuTTY. This was investigated in issue [#186](https://github.com/mRemoteNG/mRemoteNG/issues/186)
+
+> The only resolution for this issue is to not use extended ASCII characters in passwords that will be sent to PuTTY or similar tools.

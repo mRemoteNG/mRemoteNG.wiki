@@ -1,16 +1,17 @@
 - [Home](.)
-- [Prerequisites](Prerequisites)
-- [Installing](Installing)
-- [User Manual](User Manual)
+- [[Prerequisites]]
+- [[Installing]]
+- [[User Manual]]
 - [Frequently Asked Questions (FAQ)](FAQ)
-- [Development](Development)
- - [Development Environment](Development Environment)
- - [Git Workflow](Git Workflow)
- - [Code Testing](Code Testing)
- - [Pull Requests](Pull Requests)
- - [Development Resources](Development Resources)
- - [Setting up Jenkins build agents](Setting up Jenkins build agents)
+- [[Troubleshooting and Logging]]
+- [[Development]]
+ - [[Development Environment]]
+ - [[Git Workflow]]
+ - [[Code Testing]]
+ - [[Pull Requests]]
+ - [[Development Resources]]
+ - [[Setting up Jenkins build agents]]
 - How to Contribute
- - [How to Help Translating mRemoteNG](How to Help Translating mRemoteNG)
-- [Report a Bug](Report a Bug)
-- [Request a Feature or Improvement](Request a Feature or Improvement)
+ - [[How to Help Translating mRemoteNG]]
+- [[Report a Bug]]
+- [[Request a Feature or Improvement]]

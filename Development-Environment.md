@@ -4,8 +4,11 @@ This guide will direct you in setting up your development environment.
 ## Prerequisites
 - Windows 7 + SP1 or higher
 - If you are running Windows 7, you will also need [KB2592687](https://support.microsoft.com/en-us/kb/2592687)
- - To verify that you have the required update, you can run the following command in PowerShell:  
-`gwmi win32_quickfixengineering | ?{($_.HotFixID -eq "KB2592687")}`
+ - To verify that you have the required update, you can run the following command in PowerShell:
+
+   ```powershell
+   Get-HotFix -Id KB2592687
+   ```
 
 ## Steps
 1. Install [Visual Studio 2015 Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx) with the following additional features:

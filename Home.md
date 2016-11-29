@@ -11,6 +11,7 @@ Hello, and welcome to the mRemoteNG wiki!
 ## Support
 
 * [Frequently Asked Questions (FAQ)](FAQ)
+* [[User settings file]]
 * [[Troubleshooting and Logging]]
 * [[Report a Bug]]
 * [[Request a Feature or Improvement]]

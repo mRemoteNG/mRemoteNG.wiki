@@ -4,6 +4,7 @@
 - [[User Manual]]
 - [Frequently Asked Questions (FAQ)](FAQ)
 - [[Troubleshooting and Logging]]
+- [[User settings file]]
 - [[Development]]
  - [[Development Environment]]
  - [[Git Workflow]]

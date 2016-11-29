@@ -22,6 +22,15 @@ You can specify these properties by running the installer from the cmd line in t
 `msiexec /i C:\Path\To\mRemoteNG-Installer.msi /qn IGNOREPREREQUISITES=1`
 
 
+## Registry entries
+The mRemoteNG installer will save some data in the registry to aid the installer package. All registry entries are made in the following key location based on OS architecture:
+
+| Arch | Registry Key |
+|------|--------------|
+| x86 | HKLM\Software\mRemoteNG |
+| x64 | HKLM\Wow6432Node\mRemoteNG |
+
+
 ## Troubleshooting Your Installation
 
 If you find that the installer is not working as expected, there are several things you can do to troubleshoot it.

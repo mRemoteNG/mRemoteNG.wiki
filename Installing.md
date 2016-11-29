@@ -9,7 +9,7 @@ You can specify these properties by running the installer from the cmd line in t
 
 | Property | Accepted Values | Description |
 |----------|-----------------|-------------|
-| `INSTALLDIR` | Any valid folder path | This allows you to set the installation directory from the command line. For paths that contain spaces, enclose the path in double quotes (""). Introduced in version 1.75 beta 2. |
+| `INSTALLDIR` | Any valid folder path | This allows you to set the installation directory from the command line. For paths that contain spaces, enclose the path in double quotes (""). This overrides any value found in the registry. Introduced in version 1.75 beta 2. |
 | `IGNOREPREREQUISITES` | 0<br>1 | When the `IGNOREPREREQUISITES` property is set to 1, the installer will not be halted if any prerequisite check is not met. You must still run the installer as Admin - this flag will not remove that requirement. |
 
 

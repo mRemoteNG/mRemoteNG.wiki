@@ -13,10 +13,19 @@ You can specify these properties by running the installer from the cmd line in t
 | `IGNOREPREREQUISITES` | 0<br>1 | When the `IGNOREPREREQUISITES` property is set to 1, the installer will not be halted if any prerequisite check is not met. You must still run the installer as Admin - this flag will not remove that requirement. |
 
 
+## Examples
+
+#### Install to a custom folder
+`msiexec /i C:\Path\To\mRemoteNG-Installer.msi INSTALLDIR="D:\Work Apps\mRemoteNG"`
+
+#### Ignore prerequisites during a silent install
+`msiexec /i C:\Path\To\mRemoteNG-Installer.msi /qn IGNOREPREREQUISITES=1`
+
+
 ## Troubleshooting Your Installation
 
 If you find that the installer is not working as expected, there are several things you can do to troubleshoot it.
 
 - Turn on verbose logging by using the `/lv* <log path>` argument at the command line.
 Example:
-`msiexec /i C:\Path\To\mRemoteNG-Installer.msi /lv* C:\mremoteng_install.log`
+`msiexec /i C:\Path\To\mRemoteNG-Installer.msi /l*v C:\mremoteng_install.log`

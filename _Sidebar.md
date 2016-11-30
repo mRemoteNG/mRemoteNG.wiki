@@ -13,6 +13,7 @@
  - [[Development Resources]]
  - [[Setting up Jenkins build agents]]
 - How to Contribute
+ - [Read our contribution guidelines](https://github.com/mRemoteNG/mRemoteNG/blob/develop/.github/CONTRIBUTING.md)
  - [[How to Help Translating mRemoteNG]]
 - [[Report a Bug]]
 - [[Request a Feature or Improvement]]

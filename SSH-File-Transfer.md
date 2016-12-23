@@ -1,5 +1,3 @@
-# SSH File Transfer
-
 ## An Introduction
 
 SSH File Transfer functionality allows you to securely transfer files to a remote host over an encrypted tunnel using either [SFTP](https://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol) or [SCP](https://en.wikipedia.org/wiki/Secure_copy).

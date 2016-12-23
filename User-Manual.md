@@ -13,5 +13,6 @@
 - Configuring a Connection Database
  - [[SQL Configuration]]
 - User Interface
+ - [[SSH File Transfer]]
  - [[External Tools]]
 

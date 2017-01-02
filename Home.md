@@ -26,5 +26,6 @@ Hello, and welcome to the mRemoteNG wiki!
 ## Contact Us!
 
 * [Chat](https://gitter.im/mRemoteNG/PublicChat)
-* [mRemoteNG Forums](http://forum.mremoteng.org/index.php)
+* [Reddit](https://reddit.com/r/mremoteng)
+* [mRemoteNG Forums (deprecated)](http://forum.mremoteng.org/index.php)
 * [Email](mailto:support@mremoteng.org)

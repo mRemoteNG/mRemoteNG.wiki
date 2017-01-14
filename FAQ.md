@@ -5,9 +5,19 @@ If your question is not covered here, you can also check the following places:
 - [mRemoteNG Support Forum](http://forum.mremoteng.org/viewforum.php?f=3)
 - [ServerFault](http://serverfault.com/search?q=mremoteng)
 
+**Table of Contents**
+
+1. [I can't open more than X number of RDP sessions. New sessions fail with error code 3334](#error3334)
+1. [RDP connections fail with error code 264](#)
+1. [ATI Tray Tools](#atitraytools)
+1. [mRemoteNG crashes with the error "Class not registered" when trying to connect using RDP](#classnotreg)
+1. [VNC connections fail with the error "The server is using an unsupported version of the RFB protocol. The server is using version 4.1 but only version 3.x is supported."](#rfbversionnotsupported)
+1. [Cannot click some UI elements in an RDP connection window](#cantclickui)
+1. [SSH login fails when password contains extended ASCII characters](#sshextendedascii)
+
 
 ***
-#### I can't open more than X number of RDP sessions. New sessions fail with error code 3334
+#### I can't open more than X number of RDP sessions. New sessions fail with error code 3334 <a name="error3334" />
 
 > The issue here is likely the amount of resources available to the RDP component to open the connection. This was alleviated in [MR-714](https://mremoteng.atlassian.net/browse/MR-714) and [MR-864](https://mremoteng.atlassian.net/browse/MR-864).
 
@@ -16,7 +26,7 @@ If your question is not covered here, you can also check the following places:
 > - Consider removing KB2830477 if you have it installed. This seems to increase the likelyhood of getting 3334 error codes.
 
 ***
-#### RDP connections fail with error code 264
+#### RDP connections fail with error code 264 <a name="error264" />
 
 > This issue is often caused by trying to retrieve session information.
 
@@ -25,13 +35,13 @@ If your question is not covered here, you can also check the following places:
 
 ***
 
-#### ATI Tray Tools
+#### ATI Tray Tools <a name="atitraytools" />
 
 > mRemoteNG is not compatible with ATI Tray Tools. We are aware of the issue and hope to have it fixed in a future version. We recommend that you disable or uninstall ATI Tray Tools while using mRemoteNG.
 
 ***
 
-#### mRemoteNG crashes with the error "Class not registered" when trying to connect using RDP
+#### mRemoteNG crashes with the error "Class not registered" when trying to connect using RDP <a name="classnotreg" />
 > You may also see a message like "System.Runtime.InteropServices.COMException (0x80040154)"
 
 > If you are running mRemoteNG on Windows 7 or Server 2008:
@@ -47,7 +57,7 @@ If your question is not covered here, you can also check the following places:
 
 ***
 
-#### VNC connections fail with the error "The server is using an unsupported version of the RFB protocol. The server is using version 4.1 but only version 3.x is supported."
+#### VNC connections fail with the error "The server is using an unsupported version of the RFB protocol. The server is using version 4.1 but only version 3.x is supported." <a name="rfbversionnotsupported" />
 
 > RFB version 4.0 and higher is a proprietary version owned by [RealVNC Limited](https://www.realvnc.com). Building support for newer versions will likely result in licensing fees. Therefore, it is unlikely that mRemoteNG will have support for version 4.0+ anytime soon.
 
@@ -55,7 +65,7 @@ If your question is not covered here, you can also check the following places:
 
 ***
 
-#### Cannot click some UI elements in an RDP connection window.
+#### Cannot click some UI elements in an RDP connection window. <a name="cantclickui" />
 > It may seem like some elements are not clickable along the top and left sides of your RDP connection window. More information can be found in issue [#210](https://github.com/mRemoteNG/mRemoteNG/issues/210)
 
 > This is likely due to non-standard (>100%) DPI scaling on your local machine.
@@ -72,7 +82,7 @@ If your question is not covered here, you can also check the following places:
 
 ***
 
-#### SSH login fails when password contains extended ASCII characters
+#### SSH login fails when password contains extended ASCII characters <a name="sshextendedascii" />
 > Initial login to SSH (or WinSCP) fails when the password contains extended ASCII characters (such as: €šœ£ÁØë). Typing the password into the SSH session directly works.
 
 > Investigation suggests that there is an issue in character encoding when mRemoteNG passes the value to the cmd line, which then invokes PuTTY. This was investigated in issue [#186](https://github.com/mRemoteNG/mRemoteNG/issues/186)

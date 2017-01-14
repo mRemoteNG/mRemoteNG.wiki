@@ -5,6 +5,7 @@ Hello, and welcome to the mRemoteNG wiki!
 
 * [[Prerequisites]]
 * [[Installing]]
+* [[Update Channels]]
 * [[User Manual]]
 * [[Common External Tool Configurations]]
 

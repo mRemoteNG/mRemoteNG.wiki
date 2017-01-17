@@ -1,6 +1,7 @@
 - [Home](.)
 - [[Prerequisites]]
 - [[Installing]]
+ - [[Update Channels]]
 - [[User Manual]]
 - [Frequently Asked Questions (FAQ)](FAQ)
 - [[Troubleshooting and Logging]]

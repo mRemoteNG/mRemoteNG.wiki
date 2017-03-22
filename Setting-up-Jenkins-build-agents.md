@@ -50,7 +50,7 @@ This guide will walk you through creating a new Jenkins build agent and linking 
     1. **Launch method:** Launch slave agents via SSH
          1. **Host:** AWS private dns name
          1. **Credentials:** select the credentials for the windows agent
-         1. **Host Key Verification Strategy:** Known hosts file verification strategy
+         1. **Host Key Verification Strategy:** Manually trusted key verification strategy
     1. **Availability:** Keep this agent online as much as possible
 
 ## Further Resources

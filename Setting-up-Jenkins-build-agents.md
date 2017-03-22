@@ -4,6 +4,7 @@ This guide will walk you through creating a new Jenkins build agent and linking 
 
 ## Prerequisites
 - Access to the mRemoteNG AWS instance and permissions to launch instances
+- Access to create nodes in the mRemoteNG Jenkins instance
 
 
 ## Steps to create from snapshot

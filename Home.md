@@ -22,7 +22,7 @@ Hello, and welcome to the mRemoteNG wiki!
 
 * [Read our contribution guidelines](https://github.com/mRemoteNG/mRemoteNG/blob/develop/.github/CONTRIBUTING.md)
 * [Become a developer!](Development)
-* [Translate mRemoteNG to a new language](How to Help Translating mRemoteNG)
+* [Translate mRemoteNG to a new language](How-to-Help-Translating-mRemoteNG)
 * [Donate](http://www.mremoteng.org/contribute)
 
 ## Contact Us!

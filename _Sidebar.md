@@ -3,10 +3,15 @@
   - [[Prerequisites]]
   - [[Installing]]
   - [[Update Channels]]
+  - [[Version Numbering]]
   - [[User Manual]]
-  - [[Troubleshooting and Logging]]
-  - [[User settings file]]
+  - [[Common External Tool Configurations]]
+- Support
   - [Frequently Asked Questions (FAQ)](FAQ)
+  - [[User settings file]]
+  - [[Troubleshooting and Logging]]
+  - [Report a Bug](https://github.com/mRemoteNG/mRemoteNG/blob/develop/.github/CONTRIBUTING.md#bug-reports)
+  - [Request a Feature or Improvement](https://github.com/mRemoteNG/mRemoteNG/blob/develop/.github/CONTRIBUTING.md#feature-requests)
 - [[Development]]
   - [[Development Environment]]
   - [[Git Workflow]]
@@ -16,6 +21,6 @@
   - [[Setting up Jenkins build agents]]
 - How to Contribute
   - [Read our contribution guidelines](https://github.com/mRemoteNG/mRemoteNG/blob/develop/.github/CONTRIBUTING.md)
+  - [Become a developer!](https://github.com/mRemoteNG/mRemoteNG/wiki/Development)
   - [[How to Help Translating mRemoteNG]]
-- [Report a Bug](https://github.com/mRemoteNG/mRemoteNG/blob/develop/.github/CONTRIBUTING.md#bug-reports)
-- [Request a Feature or Improvement](https://github.com/mRemoteNG/mRemoteNG/blob/develop/.github/CONTRIBUTING.md#feature-requests)
+  - [Donate](http://www.mremoteng.org/contribute)

@@ -17,13 +17,13 @@ This guide will walk you through creating a new Jenkins build agent and linking 
 ### Create the machine in AWS
 1. Go to Services -> EC2
 1. Launch a new instance
- - AMI: Microsoft Windows Server 2012 R2 Base
- - Type: t2.micro (can support up to 2 build processes)
- - Network: Jenkins-Net
- - Subnet: PrivateJenkinsSubnet
- - Storage: 80 GB - General Purpose SSD (GP2)
- - Tag:
- - Security Groups: Jenkins-MasterAgent-Communication
+   - **AMI:** Microsoft Windows Server 2012 R2 Base
+   - **Type:** t2.micro (can support up to 2 build processes)
+   - **Network:** Jenkins-Net
+   - **Subnet:** PrivateJenkinsSubnet
+   - **Storage:** 80 GB - General Purpose SSD (GP2)
+   - **Tag:**
+   - **Security Groups:** Jenkins-MasterAgent-Communication
 
 ## Setup the development environment on the new server
 1. Install Visual Studio 2015 Community Edition

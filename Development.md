@@ -8,6 +8,7 @@ If you are new to the project, please take the time to go through the following 
 - [[Pull Requests]]
 
 Development documentation
+- [[mRemoteNG Design Notes]]
 - Extending mRemoteNG
   - [[Creating a new credential provider]]
 

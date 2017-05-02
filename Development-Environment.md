@@ -1,19 +1,18 @@
 ## Overview
 This guide will direct you in setting up your development environment.
 
-## Prerequisites
-- Windows 7 + SP1 or higher
-- If you are running Windows 7, you will also need [KB2592687](https://support.microsoft.com/en-us/kb/2592687)
-  - To verify that you have the required update, you can run the following command in PowerShell:
-
-   ```powershell
-   Get-HotFix -Id KB2592687
-   ```
-
 ## Steps
-1. Install [Visual Studio 2015 Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx) with the following additional features:
-   - Programming Languages → Visual C++ (install all sub features)
+1. Ensure you have met all of the [[Prerequisites]] to run mRemoteNG
+1. Install Visual Studio. We support these versions:
+    - [Visual Studio 2015 Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx) with the following additional features:
+        - Programming Languages → Visual C++ (install all sub features)
+    - [Visual Studio 2017 Community Edition](https://www.visualstudio.com/downloads/) with the following workloads:
+        - .NET desktop development
+        - Desktop development with C++
 1. Download and install [Citrix Receiver](https://www.citrix.com/downloads/citrix-receiver.html)
-1. Within Visual Studio 2015, install the following Extensions
-   - NUnit 3 Test Adapter
-   - WiX Toolset (version 3.10 or higher)
+   - This provides several DLL files that are necessary to build mRemoteNG
+1. Within Visual Studio, install the following Extensions
+   - [NUnit 3 Test Adapter](https://www.nuget.org/packages/NUnit3TestAdapter/)
+       - This allows you to run the unit tests on your local machine. This is optional but highly suggested.
+   - [WiX Toolset](http://wixtoolset.org/releases/) (version 3.10 or higher)
+       - This is optional. Only install this if you want to build an MSI installer from source.

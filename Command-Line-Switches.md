@@ -1,8 +1,8 @@
-The following is a list of command line switches supported by mRemote.
+The following is a list of command line switches supported by mRemoteNG.
 
 | Command | Description |
 |---------|-------------|
-| **/cons:**PathToConnectionsFile<br>**/c:**PathToConnectionsFile | Loads the connections file from the given path |
+| **/cons:**<span/>PathToConnectionsFile<br>**/c:**<span/>PathToConnectionsFile | Loads the connections file from the given path |
 | **/reset** | Resets window position, panels and toolbars |
 | **/resetpos**<br>**/rp** | Resets the window position |
 | **/resetpanels**<br>**/rpnl** | Resets all panel's positions. Use this if you have troubles with panel layouts |

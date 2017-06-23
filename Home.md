@@ -15,8 +15,9 @@ Hello, and welcome to the mRemoteNG wiki!
 * [Frequently Asked Questions (FAQ)](FAQ)
 * [[User settings file]]
 * [[Troubleshooting and Logging]]
+* [[Backups and Recovery]]
 * [Report a Bug](https://github.com/mRemoteNG/mRemoteNG/blob/develop/.github/CONTRIBUTING.md#bug-reports)
-* [Request a Feature or Improvement](https://github.com/mRemoteNG/mRemoteNG/blob/develop/.github/CONTRIBUTING.md#feature-requests)
+* [Request an Enhancement](https://github.com/mRemoteNG/mRemoteNG/blob/develop/.github/CONTRIBUTING.md#feature-requests)
 
 ## How to Contribute
 

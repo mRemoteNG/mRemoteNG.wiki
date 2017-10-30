@@ -13,6 +13,10 @@
 - Configuring a Connection Database
   - [[SQL Configuration]]
 - User Interface
+  - [[Quick Connect]]
   - [[SSH File Transfer]]
   - [[External Tools]]
-
+  - [[Port Scan]]
+- Import/Export
+  - [[Active Directory Import]]
+  - [[Export-to-File]]

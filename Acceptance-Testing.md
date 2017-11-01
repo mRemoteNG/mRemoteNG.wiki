@@ -3,6 +3,20 @@
 This document will list out all testing scenarios that should be performed before releasing a version to the public.
 
 At the moment, all acceptance testing must be performed manually. This should be automated as soon as possible.
+> Table of contents
+> - [Loading the program](#Loading-the-program)
+> - [Testing Connections](#Testing-Connections)
+> - [Main Menus](#Main-Menus)
+> - [Toolbars](#Toolbars)
+> - [Connection Tree Panel](#Connection-Tree-Panel)
+> - [Config Panel](#Config-Panel)
+> - [Connection Window](#Connection-Window)
+> - [Options window](#Options-window)
+> - [Quick Connect Toolbar](#Quick-Connect-Toolbar)
+> - [External Programs](#External-Programs)
+> - [Port Scan](#Port-Scan)
+> - [SSH File Transfer](#SSH-File-Transfer)
+> - [Miscellaneous tests](#Miscellaneous-tests)
 
 ## Scenarios
 

@@ -744,22 +744,24 @@ At the moment, all acceptance testing must be performed manually. This should be
     1. Starting tool with valid file path works
 1. Arguments (test with cmd.exe)
     1. Normal text arguments are passed to application
-      1. `/k echo hello world`
+        1. `/k echo hello world`
     1. Special arguments are replaced by connection info data when the external tool is run against a connection info (right click connection tree entry and select external tool)
-      1. `%NAME%`
-      1. `%HOSTNAME%`
-      1. `%PORT%`
-      1. `%USERNAME%`
-      1. `%PASSWORD%`
-      1. `%DOMAIN%`
-      1. `%DESCRIPTION%`
-      1. `%MACADDRESS%`
-      1. `%USERFIELD%`
+        1. `%NAME%`
+        1. `%HOSTNAME%`
+        1. `%PORT%`
+        1. `%USERNAME%`
+        1. `%PASSWORD%`
+        1. `%DOMAIN%`
+        1. `%DESCRIPTION%`
+        1. `%MACADDRESS%`
+        1. `%USERFIELD%`
     1. Environment variables are also expanded
-      1. `%PATH%`
+        1. `%PATH%`
     1. Can access environment variables that overlap with mRemoteNG variables by using `\%`
-      1. `\%HOSTNAME\%` (shows current machine name, not connection info hostname)
-      1. `\%USERNAME\%` (shows current user name, not connection info username)
+        1. `\%HOSTNAME\%` (shows current machine name, not connection info hostname)
+        1. `\%USERNAME\%` (shows current user name, not connection info username)
+1. Can integrate the following programs (their window is always shown within ours):
+    1. Notepad (tests normal hwnd handle programs)
 1. Can integrate the following programs (their window is always shown within ours):
     1. Notepad (tests normal hwnd handle programs)
 

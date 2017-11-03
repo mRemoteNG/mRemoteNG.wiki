@@ -16,3 +16,5 @@ This guide will direct you in setting up your development environment.
        - This allows you to run the unit tests on your local machine. This is optional but highly suggested.
    - [WiX Toolset](http://wixtoolset.org/releases/) (version 3.10 or higher)
        - This is optional. Only install this if you want to build an MSI installer from source.
+1. If you would like to develop or test the database functionality of mRemoteNG, the following are also highly suggested:
+    - [Sql Server Data Tools (SSDT)](https://docs.microsoft.com/en-us/sql/ssdt/download-sql-server-data-tools-ssdt)

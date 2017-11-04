@@ -113,6 +113,13 @@ At the moment, all acceptance testing must be performed manually. This should be
      1. Import from Active Directory
      1. Import from Port Scan
   1. Export to file...
+     1. Export all items
+     1. Export currently selected folder
+     1. Export currently selected connection
+     1. Export without usernames
+     1. Export without passwords
+     1. Export without domains
+     1. Export without inheritance
   1. Exit
      1. Verify this closes the program
 1. View

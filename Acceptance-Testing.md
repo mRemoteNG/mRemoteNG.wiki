@@ -21,12 +21,15 @@ At the moment, all acceptance testing must be performed manually. This should be
 ## Scenarios
 
 ### Loading the program
-   1. Load with confCons in standard location
-   1. Load with confCons in a custom location
-   1. Load without any confCons file available
-   1. Load with corrupt confCons
-   1. Load with encrypted confCons
-   1. (When this feature is out of beta) Loading from database (SQL)
+1. Load with confCons in standard location
+1. Load with confCons in a custom location
+1. Load without any standard location confCons file available
+   - Should create new file in standard location
+1. Load without any custom location confCons file available
+   - Should create new file in custom location
+1. Load with corrupt confCons
+1. Load with encrypted confCons
+1. Load from SQL database
 
 
 ### Testing Connections

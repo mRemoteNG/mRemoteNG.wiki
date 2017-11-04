@@ -1,6 +1,7 @@
 The following items must be done for each release.
 
-1. Make sure all tests are passing
+1. Make sure all automated tests are passing
+1. Go through [[Acceptance Testing]]
 1. Bump assembly version in `AssemblyInfo.cs`
 1. Update `Changelog.txt`
    - All code changes logged (with GitHub issue number if appropriate)

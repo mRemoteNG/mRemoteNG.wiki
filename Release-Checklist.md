@@ -4,6 +4,7 @@ The following items must be done for each release.
 1. Bump assembly version in `AssemblyInfo.cs`
 1. Update `Changelog.txt`
 1. Update `Credits.txt`
+1. Merge to `master` if this is a stable release
 1. Start release build in Jenkins
 1. Ensure portable version is correct size (sometimes Firefox folder isn't copied)
 1. Ensure GitHub release is correct

@@ -28,6 +28,7 @@ At the moment, all acceptance testing must be performed manually. This should be
 1. Load without any custom location confCons file available
    - Should create new file in custom location
 1. Load with corrupt confCons
+   - Should see error message about not being able to load. mRemoteNG exits.
 1. Load with encrypted confCons
 1. Load from SQL database
 

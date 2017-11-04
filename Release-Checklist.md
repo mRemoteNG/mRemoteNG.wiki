@@ -14,6 +14,7 @@ The following items must be done for each release.
    - MSI and ZIP artifacts are uploaded
    - Pre-release flag is set accordingly
 1. Publish GitHub release
+1. Close the release milestone in GitHub
 1. Update the update channel files in `gh-pages` branch
    - `update.txt` and `update-portable.txt` for stable releases
    - `beta-update.txt` and `beta-update-portable.txt` for beta releases

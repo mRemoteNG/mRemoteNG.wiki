@@ -13,3 +13,4 @@ Development documentation
 
 Other useful pages:
 - [[Development Resources]]
+- [[Release Checklist]]

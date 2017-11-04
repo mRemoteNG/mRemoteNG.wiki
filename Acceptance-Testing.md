@@ -204,7 +204,9 @@ At the moment, all acceptance testing must be performed manually. This should be
     1. External tools show up in toolbar
     1. Clicking external tool starts that tool
       1. Try with Cmd.exe (tests terminal programs)
+         - `\%COMSPEC\%`
       1. Try with Notepad (tests standard hwndhandle programs)
+         - `%windir%\system32\notepad.exe`
 
 
 ### Connection Tree Panel

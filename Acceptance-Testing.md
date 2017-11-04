@@ -13,6 +13,11 @@ At the moment, all acceptance testing must be performed manually. This should be
 >     - [Help Menu](#help-menu)
 > - [Toolbars](#toolbars)
 > - [Connection Tree Panel](#connection-tree-panel)
+>     - [Button Menu](#button-menu)
+>     - [Renaming Tree Items](#renaming-tree-items)
+>     - [Moving Tree Items](#moving-tree-items)
+>     - [Context Menu](#context-menu)
+>     - [Search Bar](#search-bar)
 > - [Config Panel](#config-panel)
 > - [Connection Window](#connection-window)
 > - [Options window](#options-window)
@@ -210,208 +215,209 @@ At the moment, all acceptance testing must be performed manually. This should be
 
 
 ### Connection Tree Panel
-1. Button menu
-  1. New Connection
-     1. Verify that this creates a new connection node under the currently selected container
-  1. New Folder
-     1. Verify that this creates a new container node under the currently selected container
-  1. View
-     1. Expand all folders
-     1. Collapse all folders
-  1. Sort
-     1. Ascending
-     1. Descending (there is not a button for this yet)
-1. Connections Tree
-  1. Renaming items
-     1. Folder node
-        1. Hover-rename
-           1. Select folder node
-           1. Click node once and hover mouse
-           1. Node name should become a text box and allow renaming. Rename node and enter/click somewhere else
-           1. Verify that tree node and the Config window value for the node name have correctly changed
-        1. Context menu
-           1. Right click folder node → Rename
-           1. Node name should become a text box and allow renaming. Rename node and enter/click somewhere else
-           1. Verify that tree node and the Config window value for the node name have correctly changed
-        1. Config panel rename
-           1. Select folder node
-           1. Modify name in the Config panel
-           1. Verify that tree node and the Config window value for the node name have correctly changed
-        1. Keyboard Shortcut
-           1. Select folder node and use the keyboard shortcut for renaming nodes
-           1. Node name should become a text box and allow renaming. Rename node and enter/click somewhere else
-           1. Verify that tree node and the Config window value for the node name have correctly changed
-     1. Connection node
-        1. Hover-rename
-           1. Select connection node
-           1. Click node once and hover mouse
-           1. Node name should become a text box and allow renaming. Rename node and enter/click somewhere else
-           1. Verify that tree node and the Config window value for the node name have correctly changed
-        1. Context menu
-           1. Right click connection node → Rename
-           1. Node name should become a text box and allow renaming. Rename node and enter/click somewhere else
-           1. Verify that tree node and the Config window value for the node name have correctly changed
-        1. Config panel rename
-           1. Select connection node
-           1. Modify name in the Config panel
-           1. Verify that tree node and the Config window value for the node name have correctly changed
-        1. Keyboard Shortcut
-           1. Select connection node and use the keyboard shortcut for renaming nodes
-           1. Node name should become a text box and allow renaming. Rename node and enter/click somewhere else
-           1. Verify that tree node and the Config window value for the node name have correctly changed
-     1. Root node
-        1. Hover-rename
-           1. This rename method should not work for this node type
-        1. Context menu
-           1. The Rename menu item should be disabled or not visible for this node type
-        1. Config panel rename
-           1. The Name property should be read-only for this node type
-        1. Keyboard Shortcut
-           1. Select root node and use the keyboard shortcut for renaming nodes
-           1. Verify that nothing happens
-     1. PuTTY Saved Sessions root node
-        1. Hover-rename
-           1. This rename method should not work for this node type
-        1. Context menu
-           1. The Rename menu item should be disabled or not visible for this node type
-        1. Config panel rename
-           1. The Name property should be read-only for this node type
-        1. Keyboard Shortcut
-           1. Select PuTTY Saved Sessions root node and use the keyboard shortcut for renaming nodes
-           1. Verify that nothing happens
-     1. PuTTY connection
-        1. Hover-rename
-           1. This rename method should not work for this node type
-        1. Context menu
-           1. The Rename menu item should be disabled or not visible for this node type
-        1. Config panel rename
-           1. The Name property should be read-only for this node type
-        1. Keyboard Shortcut
-           1. Select PuTTY connection node and use the keyboard shortcut for renaming nodes
-           1. Verify that nothing happens
-  1. Moving items
-     1. Folder
-        1. Drag a folder (empty) to a different folder
-        1. Drag a folder with one item in it to a different folder
-        1. Drag a folder that contains a folder that contains a connection to a different folder. (Moving a folder with nested items)
-        1. Drag a folder onto a connection. (Folder should be moved to the same folder level as that connection and be placed underneath it in the order)
-        1. Attempt to drag a folder onto itself (cursor should change and nothing else happens)
-        1. Attempt to drag a folder onto one of its children (cursor should change and nothing else happens)
-        1. Attempt to drag a folder onto the PuTTY Saved Sessions root node (cursor should change and nothing else happens)
-        1. Attempt to drag a folder onto a PuTTY connection node (cursor should change and nothing else happens)
-     1. Connection
-        1. Drag a connection to a different folder
-        1. Drag a connection onto another connection (dragged connection should be moved to the same folder level as the target connection and be placed underneath it in the order)
-        1. Attempt to drag a connection onto itself (cursor should change and nothing else happens)
-        1. Attempt to drag a connection onto the PuTTY Saved Sessions root node (cursor should change and nothing else happens)
-        1. Attempt to drag a connection onto a PuTTY connection node (cursor should change and nothing else happens)
-     1. Root node (named "Connections")
-        1. Attempt to drag the root node - nothing should happen
-     1. PuTTY Saved Sessions root node
-        1. Attempt to drag the PuTTY Saved Sessions root node - nothing should happen
-     1. PuTTY connection
-        1. Attempt to drag a PuTTY connection node - nothing should happen
-  1. Context menu (right click)
-     1. Root node
-        1. Import
-           1. Import from File...
-           1. Import from Active Directory
-           1. Import from Port Scan
-        1. Export to file
-        1. New Connection
-        1. New Folder
-        1. Sort
-           1. Ascending
-           1. Descending
-     1. Connection
-        1. Connect (just verify that the menu item exists - thorough testing of this is done in another section)
-        1. Connect with options (just verify that the menu item exists - thorough testing of this is done in another section)
-        1. External Tools (just verify that the menu item exists - thorough testing of this is done in another section)
-        1. Verify that menu item "Transfer File (SSH)" is only active for SSH connections
-        1. Duplicate
-           1. Duplicates this connection node
-        1. Rename (just verify that the menu item exists - thorough testing of this is done in another section)
-        1. Delete
-           1. Deletes this connection node
-        1. Import
-           1. Import from File...
-           1. Import from Active Directory
-           1. Import from Port Scan
-        1. Export to file
-        1. New Connection
-           1. Creates new connection under currently selected node
-        1. New Folder
-           1. Creates new folder under currently selected node
-        1. Sort
-           1. Ascending
-           1. Descending
-        1. Move Up
-           1. Should move selected connection up by one place
-           1. When connection is the top-most item, nothing happens
-           1. Retest using keyboard shortcut
-        1. Move Down
-           1. Should move selected connection down by one place
-           1. When connection is the bottom-most item, nothing happens
-           1. Retest using keyboard shortcut
-     1. Folder
-        1. Connect (just verify that the menu item exists - thorough testing of this is done in another section)
-        1. Connect with options (just verify that the menu item exists - thorough testing of this is done in another section)
-        1. External Tools (just verify that the menu item exists - thorough testing of this is done in another section)
-        1. Transfer File (SSH) not enabled or not visible
-        1. Duplicate
-           1. Empty folder
-              1. Verify the folder is duplicated
-           1. Non-empty folder (no nesting -   1+ connection nodes)
-              1. Verify that the folder and all connection nodes are duplicated
-           1. Non-empty folder (with nesting - contains a folder that contains other items)
-              1. Verify that the folder and all sub-items are duplicated (fully recursive duplication)
-        1. Rename (just verify that the menu item exists - thorough testing of this is done in another section)
-        1. Delete
-           1. Empty folder
-              1. Verify the folder is deleted
-           1. Non-empty folder (no nesting -   1+ connection nodes)
-              1. Verify that the folder and all connections that it contained are deleted
-           1. Non-empty folder (with nesting - contains a folder that contains other items)
-              1. Verify that the folder and all sub-items are deleted (fully recursive delete)
-        1. Import
-           1. Import from File...
-           1. Import from Active Directory
-           1. Import from Port Scan
-        1. Export to file
-        1. New Connection
-           1. Creates new connection within the currently selected folder
-        1. New Folder
-           1. Creates new folder within the currently selected folder
-        1. Sort
-           1. Ascending
-              1. Verify that this sorts all sub-items of the folder, A-Z
-              1. Verify that no sorting is done for parent or sibling nodes of the currently selected folder
-           1. Descending
-              1. Verify that this sorts all sub-items of the folder, Z-A
-              1. Verify that no sorting is done for parent or sibling nodes of the currently selected folder
-        1. Move Up
-           1. Should move selected connection up by one place
-           1. When connection is the top-most item, nothing happens
-           1. Retest using keyboard shortcut
-        1. Move Down
-           1. Should move selected connection down by one place
-           1. When connection is the bottom-most item, nothing happens
-           1. Retest using keyboard shortcut
-     1. PuTTY Saved Sessions root node
-        1. No context menu items should be available for this node type
-     1. PuTTY connection
-        1. Connect (just verify that the menu item exists - thorough testing of this is done in another section)
-        1. Connect with options (just verify that the menu item exists - thorough testing of this is done in another section)
-        1. External Tools (just verify that the menu item exists - thorough testing of this is done in another section)
-        1. Verify that menu item "Transfer File (SSH)" is active
-1. Search bar
-    1. When the connection tree panel has focus, "Ctrl-F" puts cursor in search box
-    1. When search box has focus, "Esc" releases focus
-    1. The first match is selected as user types
-    1. No item is selected if nothing matches search term
-    1. "Down arrow" selects next matching item
-    1. "Up arrow" selects previous matching item
-    1. "Enter" begins a connection with currently selected item
+#### Button menu
+1. New Connection
+    1. Verify that this creates a new connection node under the currently selected container
+1. New Folder
+    1. Verify that this creates a new container node under the currently selected container
+1. View
+    1. Expand all folders
+    1. Collapse all folders
+1. Sort
+    1. Ascending
+    1. Descending (there is not a button for this yet)
+
+#### Renaming tree items
+1. Folder node
+    1. Hover-rename
+       1. Select folder node
+       1. Click node once and hover mouse
+       1. Node name should become a text box and allow renaming. Rename node and enter/click somewhere else
+       1. Verify that tree node and the Config window value for the node name have correctly changed
+    1. Context menu
+       1. Right click folder node → Rename
+       1. Node name should become a text box and allow renaming. Rename node and enter/click somewhere else
+       1. Verify that tree node and the Config window value for the node name have correctly changed
+    1. Config panel rename
+       1. Select folder node
+       1. Modify name in the Config panel
+       1. Verify that tree node and the Config window value for the node name have correctly changed
+    1. Keyboard Shortcut
+       1. Select folder node and use the keyboard shortcut for renaming nodes
+       1. Node name should become a text box and allow renaming. Rename node and enter/click somewhere else
+       1. Verify that tree node and the Config window value for the node name have correctly changed
+1. Connection node
+    1. Hover-rename
+       1. Select connection node
+       1. Click node once and hover mouse
+       1. Node name should become a text box and allow renaming. Rename node and enter/click somewhere else
+       1. Verify that tree node and the Config window value for the node name have correctly changed
+    1. Context menu
+       1. Right click connection node → Rename
+       1. Node name should become a text box and allow renaming. Rename node and enter/click somewhere else
+       1. Verify that tree node and the Config window value for the node name have correctly changed
+    1. Config panel rename
+       1. Select connection node
+       1. Modify name in the Config panel
+       1. Verify that tree node and the Config window value for the node name have correctly changed
+    1. Keyboard Shortcut
+       1. Select connection node and use the keyboard shortcut for renaming nodes
+       1. Node name should become a text box and allow renaming. Rename node and enter/click somewhere else
+       1. Verify that tree node and the Config window value for the node name have correctly changed
+1. Root node
+    1. Hover-rename
+       1. This rename method should not work for this node type
+    1. Context menu
+       1. The Rename menu item should be disabled or not visible for this node type
+    1. Config panel rename
+       1. The Name property should be read-only for this node type
+    1. Keyboard Shortcut
+       1. Select root node and use the keyboard shortcut for renaming nodes
+       1. Verify that nothing happens
+1. PuTTY Saved Sessions root node
+    1. Hover-rename
+       1. This rename method should not work for this node type
+    1. Context menu
+       1. The Rename menu item should be disabled or not visible for this node type
+    1. Config panel rename
+       1. The Name property should be read-only for this node type
+    1. Keyboard Shortcut
+       1. Select PuTTY Saved Sessions root node and use the keyboard shortcut for renaming nodes
+       1. Verify that nothing happens
+1. PuTTY connection
+    1. Hover-rename
+       1. This rename method should not work for this node type
+    1. Context menu
+       1. The Rename menu item should be disabled or not visible for this node type
+    1. Config panel rename
+       1. The Name property should be read-only for this node type
+    1. Keyboard Shortcut
+       1. Select PuTTY connection node and use the keyboard shortcut for renaming nodes
+       1. Verify that nothing happens
+#### Moving tree items
+1. Folder
+    1. Drag a folder (empty) to a different folder
+    1. Drag a folder with one item in it to a different folder
+    1. Drag a folder that contains a folder that contains a connection to a different folder. (Moving a folder with nested items)
+    1. Drag a folder onto a connection. (Folder should be moved to the same folder level as that connection and be placed underneath it in the order)
+    1. Attempt to drag a folder onto itself (cursor should change and nothing else happens)
+    1. Attempt to drag a folder onto one of its children (cursor should change and nothing else happens)
+    1. Attempt to drag a folder onto the PuTTY Saved Sessions root node (cursor should change and nothing else happens)
+    1. Attempt to drag a folder onto a PuTTY connection node (cursor should change and nothing else happens)
+1. Connection
+    1. Drag a connection to a different folder
+    1. Drag a connection onto another connection (dragged connection should be moved to the same folder level as the target connection and be placed underneath it in the order)
+    1. Attempt to drag a connection onto itself (cursor should change and nothing else happens)
+    1. Attempt to drag a connection onto the PuTTY Saved Sessions root node (cursor should change and nothing else happens)
+    1. Attempt to drag a connection onto a PuTTY connection node (cursor should change and nothing else happens)
+1. Root node (named "Connections")
+    1. Attempt to drag the root node - nothing should happen
+1. PuTTY Saved Sessions root node
+    1. Attempt to drag the PuTTY Saved Sessions root node - nothing should happen
+1. PuTTY connection
+    1. Attempt to drag a PuTTY connection node - nothing should happen
+#### Context menu
+1. Root node
+    1. Import
+       1. Import from File...
+       1. Import from Active Directory
+       1. Import from Port Scan
+    1. Export to file
+    1. New Connection
+    1. New Folder
+    1. Sort
+       1. Ascending
+       1. Descending
+1. Connection
+    1. Connect (just verify that the menu item exists - thorough testing of this is done in another section)
+    1. Connect with options (just verify that the menu item exists - thorough testing of this is done in another section)
+    1. External Tools (just verify that the menu item exists - thorough testing of this is done in another section)
+    1. Verify that menu item "Transfer File (SSH)" is only active for SSH connections
+    1. Duplicate
+       1. Duplicates this connection node
+    1. Rename (just verify that the menu item exists - thorough testing of this is done in another section)
+    1. Delete
+       1. Deletes this connection node
+    1. Import
+       1. Import from File...
+       1. Import from Active Directory
+       1. Import from Port Scan
+    1. Export to file
+    1. New Connection
+       1. Creates new connection under currently selected node
+    1. New Folder
+       1. Creates new folder under currently selected node
+    1. Sort
+       1. Ascending
+       1. Descending
+    1. Move Up
+       1. Should move selected connection up by one place
+       1. When connection is the top-most item, nothing happens
+       1. Retest using keyboard shortcut
+    1. Move Down
+       1. Should move selected connection down by one place
+       1. When connection is the bottom-most item, nothing happens
+       1. Retest using keyboard shortcut
+1. Folder
+    1. Connect (just verify that the menu item exists - thorough testing of this is done in another section)
+    1. Connect with options (just verify that the menu item exists - thorough testing of this is done in another section)
+    1. External Tools (just verify that the menu item exists - thorough testing of this is done in another section)
+    1. Transfer File (SSH) not enabled or not visible
+    1. Duplicate
+       1. Empty folder
+          1. Verify the folder is duplicated
+       1. Non-empty folder (no nesting -   1+ connection nodes)
+          1. Verify that the folder and all connection nodes are duplicated
+       1. Non-empty folder (with nesting - contains a folder that contains other items)
+          1. Verify that the folder and all sub-items are duplicated (fully recursive duplication)
+    1. Rename (just verify that the menu item exists - thorough testing of this is done in another section)
+    1. Delete
+       1. Empty folder
+          1. Verify the folder is deleted
+       1. Non-empty folder (no nesting -   1+ connection nodes)
+          1. Verify that the folder and all connections that it contained are deleted
+       1. Non-empty folder (with nesting - contains a folder that contains other items)
+          1. Verify that the folder and all sub-items are deleted (fully recursive delete)
+    1. Import
+       1. Import from File...
+       1. Import from Active Directory
+       1. Import from Port Scan
+    1. Export to file
+    1. New Connection
+       1. Creates new connection within the currently selected folder
+    1. New Folder
+       1. Creates new folder within the currently selected folder
+    1. Sort
+       1. Ascending
+          1. Verify that this sorts all sub-items of the folder, A-Z
+          1. Verify that no sorting is done for parent or sibling nodes of the currently selected folder
+       1. Descending
+          1. Verify that this sorts all sub-items of the folder, Z-A
+          1. Verify that no sorting is done for parent or sibling nodes of the currently selected folder
+    1. Move Up
+       1. Should move selected connection up by one place
+       1. When connection is the top-most item, nothing happens
+       1. Retest using keyboard shortcut
+    1. Move Down
+       1. Should move selected connection down by one place
+       1. When connection is the bottom-most item, nothing happens
+       1. Retest using keyboard shortcut
+1. PuTTY Saved Sessions root node
+    1. No context menu items should be available for this node type
+1. PuTTY connection
+    1. Connect (just verify that the menu item exists - thorough testing of this is done in another section)
+    1. Connect with options (just verify that the menu item exists - thorough testing of this is done in another section)
+    1. External Tools (just verify that the menu item exists - thorough testing of this is done in another section)
+    1. Verify that menu item "Transfer File (SSH)" is active
+
+#### Search bar
+1. When the connection tree panel has focus, "Ctrl-F" puts cursor in search box
+1. When search box has focus, "Esc" releases focus
+1. The first match is selected as user types
+1. No item is selected if nothing matches search term
+1. "Down arrow" selects next matching item
+1. "Up arrow" selects previous matching item
+1. "Enter" begins a connection with currently selected item
 
 
 ### Config Panel

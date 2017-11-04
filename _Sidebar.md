@@ -18,6 +18,7 @@
   - [[Code Testing]]
   - [[Pull Requests]]
   - [[Development Resources]]
+  - [[Release Checklist]]
   - [[Setting up Jenkins build agents]]
 - How to Contribute
   - [Read our contribution guidelines](https://github.com/mRemoteNG/mRemoteNG/blob/develop/.github/CONTRIBUTING.md)

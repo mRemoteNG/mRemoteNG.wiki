@@ -217,9 +217,13 @@ At the moment, all acceptance testing must be performed manually. This should be
 ### Connection Tree Panel
 #### Button menu
 1. New Connection
-    1. Verify that this creates a new connection node under the currently selected container
+    1. With connection selected: should create connection in same folder as selected item
+    1. With folder selected: should create connection in that folder
+    1. With nothing selected: should create connection in the root connections node
 1. New Folder
-    1. Verify that this creates a new container node under the currently selected container
+    1. With connection selected: should create folder in same folder as selected item
+    1. With folder selected: should create folder in that folder
+    1. With nothing selected: should create folder in the root connections node
 1. View
     1. Expand all folders
     1. Collapse all folders
@@ -294,6 +298,7 @@ At the moment, all acceptance testing must be performed manually. This should be
     1. Keyboard Shortcut
        1. Select PuTTY connection node and use the keyboard shortcut for renaming nodes
        1. Verify that nothing happens
+
 #### Moving tree items
 1. Folder
     1. Drag a folder (empty) to a different folder

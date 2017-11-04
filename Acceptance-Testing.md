@@ -7,6 +7,10 @@ At the moment, all acceptance testing must be performed manually. This should be
 > - [Loading the program](#loading-the-program)
 > - [Testing Connections](#testing-connections)
 > - [Main Menus](#main-menus)
+>     - [File Menu](#file-menu)
+>     - [View Menu](#view-menu)
+>     - [Tools Menu](#tools-menu)
+>     - [Help Menu](#help-menu)
 > - [Toolbars](#toolbars)
 > - [Connection Tree Panel](#connection-tree-panel)
 > - [Config Panel](#config-panel)
@@ -60,125 +64,129 @@ At the moment, all acceptance testing must be performed manually. This should be
 
 
 ### Main Menus
-1. File
-    1. New Connection
-       1. Click on a folder in the connections tree window
-       1. Click File → New Connection
-       1. Verify new connection is created under the folder you had previously selected
-       1. Retest using the keyboard shortcut Ctrl+N
-    1. New Folder
-       1. Click on a folder in the connections tree window
-       1. Click File → New Folder
-       1. Verify new folder is created under the folder you had previously selected
-       1. Retest using the keyboard shortcut Ctrl+Shift+N
-    1. New Connections File
-       1. Verify this opens a 'save as' dialog to create the new file
-    1. Open Connections File...
-       1. Verify this opens an 'open' file dialog to open a file
-    1. Save Connection File
-       1. Make a verifiable change to the connect tree
-       1. Click File → Save Connection File
-       1. Close and reopen mRemoteNG. Verify that the change persisted through the restart.
-       1. Retest using the keyboard shortcut Ctrl+S
-    1. Save Connections File As...
-       1. Verify this opens a 'save as' dialog to create the new file
-       1. Retest using the keyboard shortcut Ctrl+Shift+S
-    1. Delete
-       1. Empty folder
-          1. Click on an empty folder in the connections tree
-          1. Click File → Delete
-          1. Verify folder has been deleted
-       1. Non-empty folder (not nested)
-          1. In the connections tree, click on a folder that contains at least one connection
-          1. Click File → Delete
-          1. Verify the folder and the connection(s) it contained have been deleted
-       1. Non-empty folder (nested)
-          1. In the connections tree, click on a folder that contains at least one connection and at least one other folder that also contains connections. (The selected folder contains a folder which contains connections)
-          1. Click File → Delete
-          1. Verify the folder and all sub items it contained have been deleted
-       1. Connection
-          1. Click on connection in the connections tree
-          1. Click File → Delete
-          1. Verify connection has been deleted
-       1. Root node
-          1. Click on the root node in the connections tree (it should be named "Connections")
-          1. Verify that File → Delete is greyed out (disabled)
-       1. PuTTY node
-          1. Click on a PuTTY node in the connections tree (under "PuTTY Saved Sessions")
-          1. Verify that File → Delete is greyed out (disabled)
-    1. Rename Folder
-    1. Duplicate
-    1. Import
-        1. Import from File
-        1. Import from Active Directory
-        1. Import from Port Scan
-    1. Export to file...
-        1. Export all items
-        1. Export currently selected folder
-        1. Export currently selected connection
-        1. Export without usernames
-        1. Export without passwords
-        1. Export without domains
-        1. Export without inheritance
-    1. Exit
-        1. Verify this closes the program
-1. View
-    1. Add Connection Panel
-       1. Verify that it creates a panel
-    1. Connection Panels
-       1. Verify that this contains a list of all currently created panels
-       1. Click a panel - it should select and focus that panel
-    1. Connections
-       1. Toggle on and off
-    1. Config
-       1. Toggle on and off
-    1. Notifications
-       1. Toggle on and off
-    1. Screenshots
-       1. Toggle on and off
-    1. Jump to
-       1. Click each item in the list - they should all focus their respective UI element
-    1. Reset Layout
-       1. Move a few windows around and then reset the layout. Verify that layout changes (and appears to be the default)
-       1. Toggle showing Connections and Config screens (in the View menu). Reset the layout and verify that Connections and Config windows are both shown. Verify that the correct menu items show as toggled ON in the View menu.
-       1. Reset the layout without changing anything (reset the layout twice). Layout should not change between first and second reset.
-    1. Quick Connect Toolbar
-       1. Toggle on and off
-    1. External Tools Toolbar
-       1. Toggle on and off
-    1. Fullscreen
-       1. Verify application goes into full screen mode.
-       1. Also test using key "F11"
-1. Tools
-    1. SSH File Transfer
-       1. Just verify that this creates the SSH File Transfer panel. More testing will be done on this later
-    1. External Tools
-       1. Just verify that this creates the External Tools panel. More testing will be done on this later
-    1. Port Scan
-       1. Verify that
-    1. Components Check
-       1. Verify that this creates the Components Check panel.
-    1. Options
-       1. Just verify that this opens the Options window. More testing will be done on this later
-1. Help
-    1. mRemoteNG Help
-    1. Website
-       1. Verify that this opens the mRemoteNG website homepage
-    1. Donate
-       1. Verify that this opens the mRemoteNG website Contribute page
-    1. Support Forum
-       1. Verify that this opens the mRemoteNG forum
-    1. Report A Bug
-       1. Verify that this opens the mRemoteNG page for reporting bugs
-    1. Announcements
-    1. Check for updates
-       1. Verify that the page reports the correct version number for the installed application
-       1. Verify that the page reports the correct version number for the currently available version
-    1. About
-       1. Verify this page reports the correct version number of the installed application
-       1. Verify Copyright information is shown
-       1. Verify Credits are shown
-       1. Verify Change log is shown
+
+#### File Menu
+1. New Connection
+    1. Click on a folder in the connections tree window
+    1. Click File → New Connection
+    1. Verify new connection is created under the folder you had previously selected
+    1. Retest using the keyboard shortcut Ctrl+N
+1. New Folder
+    1. Click on a folder in the connections tree window
+    1. Click File → New Folder
+    1. Verify new folder is created under the folder you had previously selected
+    1. Retest using the keyboard shortcut Ctrl+Shift+N
+1. New Connections File
+    1. Verify this opens a 'save as' dialog to create the new file
+1. Open Connections File...
+    1. Verify this opens an 'open' file dialog to open a file
+1. Save Connection File
+    1. Make a verifiable change to the connect tree
+    1. Click File → Save Connection File
+    1. Close and reopen mRemoteNG. Verify that the change persisted through the restart.
+    1. Retest using the keyboard shortcut Ctrl+S
+1. Save Connections File As...
+    1. Verify this opens a 'save as' dialog to create the new file
+    1. Retest using the keyboard shortcut Ctrl+Shift+S
+1. Delete
+    1. Empty folder
+      1. Click on an empty folder in the connections tree
+      1. Click File → Delete
+      1. Verify folder has been deleted
+    1. Non-empty folder (not nested)
+      1. In the connections tree, click on a folder that contains at least one connection
+      1. Click File → Delete
+      1. Verify the folder and the connection(s) it contained have been deleted
+    1. Non-empty folder (nested)
+      1. In the connections tree, click on a folder that contains at least one connection and at least one other folder that also contains connections. (The selected folder contains a folder which contains connections)
+      1. Click File → Delete
+      1. Verify the folder and all sub items it contained have been deleted
+    1. Connection
+      1. Click on connection in the connections tree
+      1. Click File → Delete
+      1. Verify connection has been deleted
+    1. Root node
+      1. Click on the root node in the connections tree (it should be named "Connections")
+      1. Verify that File → Delete is greyed out (disabled)
+    1. PuTTY node
+      1. Click on a PuTTY node in the connections tree (under "PuTTY Saved Sessions")
+      1. Verify that File → Delete is greyed out (disabled)
+1. Rename Folder
+1. Duplicate
+1. Import
+    1. Import from File
+    1. Import from Active Directory
+    1. Import from Port Scan
+1. Export to file...
+    1. Export all items
+    1. Export currently selected folder
+    1. Export currently selected connection
+    1. Export without usernames
+    1. Export without passwords
+    1. Export without domains
+    1. Export without inheritance
+1. Exit
+    1. Verify this closes the program
+
+#### View Menu
+1. Add Connection Panel
+    1. Verify that it creates a panel
+1. Connection Panels
+    1. Verify that this contains a list of all currently created panels
+    1. Click a panel - it should select and focus that panel
+1. Connections
+    1. Toggle on and off
+1. Config
+    1. Toggle on and off
+1. Notifications
+    1. Toggle on and off
+1. Screenshots
+    1. Toggle on and off
+1. Jump to
+    1. Click each item in the list - they should all focus their respective UI element
+1. Reset Layout
+    1. Move a few windows around and then reset the layout. Verify that layout changes (and appears to be the default)
+    1. Toggle showing Connections and Config screens (in the View menu). Reset the layout and verify that Connections and Config windows are both shown. Verify that the correct menu items show as toggled ON in the View menu.
+    1. Reset the layout without changing anything (reset the layout twice). Layout should not change between first and second reset.
+1. Quick Connect Toolbar
+   1. Toggle on and off
+1. External Tools Toolbar
+   1. Toggle on and off
+1. Fullscreen
+   1. Verify application goes into full screen mode.
+   1. Also test using key "F11"
+
+#### Tools Menu
+1. SSH File Transfer
+    1. Just verify that this creates the SSH File Transfer panel. More testing will be done on this later
+1. External Tools
+    1. Just verify that this creates the External Tools panel. More testing will be done on this later
+1. Port Scan
+    1. Verify that
+1. Components Check
+    1. Verify that this creates the Components Check panel.
+1. Options
+    1. Just verify that this opens the Options window. More testing will be done on this later
+
+#### Help Menu
+1. mRemoteNG Help
+1. Website
+    1. Verify that this opens the mRemoteNG website homepage
+1. Donate
+    1. Verify that this opens the mRemoteNG website Contribute page
+1. Support Forum
+    1. Verify that this opens the mRemoteNG forum
+1. Report A Bug
+    1. Verify that this opens the mRemoteNG page for reporting bugs
+1. Announcements
+1. Check for updates
+    1. Verify that the page reports the correct version number for the installed application
+    1. Verify that the page reports the correct version number for the currently available version
+1. About
+    1. Verify this page reports the correct version number of the installed application
+    1. Verify Copyright information is shown
+    1. Verify Credits are shown
+    1. Verify Change log is shown
 
 
 ### Toolbars

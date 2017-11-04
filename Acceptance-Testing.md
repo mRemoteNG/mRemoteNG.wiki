@@ -232,53 +232,24 @@ At the moment, all acceptance testing must be performed manually. This should be
     1. Descending (there is not a button for this yet)
 
 #### Renaming tree items
-1. Folder node
-    1. Hover-rename
-       1. Select folder node
-       1. Click node once and hover mouse
-       1. Node name should become a text box and allow renaming. Rename node and enter/click somewhere else
-       1. Verify that tree node and the Config window value for the node name have correctly changed
+1. For "connection" node, "folder" node, "root" node
     1. Context menu
-       1. Right click folder node → Rename
+       1. Right click node → Rename
        1. Node name should become a text box and allow renaming. Rename node and enter/click somewhere else
-       1. Verify that tree node and the Config window value for the node name have correctly changed
+       1. Verify that tree node and the Config window value for the node name has correctly changed
     1. Config panel rename
-       1. Select folder node
+       1. Select node
        1. Modify name in the Config panel
-       1. Verify that tree node and the Config window value for the node name have correctly changed
+       1. Verify that tree node and the Config window value for the node name has correctly changed
     1. Keyboard Shortcut
        1. Select folder node and use the keyboard shortcut for renaming nodes
        1. Node name should become a text box and allow renaming. Rename node and enter/click somewhere else
-       1. Verify that tree node and the Config window value for the node name have correctly changed
-1. Connection node
-    1. Hover-rename
-       1. Select connection node
-       1. Click node once and hover mouse
-       1. Node name should become a text box and allow renaming. Rename node and enter/click somewhere else
-       1. Verify that tree node and the Config window value for the node name have correctly changed
-    1. Context menu
-       1. Right click connection node → Rename
-       1. Node name should become a text box and allow renaming. Rename node and enter/click somewhere else
-       1. Verify that tree node and the Config window value for the node name have correctly changed
-    1. Config panel rename
-       1. Select connection node
-       1. Modify name in the Config panel
-       1. Verify that tree node and the Config window value for the node name have correctly changed
-    1. Keyboard Shortcut
-       1. Select connection node and use the keyboard shortcut for renaming nodes
-       1. Node name should become a text box and allow renaming. Rename node and enter/click somewhere else
-       1. Verify that tree node and the Config window value for the node name have correctly changed
-1. Root node
-    1. Hover-rename
-       1. This rename method should not work for this node type
-    1. Context menu
-       1. The Rename menu item should be disabled or not visible for this node type
-    1. Config panel rename
-       1. The Name property should be read-only for this node type
-    1. Keyboard Shortcut
-       1. Select root node and use the keyboard shortcut for renaming nodes
-       1. Verify that nothing happens
-1. PuTTY Saved Sessions root node
+       1. Verify that tree node and the Config window value for the node name has correctly changed
+    1. Cancel rename
+        1. Begin renaming node
+        1. Press `Esc` key
+        1. Node name should not have changed
+1. For "PuTTY Saved Sessions" node and "PuTTY connection" node
     1. Hover-rename
        1. This rename method should not work for this node type
     1. Context menu
@@ -287,16 +258,6 @@ At the moment, all acceptance testing must be performed manually. This should be
        1. The Name property should be read-only for this node type
     1. Keyboard Shortcut
        1. Select PuTTY Saved Sessions root node and use the keyboard shortcut for renaming nodes
-       1. Verify that nothing happens
-1. PuTTY connection
-    1. Hover-rename
-       1. This rename method should not work for this node type
-    1. Context menu
-       1. The Rename menu item should be disabled or not visible for this node type
-    1. Config panel rename
-       1. The Name property should be read-only for this node type
-    1. Keyboard Shortcut
-       1. Select PuTTY connection node and use the keyboard shortcut for renaming nodes
        1. Verify that nothing happens
 
 #### Moving tree items

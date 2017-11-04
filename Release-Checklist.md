@@ -1,0 +1,22 @@
+The following items must be done for each release.
+
+1. Make sure all tests are passing
+1. Bump assembly version in `AssemblyInfo.cs`
+1. Update `Changelog.txt`
+1. Update `Credits.txt`
+1. Start release build in Jenkins
+1. Ensure portable version is correct size (sometimes Firefox folder isn't copied)
+1. Ensure GitHub release is correct
+   - Release name is correct
+   - Tag name set
+   - Description contains change log entries
+   - MSI and ZIP artifacts are uploaded
+   - Pre-release flag is set accordingly
+1. Publish GitHub release
+1. Update the update channel files in `gh-pages` branch
+   - `update.txt` and `update-portable.txt` for stable releases
+   - `beta-update.txt` and `beta-update-portable.txt` for beta releases
+   - `dev-update.txt` and `dev-update-portable.txt` for development releases
+1. Post about update
+   - Twitter
+   - /r/mRemoteNG

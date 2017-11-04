@@ -3,6 +3,8 @@ The following items must be done for each release.
 1. Make sure all tests are passing
 1. Bump assembly version in `AssemblyInfo.cs`
 1. Update `Changelog.txt`
+   - All code changes logged (with GitHub issue number if appropriate)
+   - Release date set
 1. Update `Credits.txt`
 1. Merge to `master` if this is a stable release
 1. Start release build in Jenkins

@@ -384,8 +384,11 @@ At the moment, all acceptance testing must be performed manually. This should be
 #### Search bar
 1. When the connection tree panel has focus, "Ctrl-F" puts cursor in search box
 1. When search box has focus, "Esc" releases focus
-1. The first match is selected as user types
-1. No item is selected if nothing matches search term
+1. Matching
+	1. The first match is selected as user types
+	1. No item is selected if nothing matches search term
+	1. Does not match root nodes (Connections or PuTTY Saved Sessions)
+	1. Matches are not case sensitive
 1. "Down arrow" selects next matching item
 1. "Up arrow" selects previous matching item
 1. "Enter" begins a connection with currently selected item

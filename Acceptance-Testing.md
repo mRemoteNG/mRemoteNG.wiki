@@ -19,7 +19,7 @@ At the moment, all acceptance testing must be performed manually. This should be
 >     - [Context Menu](#context-menu)
 >     - [Search Bar](#search-bar)
 > - [Config Panel](#config-panel)
->     - [Button Menu](#button-menu)
+>     - [Button Menu Strip](#button-menu-strip)
 >     - [Property Grid](#property-grid)
 > - [Connection Window](#connection-window)
 > - [Options window](#options-window)
@@ -397,7 +397,7 @@ At the moment, all acceptance testing must be performed manually. This should be
 
 
 ### Config Panel
-#### Button menu
+#### Button Menu Strip
 1. Categorized
 	1. Verify that when this button is toggled, the property grid is organized by category sections
 1. Alphabetical
@@ -492,7 +492,7 @@ At the moment, all acceptance testing must be performed manually. This should be
 	1. Verify that light turns red when host does not respond to ping
 	1. Verify that clicking the status light button initiates a new ping
 
-#### Property grid
+#### Property Grid
 1. Verify that properties for connections and folders are editable
 1. Right click anywhere in the property grid
 	1. Verify that menu item "Show Help Text" is available

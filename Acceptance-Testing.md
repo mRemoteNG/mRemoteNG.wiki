@@ -374,7 +374,12 @@ At the moment, all acceptance testing must be performed manually. This should be
     1. Connect (just verify that the menu item exists - thorough testing of this is done in another section)
     1. Connect with options (just verify that the menu item exists - thorough testing of this is done in another section)
     1. External Tools (just verify that the menu item exists - thorough testing of this is done in another section)
-    1. Verify that menu item "Transfer File (SSH)" is active
+    1. Transfer File (SSH)
+    	1. Verify that menu item is active for PuTTY connections
+		1. When you click it, the following items are filled in the file transfer window
+    		- Hostname
+    		- Username
+    		- Port
 
 #### Search bar
 1. When the connection tree panel has focus, "Ctrl-F" puts cursor in search box

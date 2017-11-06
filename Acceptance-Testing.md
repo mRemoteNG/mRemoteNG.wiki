@@ -19,6 +19,8 @@ At the moment, all acceptance testing must be performed manually. This should be
 >     - [Context Menu](#context-menu)
 >     - [Search Bar](#search-bar)
 > - [Config Panel](#config-panel)
+>     - [Button Menu](#button-menu)
+>     - [Property Grid](#property-grid)
 > - [Connection Window](#connection-window)
 > - [Options window](#options-window)
 > - [Quick Connect Toolbar](#quick-connect-toolbar)
@@ -395,109 +397,110 @@ At the moment, all acceptance testing must be performed manually. This should be
 
 
 ### Config Panel
-1. Button menu
-  1. Categorized
-     1. Verify that when this button is toggled, the property grid is organized by category sections
-  1. Alphabetical
-     1. Verify that when this button is toggled, the property grid is organized alphabetically by property name
-  1. Properties
-     1. Verify that this button is enabled for every connection tree node type
-        1. Root node
-        1. Connection node
-        1. Folder node
-        1. PuTTY Saved Sessions root node
-        1. PuTTY connection node
-     1. When this button is toggled, the property grid shows properties appropriate for the tree node type that is selected
-        1. Root node
-           1. Name (read-only)
-           1. Password protect
-        1. Connection node
-           1. Name
-           1. Description
-           1. Icon
-           1. Panel
-           1. Hostname/IP
-           1. Username (for most protocols)
-           1. Password (for most protocols)
-           1. Domain (for some protocols)
-           1. Protocol
-           1. Port
-           1. (Depending on protocol selected, other properties may be available)
-           1. External Tool Before
-           1. External Tool After
-           1. MAC Address
-           1. User Field
-        1. Folder node
-           1. Name
-           1. Description
-           1. Icon
-           1. Panel
-           1. Hostname/IP
-           1. Username (for most protocols)
-           1. Password (for most protocols)
-           1. Domain (for some protocols)
-           1. Protocol
-           1. Port
-           1. (Depending on protocol selected, other properties may be available)
-           1. External Tool Before
-           1. External Tool After
-           1. MAC Address
-           1. User Field
-        1. PuTTY Saved Sessions root node
-           1. Name (read-only)
-           1. Panel
-        1. PuTTY connection node
-           1. Verify that all properties are read-only
-           1. Verify that clicking a PuTTY connection node makes a link appear called "PuTTY Sessions Settings"
-           1. Verify that clicking the "PuTTY Sessions Settings" loads the selected PuTTY connection in PuTTY
-           1. Verify that clicking the "PuTTY Sessions Settings" runs the version of PuTTY used by mRemoteNG
-  1. Inheritance
-     1. Verify that the Inheritance button is disabled for items whose parent is the root node
-     1. Verify that the Inheritance button is enabled for items whose parent is NOT the root node
-     1. Verify that when setting an inheritance property to 'true', the corresponding property in the Property grid view is no longer shown. (Cannot set a value that is being inherited)
-     1. Verify that when setting an inheritance property to 'false', the corresponding property in the Property grid view is shown.
-     1. Inheritance chaining
-        1. Create a nested folder structure, ending with a connection node (folder A contains folder B, folder B contains connection C). Note: the connection node should point to a valid host - we will need to validate that the connection works.
-        1. Set folder B and connection C to inherit a verifiable property such as protocol or username
-        1. Set the correct property on folder A
-        1. Test the settings by initiating a connection with 'connection C'. (C inherits from B which inherits from A)
-        1. Verify the connection was successfully made.
-     1. Temporary inheritance disabling
-        1. Set a connection node's inheritance values to something non-default
-        1. Move the connection node to be a child of the root node
-        1. Verify that inheritance is disabled for that connection node
-        1. Move the connection node to be a child of a folder
-        1. Verify that inheritance is enabled for the connection node and set the the values you set in the first step
-  1. Default Properties
-     1. Verify all properties available for Connections/Folders are available in the default properties
-     1. Verify that new connections and folders are created with the currently set default properties view
-  1. Default Inheritance
-     1. Verify all inheritance options available for Connections/Folders are available in the default inheritance view
-     1. Verify that new connections and folders are created with the currently set default inheritance
-  1. Connection Icon
-     1. Click on icon next to the status light.
-        1. Verify that list of possible icons is shown
-        1. Click a different icon in the list
-           1. Verify that the icon next to the status light changes
-           1. Verify that the Icon property in the property grid changes
-           1. Open a connection to the server, verify that the new icon is shown in the connection tab
-     1. In the property grid, change the Icon property to something else
-        1. Verify that the icon next to the status light changes
-        1. Verify that the Icon property in the property grid changes
-        1. Open a connection to the server, verify that the new icon is shown in the connection tab
-  1. Status light
-     1. Verify that light turns green when host responds to ping
-     1. Verify that light turns red when host does not respond to ping
-     1. Verify that clicking the status light button initiates a new ping
-1. Property grid
-  1. Verify that properties for connections and folders are editable
-  1. Right click anywhere in the property grid
-     1. Verify that menu item "Show Help Text" is available
-     1. Toggle "Show Help Text" off
-        1. Verify that the Description panel in the Config panel is no longer shown
-     1. Toggle "Show Help Text" on
-        1. Verify that the Description panel in the Config panel is shown
-        1. Click a property in the property grid. Verify that the description changes to match the property you selected
+#### Button menu
+1. Categorized
+	1. Verify that when this button is toggled, the property grid is organized by category sections
+1. Alphabetical
+	1. Verify that when this button is toggled, the property grid is organized alphabetically by property name
+1. Properties
+	1. Verify that this button is enabled for every connection tree node type
+	    1. Root node
+	    1. Connection node
+	    1. Folder node
+	    1. PuTTY Saved Sessions root node
+	    1. PuTTY connection node
+	1. When this button is toggled, the property grid shows properties appropriate for the tree node type that is selected
+	    1. Root node
+	       1. Name (read-only)
+	       1. Password protect
+	    1. Connection node
+	       1. Name
+	       1. Description
+	       1. Icon
+	       1. Panel
+	       1. Hostname/IP
+	       1. Username (for most protocols)
+	       1. Password (for most protocols)
+	       1. Domain (for some protocols)
+	       1. Protocol
+	       1. Port
+	       1. (Depending on protocol selected, other properties may be available)
+	       1. External Tool Before
+	       1. External Tool After
+	       1. MAC Address
+	       1. User Field
+	    1. Folder node
+	       1. Name
+	       1. Description
+	       1. Icon
+	       1. Panel
+	       1. Hostname/IP
+	       1. Username (for most protocols)
+	       1. Password (for most protocols)
+	       1. Domain (for some protocols)
+	       1. Protocol
+	       1. Port
+	       1. (Depending on protocol selected, other properties may be available)
+	       1. External Tool Before
+	       1. External Tool After
+	       1. MAC Address
+	       1. User Field
+	    1. PuTTY Saved Sessions root node
+	       1. Name (read-only)
+	       1. Panel
+	    1. PuTTY connection node
+	       1. Verify that all properties are read-only
+	       1. Verify that clicking a PuTTY connection node makes a link appear called "PuTTY Sessions Settings"
+	       1. Verify that clicking the "PuTTY Sessions Settings" loads the selected PuTTY connection in PuTTY
+	       1. Verify that clicking the "PuTTY Sessions Settings" runs the version of PuTTY used by mRemoteNG
+1. Inheritance
+	1. Verify that the Inheritance button is disabled for items whose parent is the root node
+	1. Verify that the Inheritance button is enabled for items whose parent is NOT the root node
+	1. Verify that when setting an inheritance property to 'true', the corresponding property in the Property grid view is no longer shown. (Cannot set a value that is being inherited)
+	1. Verify that when setting an inheritance property to 'false', the corresponding property in the Property grid view is shown.
+	1. Inheritance chaining
+	    1. Create a nested folder structure, ending with a connection node (folder A contains folder B, folder B contains connection C). Note: the connection node should point to a valid host - we will need to validate that the connection works.
+	    1. Set folder B and connection C to inherit a verifiable property such as protocol or username
+	    1. Set the correct property on folder A
+	    1. Test the settings by initiating a connection with 'connection C'. (C inherits from B which inherits from A)
+	    1. Verify the connection was successfully made.
+	1. Temporary inheritance disabling
+	    1. Set a connection node's inheritance values to something non-default
+	    1. Move the connection node to be a child of the root node
+	    1. Verify that inheritance is disabled for that connection node
+	    1. Move the connection node to be a child of a folder
+	    1. Verify that inheritance is enabled for the connection node and set the the values you set in the first step
+1. Default Properties
+	1. Verify all properties available for Connections/Folders are available in the default properties
+	1. Verify that new connections and folders are created with the currently set default properties view
+1. Default Inheritance
+	1. Verify all inheritance options available for Connections/Folders are available in the default inheritance view
+	1. Verify that new connections and folders are created with the currently set default inheritance
+1. Connection Icon
+	1. Click on icon next to the status light.
+	    1. Verify that list of possible icons is shown
+	    1. Click a different icon in the list
+	       1. Verify that the icon next to the status light changes
+	       1. Verify that the Icon property in the property grid changes
+	       1. Open a connection to the server, verify that the new icon is shown in the connection tab
+ 1. In the property grid, change the Icon property to something else
+    1. Verify that the icon next to the status light changes
+    1. Verify that the Icon property in the property grid changes
+    1. Open a connection to the server, verify that the new icon is shown in the connection tab
+1. Status light
+	1. Verify that light turns green when host responds to ping
+	1. Verify that light turns red when host does not respond to ping
+	1. Verify that clicking the status light button initiates a new ping
+
+#### Property grid
+1. Verify that properties for connections and folders are editable
+1. Right click anywhere in the property grid
+	1. Verify that menu item "Show Help Text" is available
+	1. Toggle "Show Help Text" off
+    	1. Verify that the Description panel in the Config panel is no longer shown
+	1. Toggle "Show Help Text" on
+	    1. Verify that the Description panel in the Config panel is shown
+	    1. Click a property in the property grid. Verify that the description changes to match the property you selected
 
 
 ### Connection Window

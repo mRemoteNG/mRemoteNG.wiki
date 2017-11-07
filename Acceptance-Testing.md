@@ -495,214 +495,223 @@ At the moment, all acceptance testing must be performed manually. This should be
 
 
 ### Options window
-1. Startup/Exit page
-  1. Save connections on exit
-     1. Setting ON:   Verify that connections are saved when exiting the app
-     1. Setting OFF: Verify that changes are not automatically saved when exiting the app
-  1. Reconnect to previously opened sessions on startup
-     1. Setting ON:
+#### Startup/Exit page
+1. Save connections on exit
+    1. Setting ON:   Verify that connections are saved when exiting the app
+    1. Setting OFF: Verify that changes are not automatically saved when exiting the app
+1. Reconnect to previously opened sessions on startup
+    1. Setting ON:
         1. Open a connection
         1. Close mRemoteNG
         1. Open mRemoteNG
         1. Verify that previous connection opens automatically
-     1. Setting OFF:
+    1. Setting OFF:
         1. Open a connection
         1. Close mRemoteNG
         1. Open mRemoteNG
         1. Verify that previous connection does not open automatically
-  1. Allow only a single instance of the application
-      1. Setting ON:
+1. Allow only a single instance of the application
+    1. Setting ON:
         1. Close and reopen mRemoteNG
         1. Try to open another instance of mRemoteNG. Verify that only one instance is open.
         1. If mRemoteNG was minimized, it should be un-minimized and brought into focus
-  1. Check proper installation of components at startup
-     1. Setting ON:
+1. Check proper installation of components at startup
+    1. Setting ON:
         1. Open mRemoteNG
         1. Verify that the Components Check panel is opened automatically
-     1. Setting OFF:
+    1. Setting OFF:
         1. Open mRemoteNG
         1. Verify that the Components Check panel is NOT opened automatically
-1. Appearance page
-  1. Language
-     1. Specify a language
+
+#### Appearance page
+1. Language
+    1. Specify a language
         1. Change language to something other than your local language
         1. Restart mRemoteNG
         1. Verify that language is being used for localized strings (menus/context items/etc)
-     1. Automatic language
+    1. Automatic language
         1. Choose Automatically detect
         1. Restart mRemoteNG
         1. Verify that your local language is being used for localized strings (menus/context items/etc)
-  1. Show description tooltips in connection tree
-     1. Setting ON:
+1. Show description tooltips in connection tree
+    1. Setting ON:
         1. Ensure a node in the connections tree has a Description set in the Config window
         1. Hover the mouse over that node in the tree
         1. Verify that a tool tip pops up for that node that contains the text provided in the Description property.
         1. Verify that moving the mouse off the node makes the tool tip disappear
-     1. Setting OFF:
+    1. Setting OFF:
         1. Ensure a node in the connections tree has a Description set in the Config window
         1. Hover the mouse over that node in the tree
         1. Verify that no tool tip appears
-  1. Show full connections file path in window title
-     1. Setting ON: Verify that the mRemoteNG window title contains the fully qualified path to the current connections file
-     1. Setting OFF: Verify that the mRemoteNG window title contains only the file name of the current connections file
-  1. Always show System Tray Icon
-     1. Setting ON: Verify that the mRemoteNG icon appears in the System Tray
-     1. Setting OFF: Verify that the mRemoteNG icon does not appear in the System Tray
-  1. Minimize to System Tray
-     1. Setting ON:
+1. Show full connections file path in window title
+    1. Setting ON: Verify that the mRemoteNG window title contains the fully qualified path to the current connections file
+    1. Setting OFF: Verify that the mRemoteNG window title contains only the file name of the current connections file
+1. Always show System Tray Icon
+    1. Setting ON: Verify that the mRemoteNG icon appears in the System Tray
+    1. Setting OFF: Verify that the mRemoteNG icon does not appear in the System Tray
+1. Minimize to System Tray
+    1. Setting ON:
         1. Minimize mRemoteNG
         1. Verify that the mRemoteNG icon appears in the System Tray
         1. Double click the mRemoteNG icon in the System Tray
         1. Verify that mRemoteNG is un-minimized and the System Tray icon disappears
-     1. Setting OFF:
+    1. Setting OFF:
         1. Minimize mRemoteNG
         1. Verify that mRemoteNG minimizes to the task bar and no icon is created in the System Tray
-1. Tabs & Panels page
-  1. Always show panel tabs
-     1. Setting ON:
+
+#### Tabs & Panels page
+1. Always show panel tabs
+    1. Setting ON:
         1. Create one connection panel (ensure only one connection panel exists)
         1. Verify that you can see the panel tab
-     1. Setting OFF:
+    1. Setting OFF:
         1. Create one connection panel (ensure only one connection panel exists)
         1. Verify that you can NOT see the panel tab
-  1. Open new tab to the right of the currently selected tab
-     1. Setting ON:
+1. Open new tab to the right of the currently selected tab
+    1. Setting ON:
         1. Initiate 2 connections
         1. Select the left-most connection
         1. Initiate another connection
         1. Verify that the third connection was created between the first two connections (to the right of the left-most connection). (C1, C3, C2)
-     1. Setting OFF:
+    1. Setting OFF:
         1. Initiate 2 connections
         1. Select the left-most connection
         1. Initiate another connection
         1. Verify that the third connection was created at the furthest right position (C1, C2, C3)
-  1. Show logon information on tab names
-     1. Setting ON:
+1. Show logon information on tab names
+    1. Setting ON:
         1. Connect to a host using the connection tree - ensure the node had the username property set
         1. Verify that the connection tab name contains text similar to "<ConnectionName> (<domain>\<username>)"
-     1. Setting OFF:
+    1. Setting OFF:
         1. Connect to a host using the connection tree - ensure the node had the username property set
         1. Verify that the connection tab name DOES NOT contain text similar to "<ConnectionName> (<domain>\<username>)"
-  1. Show protocols on tab names
-     1. Setting ON:
+1. Show protocols on tab names
+    1. Setting ON:
         1. Connect to a host
         1. Verify that the connection tab name contains text similar to "<Protocol>: <ConnectionName>"
-     1. Setting OFF:
+    1. Setting OFF:
         1. Connect to a host
         1. Verify that the connection tab name DOES NOT contain text similar to "<Protocol>: <ConnectionName>"
-  1. Identify quick connect tabs by adding the prefix "Quick:"
-     1. Setting ON:
+1. Identify quick connect tabs by adding the prefix "Quick:"
+    1. Setting ON:
         1. Connect to a host using the Quick Connect toolbar
         1. Verify that the connection tab name contains text similar to "Quick: <ConnectionName>"
-     1. Setting OFF:
+    1. Setting OFF:
         1. Connect to a host using the Quick Connect toolbar
         1. Verify that the connection tab name DOES NOT contain text similar to "Quick: <ConnectionName>"
-  1. Double click on tab closes it
-     1. Setting ON:
+1. Double click on tab closes it
+    1. Setting ON:
         1. Connect to a host
         1. Double click the connection tab
         1. Verify that the connection closes (or that a warning popup is shown for closing the connection)
-     1. Setting OFF:
+    1. Setting OFF:
         1. Connect to a host
         1. Double click the connection tab
         1. Verify that nothing happens
-  1. Always show panel selection dialog when opening connections
-     1. Setting ON:
+1. Always show panel selection dialog when opening connections
+    1. Setting ON:
         1. Connect to a host
         1. Verify that the popup box is shown for selecting a panel
         1. Select a panel
         1. Verify that the new connection is docked to the panel you selected
-     1. Setting OFF:
+    1. Setting OFF:
         1. Connect to a host
         1. Verify that the connection is docked to your currently selected panel or a new default panel is provided without a popup box
-  1. Use only Notifications panel (no messagebox popups)
-     1. Setting ON:
+1. Use only Notifications panel (no messagebox popups)
+    1. Setting ON:
         1. Attempt to connect to a server that doesn't exist
         1. Verify that no error box pops up
         1. Verify that the Notifications panels has a message about not being able to connect
-     1. Setting OFF:
+    1. Setting OFF:
         1. Attempt to connect to a server that doesn't exist
         1. Verify that an error box pops up with a message about not being able to connect
-  1. Switch to Notifications panel on:
-     1. Informations
+1. Switch to Notifications panel on:
+    1. Informations
         1. Setting ON:
         1. Setting OFF:
-     1. Warnings
+    1. Warnings
         1. Setting ON:
         1. Setting OFF:
-     1. Errors
+    1. Errors
         1. Setting ON:
         1. Setting OFF:
-1. Connections page
-  1. Single click on connection opens it
-     1. Setting ON:
+
+#### Connections page
+1. Single click on connection opens it
+    1. Setting ON:
         1. Click on a connection node in the connection tree (single click)
         1. Verify that the connection is initiated
-     1. Setting OFF:
+    1. Setting OFF:
         1. Click on a connection node in the connection tree (single click)
         1. Verify that the connection is only selected in the tree
-  1. Single click on opened connection switches to it
-     1. Setting ON:
+1. Single click on opened connection switches to it
+    1. Setting ON:
         1. Open 2 connections from the connection tree
         1. Click between the connections in the connection tree (single click)
         1. Verify that clicking an open connection in the connection tree switches to its connection tab
-     1. Setting OFF:
+    1. Setting OFF:
         1. Open 2 connections from the connection tree
         1. Click between the connections in the connection tree (single click)
         1. Verify that clicking an open connection in the connection tree just selects that node in the tree. No changes should be made to the active connection tab.
-  1. Set hostname like display name when creating new connections
-     1. Setting ON:
+1. Set hostname like display name when creating new connections
+    1. Setting ON:
         1. Create a new connection node in the connection tree
         1. Rename the connection node
         1. Verify that the "Hostname/IP" property for the connection is the same as the "Name" property
-     1. Setting OFF:
+    1. Setting OFF:
         1. Create a new connection node in the connection tree
         1. Rename the connection node
         1. Verify that the "Hostname/IP" property does not change
-  1. RDP Reconnection Count
-  1. Auto Save every # Minutes
-  1. For empty Username, Password or Domain fields use:
-     1. no information
-     1. my current credentials (windows logon info)
-     1. the following
-  1. When closing connections
-     1. Warn me when closing connections
-     1. Warn me only when closing multiple connections
-     1. Warn me only when exiting mRemoteNG
-     1. Do not warn me when closing connections
-1. SQL Server page
-  1. Just verify that this page exists. More in-depth testing will be performed in another section
-1. Updates page
-  1. Check for updates and announcements
-     1. Daily
-     1. Weekly
-     1. Monthly
-  1. Check Now
-  1. Use a proxy server to connect
-1. Theme page
-  1. Change the theme
-  1. Add a theme
-  1. Default theme
-1. Advanced page
-  1. Write log file (mRemoteNG.log)
-     1. Setting ON:
-     1. Setting OFF:
-  1. Encrypt complete connection file
-     1. Setting ON:
-     1. Setting OFF:
-  1. Automatically get session information
-     1. Setting ON:
-     1. Setting OFF:
-  1. Automatically try to reconnect when disconnected from server (RDP & ICA only)
-     1. Setting ON:
-     1. Setting OFF:
-  1. Use custom PuTTY path
-     1. Setting ON:
-     1. Setting OFF:
-  1. Launch PuTTY
-     1. Verify that clicking this button launches the version of PuTTY used by mRemoteNG
-  1. Maximum PuTTY wait time
-  1. XULRunner path
+1. RDP Reconnection Count
+1. Auto Save every # Minutes
+1. For empty Username, Password or Domain fields use:
+    1. no information
+    1. my current credentials (windows logon info)
+    1. the following
+1. When closing connections
+    1. Warn me when closing connections
+    1. Warn me only when closing multiple connections
+    1. Warn me only when exiting mRemoteNG
+    1. Do not warn me when closing connections
+
+#### SQL Server page
+    1. Just verify that this page exists. More in-depth testing will be performed in another section
+
+#### Updates page
+1. Check for updates and announcements
+    1. Daily
+    1. Weekly
+    1. Monthly
+1. Check Now
+1. Use a proxy server to connect
+
+#### Theme page
+1. Change the theme
+1. Add a theme
+1. Default theme
+
+#### Advanced page
+1. Write log file (mRemoteNG.log)
+    1. Setting ON:
+        1. Messages should be written to log file
+    1. Setting OFF:
+        1. No messages should be written to log file
+1. Encrypt complete connection file
+    1. Setting ON:
+    1. Setting OFF:
+1. Automatically get session information
+    1. Setting ON:
+    1. Setting OFF:
+1. Automatically try to reconnect when disconnected from server (RDP & ICA only)
+    1. Setting ON:
+    1. Setting OFF:
+1. Use custom PuTTY path
+    1. Setting ON:
+    1. Setting OFF:
+1. Launch PuTTY
+    1. Verify that clicking this button launches the version of PuTTY used by mRemoteNG
+1. Maximum PuTTY wait time
+1. XULRunner path
 
 
 ### Quick Connect Toolbar

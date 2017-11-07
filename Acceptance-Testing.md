@@ -35,12 +35,15 @@ At the moment, all acceptance testing must be performed manually. This should be
 1. Load with confCons in standard location
 1. Load with confCons in a custom location
 1. Load without any standard location confCons file available
-   - Should create new file in standard location
+    - Should create new file in standard location
 1. Load without any custom location confCons file available
-   - Should create new file in custom location
+    - Should create new file in custom location
 1. Load with corrupt confCons
-   - Should see error message about not being able to load. mRemoteNG exits.
+    - Should see error message about not being able to load. mRemoteNG exits.
 1. Load with encrypted confCons
+1. Load using [[Command Line Switches]]
+    1. Test with each switch by itself
+    1. Test combinations of switches
 1. Load from SQL database
 
 

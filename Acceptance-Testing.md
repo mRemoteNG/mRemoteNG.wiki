@@ -511,7 +511,10 @@ At the moment, all acceptance testing must be performed manually. This should be
         1. Open mRemoteNG
         1. Verify that previous connection does not open automatically
   1. Allow only a single instance of the application
-     1. What is this supposed to do?
+      1. Setting ON:
+        1. Close and reopen mRemoteNG
+        1. Try to open another instance of mRemoteNG. Verify that only one instance is open.
+        1. If mRemoteNG was minimized, it should be un-minimized and brought into focus
   1. Check proper installation of components at startup
      1. Setting ON:
         1. Open mRemoteNG

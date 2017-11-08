@@ -22,6 +22,7 @@ The following items must be done for each release.
    - `update.txt` and `update-portable.txt` for stable releases
    - `beta-update.txt` and `beta-update-portable.txt` for beta releases
    - `dev-update.txt` and `dev-update-portable.txt` for development releases
+1. Update the download shield icons in the `README.md` file
 1. Post about update
    - Twitter
    - /r/mRemoteNG

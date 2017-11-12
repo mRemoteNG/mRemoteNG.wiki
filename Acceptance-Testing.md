@@ -47,10 +47,10 @@ At the moment, all acceptance testing must be performed manually. This should be
 ### Loading the program
 1. Load with confCons in standard location
 1. Load with confCons in a custom location
-1. Load without any standard location confCons file available
-    - Should create new file in standard location
-1. Load without any custom location confCons file available
-    - Should create new file in custom location
+1. Loading without any confCons file available (standard location/custom location) should prompt for what to do
+    - Create new file
+    - Load existing file
+    - Exit
 1. Load with corrupt confCons
     - Should see error message about not being able to load. mRemoteNG exits.
 1. Load with encrypted confCons

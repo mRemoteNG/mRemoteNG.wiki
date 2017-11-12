@@ -388,20 +388,20 @@ At the moment, all acceptance testing must be performed manually. This should be
     1. Connect with options (just verify that the menu item exists - thorough testing of this is done in another section)
     1. External Tools (just verify that the menu item exists - thorough testing of this is done in another section)
     1. Transfer File (SSH)
-    	1. Verify that menu item is active for PuTTY connections
-		1. When you click it, the following items are filled in the file transfer window
-    		- Hostname
-    		- Username
-    		- Port
+      1. Verify that menu item is active for PuTTY connections
+    1. When you click it, the following items are filled in the file transfer window
+        - Hostname
+        - Username
+        - Port
 
 #### Search bar
 1. When the connection tree panel has focus, "Ctrl-F" puts cursor in search box
 1. When search box has focus, "Esc" releases focus
 1. Matching
-	1. The first match is selected as user types
-	1. No item is selected if nothing matches search term
-	1. Does not match root nodes (Connections or PuTTY Saved Sessions)
-	1. Matches are not case sensitive
+  1. The first match is selected as user types
+  1. No item is selected if nothing matches search term
+  1. Does not match root nodes (Connections or PuTTY Saved Sessions)
+  1. Matches are not case sensitive
 1. "Down arrow" selects next matching item
 1. "Up arrow" selects previous matching item
 1. "Enter" begins a connection with currently selected item
@@ -410,92 +410,92 @@ At the moment, all acceptance testing must be performed manually. This should be
 ### Config Panel
 #### Button Menu Strip
 1. Categorized
-	1. Verify that when this button is toggled, the property grid is organized by category sections
+  1. Verify that when this button is toggled, the property grid is organized by category sections
 1. Alphabetical
-	1. Verify that when this button is toggled, the property grid is organized alphabetically by property name
+  1. Verify that when this button is toggled, the property grid is organized alphabetically by property name
 1. Properties
-	1. Verify that this button is enabled for every connection tree node type
-	    1. Root node
-	    1. Connection node
-	    1. Folder node
-	    1. PuTTY Saved Sessions root node
-	    1. PuTTY connection node
-	1. When this button is toggled, the property grid shows properties appropriate for the tree node type that is selected
-	    1. Root node
-	       1. Name (read-only)
-	       1. Password protect
-	    1. Connection node and Folder node
-	       1. Name
-	       1. Description
-	       1. Icon
-	       1. Panel
-	       1. Hostname/IP
-	       1. Username (for most protocols)
-	       1. Password (for most protocols)
-	       1. Domain (for some protocols)
-	       1. Protocol
-	       1. Port
-	       1. (Depending on protocol selected, other properties may be available)
-	       1. External Tool Before
-	       1. External Tool After
-	       1. MAC Address
-	       1. User Field
-	    1. PuTTY Saved Sessions root node
-	       1. Name (read-only)
-	       1. Panel
-	    1. PuTTY connection node
-	       1. Verify that all properties are read-only
-	       1. Verify that clicking a PuTTY connection node makes a link appear called "PuTTY Sessions Settings"
-	       1. Verify that clicking the "PuTTY Sessions Settings" loads the selected PuTTY connection in PuTTY
-	       1. Verify that clicking the "PuTTY Sessions Settings" runs the version of PuTTY used by mRemoteNG
+  1. Verify that this button is enabled for every connection tree node type
+      1. Root node
+      1. Connection node
+      1. Folder node
+      1. PuTTY Saved Sessions root node
+      1. PuTTY connection node
+  1. When this button is toggled, the property grid shows properties appropriate for the tree node type that is selected
+      1. Root node
+         1. Name (read-only)
+         1. Password protect
+      1. Connection node and Folder node
+         1. Name
+         1. Description
+         1. Icon
+         1. Panel
+         1. Hostname/IP
+         1. Username (for most protocols)
+         1. Password (for most protocols)
+         1. Domain (for some protocols)
+         1. Protocol
+         1. Port
+         1. (Depending on protocol selected, other properties may be available)
+         1. External Tool Before
+         1. External Tool After
+         1. MAC Address
+         1. User Field
+      1. PuTTY Saved Sessions root node
+         1. Name (read-only)
+         1. Panel
+      1. PuTTY connection node
+         1. Verify that all properties are read-only
+         1. Verify that clicking a PuTTY connection node makes a link appear called "PuTTY Sessions Settings"
+         1. Verify that clicking the "PuTTY Sessions Settings" loads the selected PuTTY connection in PuTTY
+         1. Verify that clicking the "PuTTY Sessions Settings" runs the version of PuTTY used by mRemoteNG
 1. Inheritance
-	1. Verify that the Inheritance button is disabled for items whose parent is the root node
-	1. Verify that the Inheritance button is enabled for items whose parent is NOT the root node
-	1. Verify that when setting an inheritance property to 'true', the corresponding property in the Property grid view is no longer shown. (Cannot set a value that is being inherited)
-	1. Verify that when setting an inheritance property to 'false', the corresponding property in the Property grid view is shown.
-	1. Inheritance chaining
-	    1. Create a nested folder structure, ending with a connection node (folder A contains folder B, folder B contains connection C). Note: the connection node should point to a valid host - we will need to validate that the connection works.
-	    1. Set folder B and connection C to inherit a verifiable property such as protocol or username
-	    1. Set the correct property on folder A
-	    1. Test the settings by initiating a connection with 'connection C'. (C inherits from B which inherits from A)
-	    1. Verify the connection was successfully made.
-	1. Temporary inheritance disabling
-	    1. Set a connection node's inheritance values to something non-default
-	    1. Move the connection node to be a child of the root node
-	    1. Verify that inheritance is disabled for that connection node
-	    1. Move the connection node to be a child of a folder
-	    1. Verify that inheritance is enabled for the connection node and set the the values you set in the first step
+  1. Verify that the Inheritance button is disabled for items whose parent is the root node
+  1. Verify that the Inheritance button is enabled for items whose parent is NOT the root node
+  1. Verify that when setting an inheritance property to 'true', the corresponding property in the Property grid view is no longer shown. (Cannot set a value that is being inherited)
+  1. Verify that when setting an inheritance property to 'false', the corresponding property in the Property grid view is shown.
+  1. Inheritance chaining
+      1. Create a nested folder structure, ending with a connection node (folder A contains folder B, folder B contains connection C). Note: the connection node should point to a valid host - we will need to validate that the connection works.
+      1. Set folder B and connection C to inherit a verifiable property such as protocol or username
+      1. Set the correct property on folder A
+      1. Test the settings by initiating a connection with 'connection C'. (C inherits from B which inherits from A)
+      1. Verify the connection was successfully made.
+  1. Temporary inheritance disabling
+      1. Set a connection node's inheritance values to something non-default
+      1. Move the connection node to be a child of the root node
+      1. Verify that inheritance is disabled for that connection node
+      1. Move the connection node to be a child of a folder
+      1. Verify that inheritance is enabled for the connection node and set the the values you set in the first step
 1. Default Properties
-	1. Verify all properties available for Connections/Folders are available in the default properties
-	1. Verify that new connections and folders are created with the currently set default properties view
+  1. Verify all properties available for Connections/Folders are available in the default properties
+  1. Verify that new connections and folders are created with the currently set default properties view
 1. Default Inheritance
-	1. Verify all inheritance options available for Connections/Folders are available in the default inheritance view
-	1. Verify that new connections and folders are created with the currently set default inheritance
+  1. Verify all inheritance options available for Connections/Folders are available in the default inheritance view
+  1. Verify that new connections and folders are created with the currently set default inheritance
 1. Connection Icon
-	1. Click on icon next to the status light.
-	    1. Verify that list of possible icons is shown
-	    1. Click a different icon in the list
-	       1. Verify that the icon next to the status light changes
-	       1. Verify that the Icon property in the property grid changes
-	       1. Open a connection to the server, verify that the new icon is shown in the connection tab
+  1. Click on icon next to the status light.
+      1. Verify that list of possible icons is shown
+      1. Click a different icon in the list
+         1. Verify that the icon next to the status light changes
+         1. Verify that the Icon property in the property grid changes
+         1. Open a connection to the server, verify that the new icon is shown in the connection tab
  1. In the property grid, change the Icon property to something else
     1. Verify that the icon next to the status light changes
     1. Verify that the Icon property in the property grid changes
     1. Open a connection to the server, verify that the new icon is shown in the connection tab
 1. Status light
-	1. Verify that light turns green when host responds to ping
-	1. Verify that light turns red when host does not respond to ping
-	1. Verify that clicking the status light button initiates a new ping
+  1. Verify that light turns green when host responds to ping
+  1. Verify that light turns red when host does not respond to ping
+  1. Verify that clicking the status light button initiates a new ping
 
 #### Property Grid
 1. Verify that properties for connections and folders are editable
 1. Right click anywhere in the property grid
-	1. Verify that menu item "Show Help Text" is available
-	1. Toggle "Show Help Text" off
-    	1. Verify that the Description panel in the Config panel is no longer shown
-	1. Toggle "Show Help Text" on
-	    1. Verify that the Description panel in the Config panel is shown
-	    1. Click a property in the property grid. Verify that the description changes to match the property you selected
+  1. Verify that menu item "Show Help Text" is available
+  1. Toggle "Show Help Text" off
+      1. Verify that the Description panel in the Config panel is no longer shown
+  1. Toggle "Show Help Text" on
+      1. Verify that the Description panel in the Config panel is shown
+      1. Click a property in the property grid. Verify that the description changes to match the property you selected
 
 
 ### Connection Window
@@ -741,40 +741,78 @@ At the moment, all acceptance testing must be performed manually. This should be
 
 
 ### External Programs
-1. Clicking "New" button adds an item to the list
-    1. Focus is immediately given to the "Display name" text box
-1. Changing the given item in the editor area also changes the list view
-    1. Display name
-    1. Filename
-    1. Arguments
-    1. Wait for exit
-    1. Try to integrate
-1. Clicking "Delete" button removes selected item
-1. Starting external tools
+#### List view
+1. Can group/ungroup items
+1. Can sort by any column
+1. Can edit cells in list view with hotkey `F2`
+1. Editing a cell in the list view updates the appropriate editor area control
+1. Toggling `Show On Toolbar` makes the tool appear/disappear from toolbar
+
+#### Bottom edit area
+1. Editing a control updates the appropriate cell in the table
+1. When Try to Integrate is checked, the Wait for Exit checkbox is disabled (greyed out)
+1. File name -> `Browse` fills in text box with chosen file path
+1. Working directory -> `Browse` fills in text box with chosen folder path
+1. Toggling `Show On Toolbar` makes the tool appear/disappear from toolbar
+
+#### Context menu / button menu
+1. New button
+    1. Always enabled, even if no tool selected
+    1. Clicking "New" button adds an item to the list
+        1. Focus is immediately given to the "Display name" text box
+    1. Hotkey `Shift` + `F4` adds a new item
+1. Delete button
+    1. Disabled when no tool selected
+    1. Enabled when one or more tools selected
+    1. Select one tool, clicking Delete should remove the tool
+    1. Select multiple tools, clicking `Delete` should remove all selected tools
+    1. After deleting an item that isnt the bottom-most item, the next item in the list should be selected
+    1. After deleting an item that is the bottom-most item, the new bottom-most item will be selected
+    1. After deleting the last item from the list, no items will be selected. The editor controls will be cleared
+    1. Hotkey `Del` attempts to delete item
+1. Launch button
+    1. Disabled when no tool selected
+    1. Enabled when one or more tools selected
+    1. Select one tool, clicking Launch should start the tool
+    1. Select multiple tools, clicking Launch should start all selected tools
+
+#### Starting external tools
+1. File path
     1. Starting tool without file path does nothing
     1. Starting tool with valid file path works
-1. Arguments (test with cmd.exe)
-    1. Normal text arguments are passed to application
-        1. `/k echo hello world`
-    1. Special arguments are replaced by connection info data when the external tool is run against a connection info (right click connection tree entry and select external tool)
-        1. `%NAME%`
-        1. `%HOSTNAME%`
-        1. `%PORT%`
-        1. `%USERNAME%`
-        1. `%PASSWORD%`
-        1. `%DOMAIN%`
-        1. `%DESCRIPTION%`
-        1. `%MACADDRESS%`
-        1. `%USERFIELD%`
-    1. Environment variables are also expanded
-        1. `%PATH%`
-    1. Can access environment variables that overlap with mRemoteNG variables by using `\%`
-        1. `\%HOSTNAME\%` (shows current machine name, not connection info hostname)
-        1. `\%USERNAME\%` (shows current user name, not connection info username)
-1. Can integrate the following programs (their window is always shown within ours):
-    1. Notepad (tests normal hwnd handle programs)
-1. Can integrate the following programs (their window is always shown within ours):
-    1. Notepad (tests normal hwnd handle programs)
+1. Working directory
+    1. When `Working Directory` is set, app starts in that directory
+    1. When `Working Directory` is not set, app starts in its default directory
+1. Wait for exit
+    1. When checked, mRemoteNG will not respond to input until external app exits
+    1. When not checked, mRemoteNG responds to user input as normal
+1. Run elevated
+    1. When checked, app is run as administrator
+    1. When not checked, app is run as current user
+1. Try to Integrate
+    1. When checked, the following external apps start up within mRemoteNG (can check more, these are bare minimum)
+        1. Notepad
+        1. Cmd.exe
+    1. When not checked, external apps start in their own windows (outside of mRemoteNG)
+
+#### Arguments (test with cmd.exe)
+1. Normal text arguments are passed to application
+    1. `/k echo hello world`
+1. Special arguments are replaced by connection info data when the external tool is run against a connection info (right click connection tree entry and select external tool)
+    1. `%NAME%`
+    1. `%HOSTNAME%`
+    1. `%PORT%`
+    1. `%USERNAME%`
+    1. `%PASSWORD%`
+    1. `%DOMAIN%`
+    1. `%DESCRIPTION%`
+    1. `%MACADDRESS%`
+    1. `%USERFIELD%`
+1. Environment variables are also expanded
+    1. `%PATH%`
+1. Can access environment variables that overlap with mRemoteNG variables by using `\%`
+    1. `\%HOSTNAME\%` (shows current machine name, not connection info hostname)
+    1. `\%USERNAME\%` (shows current user name, not connection info username)
 
 
 ### Port Scan

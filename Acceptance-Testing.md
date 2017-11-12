@@ -33,6 +33,11 @@ At the moment, all acceptance testing must be performed manually. This should be
 >     - [Advanced page](#advanced-page)
 > - [Quick Connect Toolbar](#quick-connect-toolbar)
 > - [External Programs](#external-programs)
+>     - [List view](#list-view)
+>     - [Bottom edit area](#bottom-edit-area)
+>     - [Context menu / button menu](#context-menu--button-menu)
+>     - [Starting external tools](#starting-external-tools)
+>     - [Arguments](#arguments)
 > - [Port Scan](#port-scan)
 > - [SSH File Transfer](#ssh-file-transfer)
 > - [Miscellaneous tests](#miscellaneous-tests)
@@ -795,7 +800,7 @@ At the moment, all acceptance testing must be performed manually. This should be
         1. Cmd.exe
     1. When not checked, external apps start in their own windows (outside of mRemoteNG)
 
-#### Arguments (test with cmd.exe)
+#### Arguments
 1. Normal text arguments are passed to application
     1. `/k echo hello world`
 1. Special arguments are replaced by connection info data when the external tool is run against a connection info (right click connection tree entry and select external tool)

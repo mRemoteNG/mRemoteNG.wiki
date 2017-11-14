@@ -57,6 +57,9 @@ At the moment, all acceptance testing must be performed manually. This should be
 1. Load using [[Command Line Switches]]
     1. Test with each switch by itself
     1. Test combinations of switches
+    1. Test loading confCons from
+        1. Local path
+        1. Network UNC path (\\server\folder)
 1. Load from SQL database
 
 
@@ -785,6 +788,8 @@ At the moment, all acceptance testing must be performed manually. This should be
 1. File path
     1. Starting tool without file path does nothing
     1. Starting tool with valid file path works
+        1. Test with local path
+        1. Test with network UNC path (\\server\folder)
 1. Working directory
     1. When `Working Directory` is set, app starts in that directory
     1. When `Working Directory` is not set, app starts in its default directory

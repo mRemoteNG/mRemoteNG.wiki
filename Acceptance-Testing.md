@@ -57,9 +57,9 @@ At the moment, all acceptance testing must be performed manually. This should be
 1. Load using [[Command Line Switches]]
     1. Test with each switch by itself
     1. Test combinations of switches
-    1. Test loading confCons from
-        1. Local path
-        1. Network UNC path (\\server\folder)
+    1. Test loading confCons with /c switch
+        1. From local path
+        1. From network UNC path (\\server\folder)
 1. Load from SQL database
 
 

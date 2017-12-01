@@ -10,7 +10,7 @@
 
 ## Prerequisites
 
-- [Microsoft .NET Framework 4.0](https://www.microsoft.com/en-us/download/details.aspx?id=17851)
+- [Microsoft .NET Framework 4.6](https://www.microsoft.com/en-us/download/details.aspx?id=48130)
 - Microsoft Terminal Services Client 8.0 or later.
   - Needed if you use RDP. mstscax.dll and/or msrdp.ocx must be registered.
   - Included with newer Windows versions. [KB2574819](https://support.microsoft.com/en-us/kb/2574819) AND either [KB2592687](https://support.microsoft.com/en-us/kb/2592687) or [KB2923545](https://support.microsoft.com/en-us/kb/2923545) is required for Windows 7/Windows Server 2008 R2

@@ -19,7 +19,7 @@ The following items must be done for each release.
 1. Publish GitHub release
 1. Ensure links are updated on https://mremoteng.org/download
    - If not, run the `GitHub Pages` job on Jenkins
-1. Close the release milestone in GitHub
+1. Close the release milestone in GitHub if this is a stable release
 1. Update the update channel files in `gh-pages` branch
    - `update.txt` and `update-portable.txt` for stable releases
    - `beta-update.txt` and `beta-update-portable.txt` for beta releases

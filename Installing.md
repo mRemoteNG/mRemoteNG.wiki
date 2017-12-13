@@ -18,6 +18,10 @@ You can specify these properties by running the installer from the cmd line in t
 #### Install to a custom folder
 `msiexec /i C:\Path\To\mRemoteNG-Installer.msi INSTALLDIR="D:\Work Apps\mRemoteNG"`
 
+
+#### Ignore prerequisites during a normal install
+`msiexec /i C:\Path\To\mRemoteNG-Installer.msi IGNOREPREREQUISITES=1`
+
 #### Ignore prerequisites during a silent install
 `msiexec /i C:\Path\To\mRemoteNG-Installer.msi /qn IGNOREPREREQUISITES=1`
 

@@ -25,3 +25,8 @@
 |------|----------|
 | [Windows Installer Guide](https://msdn.microsoft.com/en-us/library/aa372845%28v=vs.85%29.aspx) | Microsoft documentation on the Windows installer |
 | [WiX Tutorial](https://www.firegiant.com/wix/tutorial/) | Tutorial on using WiX to create Windows installer files |
+
+## Misc
+| Link | Comments |
+|------|----------|
+|https://msdn.microsoft.com/en-us/library/cc226764/|CredSSP protocol specification|

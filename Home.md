@@ -9,6 +9,7 @@ Hello, and welcome to the mRemoteNG wiki!
 * [[Version Numbering]]
 * [[User Manual]]
 * [[Common External Tool Configurations]]
+* [[Creating Bulk Connections]]
 
 ## Support
 

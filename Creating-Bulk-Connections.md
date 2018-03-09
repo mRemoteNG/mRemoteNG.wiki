@@ -1,5 +1,5 @@
 # Overview
-Currently, mRemoteNG does not have a feature to support edit or create connections in bulk. Since this is a common issue, it would be useful to have a work around while a more user-friendly feature is developed. The best way to create bulk connections is to generate XML with a PowerShell script.
+Currently, mRemoteNG does not have a feature to support editing or creating connections in bulk. Since this is a common issue, it would be useful to have a work around while a more user-friendly feature is developed. The best way to create bulk connections is to generate XML with a PowerShell script.
 
 Since you likely don't want to spend your own time reading through XML files, we have provided an official script for doing this. You can find the most recent version here: https://github.com/mRemoteNG/mRemoteNG/blob/develop/Tools/CreateBulkConnections_ConfCons2_6.ps1
 

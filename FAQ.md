@@ -14,6 +14,7 @@ If your question is not covered here, you can also check the following places:
 1. [VNC connections fail with the error "The server is using an unsupported version of the RFB protocol. The server is using version 4.1 but only version 3.x is supported."](#rfbversionnotsupported)
 1. [Cannot click some UI elements in an RDP connection window](#cantclickui)
 1. [SSH login fails when password contains extended ASCII characters](#sshextendedascii)
+1. [RDP Reconnects whenever I resize the window](#rdpreconnectonresize)
 
 
 ***
@@ -88,3 +89,16 @@ If your question is not covered here, you can also check the following places:
 > Investigation suggests that there is an issue in character encoding when mRemoteNG passes the value to the cmd line, which then invokes PuTTY. This was investigated in issue [#186](https://github.com/mRemoteNG/mRemoteNG/issues/186)
 >
 > The only resolution for this issue is to not use extended ASCII characters in passwords that will be sent to PuTTY or similar tools.
+
+#### RDP tries to reconnect whenever I resize the window <a name="rdpreconnectonresize" />
+> Your RDP connection reconnects after resizing mRemoteNG or the connection panel.
+>
+> This will occur anytime the connection window changes size and the following connection options are set:
+> - Resolution: `Fit to Panel`
+> - Automatic Resize: `Yes`
+>
+> To prevent reconnecting, you can do one of several things:
+> - Change the resolution to `Smart Size`. This will scale the original connection area when the view window size changes. This does not preserve aspect ratio.
+> - Turn off `Automatic Resize`. When the view window size changes, you will see scroll bars or dead space.
+>
+> There is no way to update the view window size without a reconnect. This is an RDP protocol limitation.

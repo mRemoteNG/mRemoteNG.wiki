@@ -35,3 +35,15 @@ The following are suggested (but not required) for Windows 7 / Server 2008 clien
 - [KB2985461 - _Error 0x800401f0 when you update RemoteApp and Desktop Connections feeds in Windows 7 or Windows Server 2008 R2_](https://support.microsoft.com/en-us/kb/2985461)
 - [KB2984972 - _Update for RDC 7.1 to support restricted administration logons on Windows 7 and Windows Server 2008 R2_](https://support.microsoft.com/en-us/kb/2984972)
 - [KB2984976 - _RDP 8.0 update for restricted administration on Windows 7 or Windows Server 2008 R2_](https://support.microsoft.com/en-us/kb/2984976)
+
+## CredSSP updates for CVE-2018-0886
+
+Please refer to [Microsoft's documentation](https://support.microsoft.com/en-us/help/4093492/credssp-updates-for-cve-2018-0886-march-13-2018) for full details regarding this problem.
+
+Patched clients attempting to connect to Unpatched servers will fail with the following error:
+![error](https://i.imgur.com/p3zMekR.png)
+
+The same error will occur with MSTSC directly on a patched client attempting to connect to an unpatched server. 
+
+Per the MS documentation, the only ways around this are to patch the servers or set the "Encryption Oracle Remediation" policy to "Vulnerable" - refer to the MS documentation above for details:
+![policy](https://i.imgur.com/I5TiOgS.png)

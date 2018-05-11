@@ -55,5 +55,8 @@ Patched clients attempting to connect to Unpatched servers will fail with the fo
 
 The same error will occur with MSTSC directly on a patched client attempting to connect to an unpatched server. 
 
-Per the MS documentation, the only ways around this are to patch the servers or set the "Encryption Oracle Remediation" policy to "Vulnerable" - refer to the MS documentation above for details:
+Per the MS documentation, the only ways around this are to:
+* Patch the servers
+* set the "Encryption Oracle Remediation" policy to "Vulnerable" - refer to the MS documentation above for details:
 ![policy](https://i.imgur.com/I5TiOgS.png)
+* Uninstall [KB4103727 ](https://support.microsoft.com/en-us/help/4103727/windows-10-update-kb4103727)

@@ -38,6 +38,16 @@ The following are suggested (but not required) for Windows 7 / Server 2008 clien
 
 ## CredSSP updates for CVE-2018-0886
 
+mRemoteNG uses the Microsoft Terminal Services Client (MSTSC) libraries in order to make Remote Desktop connections. mRemoteNG has no control over the functionality changes implemented by Microsoft.
+
+Relevant line of code that shows our "RDP Client" connection "object":
+[`private MsRdpClient8NotSafeForScripting _rdpClient;`](https://github.com/mRemoteNG/mRemoteNG/blob/develop/mRemoteV1/Connection/Protocol/RDP/RdpProtocol.cs#L27)
+
+Relevant MS documentation for this .NET class:
+[MsRdpClient8NotSafeForScripting class](https://msdn.microsoft.com/en-us/library/mt787069(v=vs.85).aspx)
+
+
+
 Please refer to [Microsoft's documentation](https://support.microsoft.com/en-us/help/4093492/credssp-updates-for-cve-2018-0886-march-13-2018) for full details regarding this problem.
 
 Patched clients attempting to connect to Unpatched servers will fail with the following error:

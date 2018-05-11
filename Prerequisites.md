@@ -59,4 +59,4 @@ Per the MS documentation, the only ways around this are to:
 * Patch the servers
 * set the "Encryption Oracle Remediation" policy to "Vulnerable" - refer to the MS documentation above for details:
 ![policy](https://i.imgur.com/I5TiOgS.png)
-* Uninstall [KB4103727 ](https://support.microsoft.com/en-us/help/4103727/windows-10-update-kb4103727)
+* Uninstall [KB4103727](https://support.microsoft.com/en-us/help/4103727/windows-10-update-kb4103727)

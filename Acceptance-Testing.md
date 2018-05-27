@@ -50,6 +50,7 @@ At the moment, all acceptance testing must be performed manually. This should be
 1. Loading without any confCons file available (standard location/custom location) should prompt for what to do
     - Create new file
     - Load existing file
+    - Import an existing file
     - Exit
 1. Load with corrupt confCons
     - Should see error message about not being able to load. mRemoteNG exits.

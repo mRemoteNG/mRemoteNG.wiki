@@ -117,27 +117,27 @@ At the moment, all acceptance testing must be performed manually. This should be
     1. Retest using the keyboard shortcut Ctrl+Shift+S
 1. Delete
     1. Empty folder
-      1. Click on an empty folder in the connections tree
-      1. Click File → Delete
-      1. Verify folder has been deleted
+       1. Click on an empty folder in the connections tree
+       1. Click File → Delete
+       1. Verify folder has been deleted
     1. Non-empty folder (not nested)
-      1. In the connections tree, click on a folder that contains at least one connection
-      1. Click File → Delete
-      1. Verify the folder and the connection(s) it contained have been deleted
+       1. In the connections tree, click on a folder that contains at least one connection
+       1. Click File → Delete
+       1. Verify the folder and the connection(s) it contained have been deleted
     1. Non-empty folder (nested)
-      1. In the connections tree, click on a folder that contains at least one connection and at least one other folder that also contains connections. (The selected folder contains a folder which contains connections)
-      1. Click File → Delete
-      1. Verify the folder and all sub items it contained have been deleted
+       1. In the connections tree, click on a folder that contains at least one connection and at least one other folder that also contains connections. (The selected folder contains a folder which contains connections)
+       1. Click File → Delete
+       1. Verify the folder and all sub items it contained have been deleted
     1. Connection
-      1. Click on connection in the connections tree
-      1. Click File → Delete
-      1. Verify connection has been deleted
+       1. Click on connection in the connections tree
+       1. Click File → Delete
+       1. Verify connection has been deleted
     1. Root node
-      1. Click on the root node in the connections tree (it should be named "Connections")
-      1. Verify that File → Delete is greyed out (disabled)
+       1. Click on the root node in the connections tree (it should be named "Connections")
+       1. Verify that File → Delete is greyed out (disabled)
     1. PuTTY node
-      1. Click on a PuTTY node in the connections tree (under "PuTTY Saved Sessions")
-      1. Verify that File → Delete is greyed out (disabled)
+       1. Click on a PuTTY node in the connections tree (under "PuTTY Saved Sessions")
+       1. Verify that File → Delete is greyed out (disabled)
 1. Rename Folder
 1. Duplicate
 1. Import

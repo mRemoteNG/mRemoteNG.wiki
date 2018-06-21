@@ -205,15 +205,15 @@ At the moment, all acceptance testing must be performed manually. This should be
     1. Verify that this opens the mRemoteNG forum
 1. Report A Bug
     1. Verify that this opens the mRemoteNG page for reporting bugs
-1. Announcements
 1. Check for updates
     1. Verify that the page reports the correct version number for the installed application
     1. Verify that the page reports the correct version number for the currently available version
 1. About
     1. Verify this page reports the correct version number of the installed application
-    1. Verify Copyright information is shown
-    1. Verify Credits are shown
-    1. Verify Change log is shown
+        - To get correct version number: right click mremoteng.exe -> Properties -> Details -> Product version
+    1. Verify copyright information is shown
+    1. Verify credits are shown
+    1. Verify change log is shown
 
 
 ### Toolbars

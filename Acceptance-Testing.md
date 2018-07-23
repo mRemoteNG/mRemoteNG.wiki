@@ -54,7 +54,31 @@ At the moment, all acceptance testing must be performed manually. This should be
     - Exit
 1. Load with corrupt confCons
     - Should see error message about not being able to load. mRemoteNG exits.
-1. Load with encrypted confCons
+1. Load with password protected confCons
+    1. With mRemoteNG closed, open a password protected connection file.
+        1. Enter the correct password. The connection file should load.
+        1. Enter an incorrect password. You should be prompted for a password again.
+        1. Enter an incorrect password 3 times. You should be prompted for how to proceed.
+            1. Select "Create a new connection file". A new file should be created and loaded at the path that you specify.
+            1. Select "Open a different file". You should be prompted to select a file. That file should be loaded correctly.
+            1. Select "Exit". mRemoteNG should immediately close. Ensure connection file has not been overwritten.
+        1. Click "Cancel". You should be prompted for how to proceed.
+            1. Select "Create a new connection file". A new file should be created and loaded at the path that you specify.
+            1. Select "Open a different file". You should be prompted to select a file. That file should be loaded correctly.
+            1. Select "Exit". mRemoteNG should immediately close. Ensure connection file has not been overwritten.
+    1. With mRemoteNG opened and a connection file loaded, open a password protected connection file (must be different from the one currently loaded).
+        1. Enter the correct password. The connection file should load.
+        1. Enter an incorrect password. You should be prompted for a password again.
+        1. Enter an incorrect password 3 times. You should be prompted for how to proceed.
+            1. Select "Create a new connection file". A new file should be created and loaded at the path that you specify.
+            1. Select "Open a different file". You should be prompted to select a file. That file should be loaded correctly.
+            1. Select "Exit". mRemoteNG should immediately close. Ensure connection file has not been overwritten.
+            1. Select "Cancel". The load operation should be aborted and the original connection file should remain loaded.
+        1. Click "Cancel". You should be prompted for how to proceed.
+            1. Select "Create a new connection file". A new file should be created and loaded at the path that you specify.
+            1. Select "Open a different file". You should be prompted to select a file. That file should be loaded correctly.
+            1. Select "Exit". mRemoteNG should immediately close. Ensure connection file has not been overwritten.
+            1. Select "Cancel". The load operation should be aborted and the original connection file should remain loaded.
 1. Load using [[Command Line Switches]]
     1. Test with each switch by itself
     1. Test combinations of switches

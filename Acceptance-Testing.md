@@ -453,34 +453,11 @@ At the moment, all acceptance testing must be performed manually. This should be
        1. Folder node
        1. PuTTY Saved Sessions root node
        1. PuTTY connection node
-   1. When this button is toggled, the property grid shows properties appropriate for the tree node type that is selected
-       1. Root node
-          1. Name (read-only)
-          1. Password protect
-       1. Connection node and Folder node
-          1. Name
-          1. Description
-          1. Icon
-          1. Panel
-          1. Hostname/IP
-          1. Username (for most protocols)
-          1. Password (for most protocols)
-          1. Domain (for some protocols)
-          1. Protocol
-          1. Port
-          1. (Depending on protocol selected, other properties may be available)
-          1. External Tool Before
-          1. External Tool After
-          1. MAC Address
-          1. User Field
-       1. PuTTY Saved Sessions root node
-          1. Name (read-only)
-          1. Panel
-       1. PuTTY connection node
-          1. Verify that all properties are read-only
-          1. Verify that clicking a PuTTY connection node makes a link appear called "PuTTY Sessions Settings"
-          1. Verify that clicking the "PuTTY Sessions Settings" loads the selected PuTTY connection in PuTTY
-          1. Verify that clicking the "PuTTY Sessions Settings" runs the version of PuTTY used by mRemoteNG
+    1. PuTTY connection node
+       1. Verify that all properties are read-only
+       1. Verify that clicking a PuTTY connection node makes a link appear called "PuTTY Sessions Settings"
+       1. Verify that clicking the "PuTTY Sessions Settings" loads the selected PuTTY connection in PuTTY
+       1. Verify that clicking the "PuTTY Sessions Settings" runs the version of PuTTY used by mRemoteNG
 1. Inheritance
    1. Verify that the Inheritance button is disabled for items whose parent is the root node
    1. Verify that the Inheritance button is enabled for items whose parent is NOT the root node

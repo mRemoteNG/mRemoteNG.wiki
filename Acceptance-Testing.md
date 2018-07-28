@@ -428,16 +428,33 @@ At the moment, all acceptance testing must be performed manually. This should be
         - Port
 
 #### Search bar
-1. When the connection tree panel has focus, "Ctrl-F" puts cursor in search box
-1. When search box has focus, "Esc" releases focus
-1. Matching
-   1. The first match is selected as user types
-   1. No item is selected if nothing matches search term
-   1. Does not match root nodes (Connections or PuTTY Saved Sessions)
-   1. Matches are not case sensitive
-1. "Down arrow" selects next matching item
-1. "Up arrow" selects previous matching item
-1. "Enter" begins a connection with currently selected item
+1. Test with Tools -> Options -> `Filter search matches in connection tree` turned off (unchecked)
+    1. When the connection tree panel has focus, "Ctrl-F" puts cursor in search box
+    1. When search box has focus, "Esc" releases focus
+    1. Matching
+       1. The first match is selected as user types
+       1. No item is selected if nothing matches search term
+       1. Does not match root nodes (Connections or PuTTY Saved Sessions)
+       1. Matches are not case sensitive
+    1. "Down arrow" selects next matching item
+    1. "Up arrow" selects previous matching item
+    1. "Enter" begins a connection with currently selected item
+1. Test with Tools -> Options -> `Filter search matches in connection tree` turned on (checked)
+    1. When the connection tree panel has focus, "Ctrl-F" puts cursor in search box
+    1. When search box has focus, "Esc" releases focus
+    1. Matching
+       1. Only matching entries are displayed in the connection tree
+       1. No nodes are shown if nothing matches search term
+       1. Matches are not case sensitive
+       1. With filtering active
+           1. Add a new connection. It should remain visible in the tree while it is in edit mode
+               1. Set its name so that it matches the filter text. It should remain visible
+               1. Set its name so that it does not match the filter text. It should no longer be visible
+           1. Delete a connection or folder
+           1. Rename an item so it no longer matches the filter. It should no longer be visible
+    1. "Down arrow" selects next matching item
+    1. "Up arrow" selects previous matching item
+    1. "Enter" begins a connection with currently selected item
 
 
 ### Config Panel

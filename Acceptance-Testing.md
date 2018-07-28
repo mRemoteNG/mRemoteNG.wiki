@@ -652,6 +652,15 @@ At the moment, all acceptance testing must be performed manually. This should be
      1. Setting OFF:
          1. Connect to a host
          1. Verify that the connection is docked to your currently selected panel or a new default panel is provided without a popup box
+1. Create an empty panel when mRemoteNG starts
+    1. Setting ON
+        1. The `Panel Name` text box below this setting should become enabled
+        1. Restart mRemoteNG
+        1. Verify that a new empty panel with the name specified in the `Panel Name` setting is created
+    1. Setting OFF
+        1. The `Panel Name` text box below this setting should be disabled
+        1. Restart mRemoteNG
+        1. Verify that no panel is created on startup
 1. Use only Notifications panel (no messagebox popups)
      1. Setting ON:
          1. Attempt to connect to a server that doesn't exist
@@ -660,16 +669,43 @@ At the moment, all acceptance testing must be performed manually. This should be
      1. Setting OFF:
          1. Attempt to connect to a server that doesn't exist
          1. Verify that an error box pops up with a message about not being able to connect
+
+#### Notifications page
+1. Show these message types
+    1. Debug
+        1. Setting ON
+            1. Restart mRemoteNG
+            1. Verify that informational messages are shown in the notifications panel
+        1. Setting OFF
+            1. Restart mRemoteNG
+            1. Verify that no informational messages are shown in the notifications panel
+    1. Informations
+        1. Setting ON
+            1. Save the connection file
+            1. Verify that informational messages are shown in the notifications panel
+        1. Setting OFF
+            1. Save the connection file
+            1. Verify that no informational messages are shown in the notifications panel
+    1. Warnings
+        1. Setting ON
+            1. Attempt to connect to host that has no `Hostname` property set
+            1. Verify that a warning message is shown in the notifications panel
+        1. Setting OFF
+            1. Attempt to connect to host that has no `Hostname` property set
+            1. Verify that no warning message is shown in the notifications panel
+    1. Errors
+        1. Setting ON
+        1. Setting OFF
 1. Switch to Notifications panel on:
      1. Informations
-         1. Setting ON:
-         1. Setting OFF:
+         1. Setting ON
+         1. Setting OFF
      1. Warnings
-         1. Setting ON:
-         1. Setting OFF:
+         1. Setting ON
+         1. Setting OFF
      1. Errors
-         1. Setting ON:
-         1. Setting OFF:
+         1. Setting ON
+         1. Setting OFF
 
 #### Connections page
 1. Single click on connection opens it

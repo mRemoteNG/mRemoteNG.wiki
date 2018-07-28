@@ -661,14 +661,6 @@ At the moment, all acceptance testing must be performed manually. This should be
         1. The `Panel Name` text box below this setting should be disabled
         1. Restart mRemoteNG
         1. Verify that no panel is created on startup
-1. Use only Notifications panel (no messagebox popups)
-     1. Setting ON:
-         1. Attempt to connect to a server that doesn't exist
-         1. Verify that no error box pops up
-         1. Verify that the Notifications panels has a message about not being able to connect
-     1. Setting OFF:
-         1. Attempt to connect to a server that doesn't exist
-         1. Verify that an error box pops up with a message about not being able to connect
 
 #### Notifications page
 1. Show these message types

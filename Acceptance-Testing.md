@@ -616,24 +616,24 @@ At the moment, all acceptance testing must be performed manually. This should be
 1. Show logon information on tab names
      1. Setting ON:
          1. Connect to a host using the connection tree - ensure the node had the username property set
-         1. Verify that the connection tab name contains text similar to "<ConnectionName> (<domain>\<username>)"
+         1. Verify that the connection tab name contains text similar to "\<ConnectionName\> (\<domain\>\\\<username\>)"
      1. Setting OFF:
          1. Connect to a host using the connection tree - ensure the node had the username property set
-         1. Verify that the connection tab name DOES NOT contain text similar to "<ConnectionName> (<domain>\<username>)"
+         1. Verify that the connection tab name DOES NOT contain text similar to "\<ConnectionName\> (\<domain\>\\\<username\>)"
 1. Show protocols on tab names
      1. Setting ON:
          1. Connect to a host
-         1. Verify that the connection tab name contains text similar to "<Protocol>: <ConnectionName>"
+         1. Verify that the connection tab name contains text similar to "\<Protocol\>: \<ConnectionName\>"
      1. Setting OFF:
          1. Connect to a host
-         1. Verify that the connection tab name DOES NOT contain text similar to "<Protocol>: <ConnectionName>"
+         1. Verify that the connection tab name DOES NOT contain text similar to "\<Protocol\>: \<ConnectionName\>"
 1. Identify quick connect tabs by adding the prefix "Quick:"
      1. Setting ON:
          1. Connect to a host using the Quick Connect toolbar
-         1. Verify that the connection tab name contains text similar to "Quick: <ConnectionName>"
+         1. Verify that the connection tab name contains text similar to "Quick: \<ConnectionName\>"
      1. Setting OFF:
          1. Connect to a host using the Quick Connect toolbar
-         1. Verify that the connection tab name DOES NOT contain text similar to "Quick: <ConnectionName>"
+         1. Verify that the connection tab name DOES NOT contain text similar to "Quick: \<ConnectionName\>"
 1. Double click on tab closes it
      1. Setting ON:
          1. Connect to a host

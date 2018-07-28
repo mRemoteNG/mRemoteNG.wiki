@@ -509,7 +509,7 @@ At the moment, all acceptance testing must be performed manually. This should be
 
 
 ### Connection Window
-    1. Alt+Tab between mRemoteNG and another program. Verify that current connection regains focus if it was previously the focus. Do this for each major connection type (RDP, SSH, VNC, HTTP(S))
+1. Alt+Tab between mRemoteNG and another program. Verify that current connection regains focus if it was previously the focus. Do this for each major connection type (RDP, SSH, VNC, HTTP(S))
 
 
 ### Options window
@@ -693,7 +693,7 @@ At the moment, all acceptance testing must be performed manually. This should be
      1. Do not warn me when closing connections
 
 #### SQL Server page
-     1. Just verify that this page exists. More in-depth testing will be performed in another section
+1. Just verify that this page exists. More in-depth testing will be performed in another section
 
 #### Updates page
 1. Check for updates and announcements
@@ -834,4 +834,4 @@ At the moment, all acceptance testing must be performed manually. This should be
 
 
 ### Miscellaneous tests
-    1. Alt+Tab between mRemoteNG and another program, verify that nothing weird happens. Do this with and without an active connection open.
+1. Alt+Tab between mRemoteNG and another program, verify that nothing weird happens. Do this with and without an active connection open.

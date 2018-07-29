@@ -14,6 +14,7 @@
 | [Mozilla Gecko](https://developer.mozilla.org/en-US/docs/Mozilla/Gecko) | Documentation on the Gecko web rendering engine |
 | [GeckoFx](https://bitbucket.org/geckofx/geckofx/wiki/Home) | Documentation on the GeckoFx Library used to provide the Gecko rendering engine |
 | [Dive into Citrix ICA protocol – Part1](https://pawelserwan.wordpress.com/2014/09/24/dive-into-citrix-ica-protocol-part1/) | Good intro/overview of the ICA protocol |
+| [Dock Panel Suite](http://dockpanelsuite.com/) | Information about the panel docking library we use |
 
 ## Testing Methodologies
 | Link | Comments |

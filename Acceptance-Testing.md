@@ -699,6 +699,22 @@ At the moment, all acceptance testing must be performed manually. This should be
      1. Errors
          1. Setting ON
          1. Setting OFF
+1. Logging
+    1. Click `Open File` button. Ensure log file is opened
+    1. Uncheck `Log to application directory`, ensure `Choose Path` and `Use Default`
+        1. Click `Choose Path` and set a custom log file path. Ensure new log messages are saved to custom file.
+        1. Click `Use Default`. Ensure the log file path is set to the same directory as the mRemoteNG.exe file.
+    1. Toggle each checkbox under "Log these message types". When on, ensure messages are logged. When off, make sure messages are not logged.
+        - Debug
+        - Informations
+        - Warnings
+        - Errors
+1. Popups
+    1. Toggle each checkbox under "Show these message types". When on, ensure a popup is shown for the message. When off, make sure no popup is shown for message.
+        - Debug
+        - Informations
+        - Warnings
+        - Errors
 
 #### Connections page
 1. Single click on connection opens it

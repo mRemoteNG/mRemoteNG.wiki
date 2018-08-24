@@ -26,6 +26,7 @@ At the moment, all acceptance testing must be performed manually. This should be
 >     - [Startup/Exit page](#startupexit-page)
 >     - [Appearance page](#appearance-page)
 >     - [Tabs & Panels page](#tabs--panels-page)
+>     - [Notifications page](#notifications-page)
 >     - [Connections page](#connections-page)
 >     - [SQL Server page](#sql-server-page)
 >     - [Updates page](#updates-page)

@@ -778,14 +778,6 @@ At the moment, all acceptance testing must be performed manually. This should be
 1. Default theme
 
 #### Advanced page
-1. Write log file (mRemoteNG.log)
-     1. Setting ON:
-         1. Messages should be written to log file
-     1. Setting OFF:
-         1. No messages should be written to log file
-1. Encrypt complete connection file
-     1. Setting ON:
-     1. Setting OFF:
 1. Automatically get session information
      1. Setting ON:
      1. Setting OFF:
@@ -798,7 +790,6 @@ At the moment, all acceptance testing must be performed manually. This should be
 1. Launch PuTTY
      1. Verify that clicking this button launches the version of PuTTY used by mRemoteNG
 1. Maximum PuTTY wait time
-1. XULRunner path
 
 
 ### Quick Connect Toolbar

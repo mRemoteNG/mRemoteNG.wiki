@@ -245,21 +245,21 @@ At the moment, all acceptance testing must be performed manually. This should be
 ### Toolbars
 1. Main Menu (File, View, Tools, Help)
 1. Quick Connect Toolbar
-     1. Can connect to hostname typed into quick connect area
-     1. History of quick connect entries is saved in drop down
-     1. Can select previous entries from historical drop down
-     1. Quick connect world icon
-       1. Entries that exist in connection tree are also shown here
-       1. Currently connected entries have a 'play' icon
-       1. Currently disconnected entries have a 'pause' icon
-       1. Clicking an entry begins a connection
+    1. Can connect to hostname typed into quick connect area
+    1. History of quick connect entries is saved in drop down
+    1. Can select previous entries from historical drop down
+    1. Quick connect world icon
+        1. Entries that exist in connection tree are also shown here
+        1. Currently connected entries have a 'play' icon
+        1. Currently disconnected entries have a 'pause' icon
+        1. Clicking an entry begins a connection
 1. External Tools Toolbar
-     1. External tools show up in toolbar
-     1. Clicking external tool starts that tool
-       1. Try with Cmd.exe (tests terminal programs)
-         - `\%COMSPEC\%`
-       1. Try with Notepad (tests standard hwndhandle programs)
-         - `%windir%\system32\notepad.exe`
+    1. External tools show up in toolbar
+    1. Clicking external tool starts that tool
+        1. Try with Cmd.exe (tests terminal programs)
+            - `\%COMSPEC\%`
+        1. Try with Notepad (tests standard hwndhandle programs)
+            - `%windir%\system32\notepad.exe`
 
 
 ### Connection Tree Panel
@@ -277,7 +277,6 @@ At the moment, all acceptance testing must be performed manually. This should be
      1. Collapse all folders
 1. Sort
      1. Ascending
-     1. Descending (there is not a button for this yet)
 
 #### Renaming tree items
 1. For "connection" node, "folder" node, "root" node
@@ -298,8 +297,6 @@ At the moment, all acceptance testing must be performed manually. This should be
          1. Press `Esc` key
          1. Node name should not have changed
 1. For "PuTTY Saved Sessions" node and "PuTTY connection" node
-     1. Hover-rename
-        1. This rename method should not work for this node type
      1. Context menu
         1. The Rename menu item should be disabled or not visible for this node type
      1. Config panel rename
@@ -313,21 +310,23 @@ At the moment, all acceptance testing must be performed manually. This should be
      1. Drag a folder (empty) to a different folder
      1. Drag a folder with one item in it to a different folder
      1. Drag a folder that contains a folder that contains a connection to a different folder. (Moving a folder with nested items)
-     1. Drag a folder onto a connection. (Folder should be moved to the same folder level as that connection and be placed underneath it in the order)
-     1. Attempt to drag a folder onto itself (cursor should change and nothing else happens)
-     1. Attempt to drag a folder onto one of its children (cursor should change and nothing else happens)
+     1. Drag a folder between two connections in a different folder. (Folder should be moved to the same folder level as that connections and be placed between them)
+     1. Attempt to drag a folder onto a connection. Verify that the cursor changes and the folder is not moved.
+     1. Attempt to drag a folder onto itself. Verify that the cursor changes, an error message similar to "Cannot drag node onto itself", and the folder is ultimately not moved.
+     1. Attempt to drag a folder onto one of its children. Verify that the cursor changes, an error message similar to "Cannot drag parent node onto child", and the folder is ultimately not moved.
      1. Attempt to drag a folder onto the PuTTY Saved Sessions root node (cursor should change and nothing else happens)
      1. Attempt to drag a folder onto a PuTTY connection node (cursor should change and nothing else happens)
 1. Connection
      1. Drag a connection to a different folder
-     1. Drag a connection onto another connection (dragged connection should be moved to the same folder level as the target connection and be placed underneath it in the order)
+     1. Drag a connection between two connections in a different folder. The dragged connection should be moved to the same folder level as the target connections and be placed between them.
+     1. Attempt to drag a connection onto another connection. Verify that the cursor changes and the connection is not moved.
      1. Attempt to drag a connection onto itself (cursor should change and nothing else happens)
      1. Attempt to drag a connection onto the PuTTY Saved Sessions root node (cursor should change and nothing else happens)
      1. Attempt to drag a connection onto a PuTTY connection node (cursor should change and nothing else happens)
 1. Root node (named "Connections")
-     1. Attempt to drag the root node - nothing should happen
+     1. Attempt to drag the root node. Verify that the cursor changes, an error message similar to "This node is not draggable", and the node is not moved.
 1. PuTTY Saved Sessions root node
-     1. Attempt to drag the PuTTY Saved Sessions root node - nothing should happen
+     1. Attempt to drag the PuTTY Saved Sessions root node. Verify that the cursor changes, an error message similar to "This node is not draggable", and the node is not moved.
 1. PuTTY connection
      1. Attempt to drag a PuTTY connection node - nothing should happen
 #### Context menu

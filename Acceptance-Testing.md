@@ -28,6 +28,7 @@ At the moment, all acceptance testing must be performed manually. This should be
 >     - [Tabs & Panels page](#tabs--panels-page)
 >     - [Notifications page](#notifications-page)
 >     - [Connections page](#connections-page)
+>     - [Credentials page](#credentials-page)
 >     - [SQL Server page](#sql-server-page)
 >     - [Updates page](#updates-page)
 >     - [Theme page](#theme-page)
@@ -753,6 +754,12 @@ At the moment, all acceptance testing must be performed manually. This should be
      1. Warn me only when closing multiple connections
      1. Warn me only when exiting mRemoteNG
      1. Do not warn me when closing connections
+
+#### Credentials page
+1. For empty Username, Password, and Domain fields use:
+    1. `None`
+    1. `My current credentials (Windows logon information)`
+    1. `The following`
 
 #### SQL Server page
 1. Just verify that this page exists. More in-depth testing will be performed in another section

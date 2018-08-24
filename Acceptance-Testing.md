@@ -880,9 +880,8 @@ At the moment, all acceptance testing must be performed manually. This should be
      1. `%DESCRIPTION%`
      1. `%MACADDRESS%`
      1. `%USERFIELD%`
-1. Environment variables are also expanded
-     1. `%PATH%`
-1. Can access environment variables that overlap with mRemoteNG variables by using `\%`
+1. Environment variables can be expanded by using `\%`, even if they overlap with mRemoteNG variables
+     1. `\%PATH\%`
      1. `\%HOSTNAME\%` (shows current machine name, not connection info hostname)
      1. `\%USERNAME\%` (shows current user name, not connection info username)
 

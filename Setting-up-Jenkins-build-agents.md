@@ -38,6 +38,8 @@ This guide will walk you through creating a new Jenkins build agent and linking 
 1. Install the most recent Java JRE
 1. Setup Cygwin
    1. Download and install the most recent version https://cygwin.com/install.html
+   1. Note: when choosing a mirror for packages, you must select an HTTPS mirror
+   1. Add the package `openssh`
 1. Setup Git
    1. Download and install the most recent version https://git-scm.com/downloads
    1. Accept all defaults during installation

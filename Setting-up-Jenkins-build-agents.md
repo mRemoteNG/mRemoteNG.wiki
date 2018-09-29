@@ -17,18 +17,22 @@ This guide will walk you through creating a new Jenkins build agent and linking 
 ### Create the machine in AWS
 1. Go to Services -> EC2
 1. Launch a new instance
-   - **AMI:** Microsoft Windows Server 2012 R2 Base
+   - **AMI:** Microsoft Windows Server 2016 R2 Base
    - **Type:** t2.micro (can support up to 2 build processes)
    - **Network:** Jenkins-Net
    - **Subnet:** PrivateJenkinsSubnet
-   - **Storage:** 80 GB - General Purpose SSD (GP2)
+   - **Storage:** 120 GB - General Purpose SSD (GP2)
    - **Tag:**
-   - **Security Groups:** Jenkins-MasterAgent-Communication
+   - **Security Groups:** 
+       - JenkinsBuildServer
+       - rdp
+   - Launch instance
+   - Select existing key pair `jenkins-web`
 
 ## Setup the development environment on the new server
-1. Install Visual Studio 2015 Community Edition
+1. Follow the steps on the [[Development Environment]] page to enable the server to build mRemoteNG
+    - Note: you must follow the step to setup WiX
 1. Install NuGet to C drive. (C:\nuget.exe)
-1. Install WIX to C drive. (C:\wix.exe)
 
 ## Setup server to be a Jenkins agent
 1. Install the most recent Java JRE
@@ -36,6 +40,7 @@ This guide will walk you through creating a new Jenkins build agent and linking 
    1. Download and install the most recent version https://cygwin.com/install.html
 1. Setup Git
    1. Download and install the most recent version https://git-scm.com/downloads
+   1. Accept all defaults during installation
 1. Create folder C:\jenkins
 
 ## Add server as a Jenkins build agent

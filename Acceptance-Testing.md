@@ -782,7 +782,13 @@ At the moment, all acceptance testing must be performed manually. This should be
      1. Setting OFF:
 1. Automatically try to reconnect when disconnected from server (RDP & ICA only)
      1. Setting ON:
+         1. Connect to a server over RDP
+         1. Cause a disconnection (one way is to restart the server)
+         1. The connection image will be replaced by a small dialog that has a status light, a "Connect when ready" checkbox, and a "Close" button.
      1. Setting OFF:
+         1. Connect to a server over RDP
+         1. Cause a disconnection (one way is to restart the server)
+         1. The connection should be closed
 1. Use custom PuTTY path
      1. Setting ON:
      1. Setting OFF:

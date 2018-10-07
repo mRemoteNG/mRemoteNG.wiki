@@ -26,5 +26,6 @@ The following items must be done for each release.
    - `dev-update.txt` and `dev-update-portable.txt` for development releases
 1. Update the download shield icons in the `README.md` file
 1. Post about update
-   - Twitter
-   - /r/mRemoteNG
+   - [Twitter](https://twitter.com/mRemoteNG)
+   - [/r/mRemoteNG](https://www.reddit.com/r/mRemoteNG/)
+   - [Gitter](https://gitter.im/mRemoteNG/PublicChat)

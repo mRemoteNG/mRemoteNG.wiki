@@ -4,8 +4,6 @@ This guide will direct you in setting up your development environment.
 ## Steps
 1. Ensure you have met all of the [[Prerequisites]] to run mRemoteNG
 1. Install Visual Studio. We support these versions:
-    - [Visual Studio 2015 Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx) with the following additional features:
-        - Programming Languages → Visual C++ (install all sub features)
     - [Visual Studio 2017 Community Edition](https://www.visualstudio.com/downloads/) with the following workloads:
         - .NET desktop development
         - Desktop development with C++

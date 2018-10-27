@@ -130,8 +130,8 @@ Properties taken from mstscax.dll v10.0.17134.191
 | TS_PROP_CORE_WORKSPACE_SSO_ENABLED | ? |  | |
 | TS_PROP_CREDSSP_IS_PRESENT | ? |  | |
 | TS_PROP_DESKTOP_ORIENTATION | ? |  | |
-| DesktopScaleFactor | ULONG |  | |
-| DeviceScaleFactor | ULONG |  | |
+| DesktopScaleFactor | uint | *None* | A 32-bit, unsigned integer that specifies the desktop scale factor of the monitor. This value MUST be ignored if it is less than 100 percent or greater than 500 percent, or if DeviceScaleFactor is not 100 percent, 140 percent, or 180 percent. [[Ref](https://msdn.microsoft.com/en-us/library/dn393534.aspx)] |
+| DeviceScaleFactor | uint | *None* | A 32-bit, unsigned integer that specifies the device scale factor of the monitor. This value MUST be ignored if it is not set to 100 percent, 140 percent, or 180 percent or if DesktopScaleFactor is less than 100 percent or greater than 500 percent. [[Ref](https://msdn.microsoft.com/en-us/library/dn393534.aspx)] |
 | TS_PROP_DISABLE_AVC_HARDWARE_DECODE | ? |  | |
 | TS_PROP_ENABLE_AVC_CPU_DECODE | ? |  | |
 | TS_PROP_FRAME_ACK_ALWAYS_ON | ? |  | |

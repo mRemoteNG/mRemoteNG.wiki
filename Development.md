@@ -9,6 +9,7 @@ If you are new to the project, please take the time to go through the following 
 
 Development documentation
 - Extending mRemoteNG
+  - [[Adding a new connection property]]
   - [[Creating a new credential provider]]
 
 Other useful pages:

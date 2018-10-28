@@ -9,7 +9,7 @@ This page will step you through the process of adding a new connection property.
 1. Add your property and inheritance property to `mRemoteV1/Properties/Settings.settings`. Follow the existing naming scheme.
    - `ConDefault___` (example: `ConDefaultRedirectClipboard`)
    - `InhDefault___` (example: `InhDefaultRedirectClipboard`)
-1. Update the appropriate "SetDefault..." method in the `ConnectionInfo` class.
+1. Update the appropriate `SetDefault___` method in the `ConnectionInfo` class.
 1. If your property is intended to control the functionality of a particular protocol or set of protocols, update the appropriate files in the `mRemoteNG/Connection/Protocol` namespace.
 1. Update all serializers/deserializers in `mRemoteV1/Config/Serializers/ConnectionSerializers` (Xml, Csv, Database)
    - Create or update the appropriate xml schema in `mRemoteV1/Schemas`

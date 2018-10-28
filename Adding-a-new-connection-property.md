@@ -19,6 +19,7 @@ This page will step you through the process of adding a new connection property.
    - `RemoteDesktopConnectionManagerImporter`
    - `ActiveDirectoryImporter`
 1. Update the `ShowHideGridItems()` method in the `mRemoteV1/UI/Window/ConfigWindow` class. This class controls which properties are visible in the config window. If your property is only meant for certain protocols, be sure the hide your property when any other protocol is shown.
+1. Update relevant tests
 
 # Examples
 Here are a few example PRs to show what an implementation of a new property might look like:

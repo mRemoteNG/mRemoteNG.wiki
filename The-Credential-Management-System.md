@@ -15,7 +15,11 @@ Each repository represents a discrete set of credentials and no single set can b
 ## `ICredentialRepositoryConfig`
 Credential repository configs define the information necessary for saving and loading an `ICredentialRepository`. The construction of an `ICredentialRepository` object may be complex and require more information than is immediately available when the list of configured repositories is loaded. The `ICredentialRepositoryConfig` is an easily serializable object that represents all the generic information that we must know about a repository.
 
-
+## `ICredentialRepositoryFactory`
+Responsible for creating instances of the required `ICredentialRepository` when given an `ICredentialRepositoryConfig`. The factory should read the `ICredentialRepositoryConfig.TypeName` to determine if it can handle creating that type of repository.
 
 ## `ICredentialRepositoryList`
+This represents a list of all currently defined credential repositories.
+
 ## `ICredentialService`
+This type is a facade for the credential management sub-system within mRemoteNG. It retains references to all other pieces of the credential management system and helps to orchestrate their use.

@@ -17,3 +17,9 @@ This guide will direct you in setting up your development environment.
    - [WiX Toolset](http://wixtoolset.org/releases/) (Install the latest if possible. Version 3.10 or higher required.)
 1. If you would like to develop or test the database functionality of mRemoteNG, the following are also highly suggested:
     - [Sql Server Data Tools (SSDT)](https://docs.microsoft.com/en-us/sql/ssdt/download-sql-server-data-tools-ssdt)
+
+
+## Notes
+* Code style is enforced via a top level [.editorconfig](https://docs.microsoft.com/en-us/visualstudio/ide/create-portable-custom-editor-options?view=vs-2017).
+    - Changes to this file can be requested via an individual Pull Request with appropriate justifications
+    - Pull Requests for the main code base that include .editorconfig will not be approved/merged without justifications for the .editorconfig changes. We may request that the .editorconfig changes be removed before the PR is accepted.

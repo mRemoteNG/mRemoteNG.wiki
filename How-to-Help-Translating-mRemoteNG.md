@@ -29,7 +29,7 @@
     * Don't fill in a box if the text isn't different from the English text.
     * Some strings have tags such as {0}. These are filled in later. Be sure to include all of the tags from the original text in your translation. The tags do not have to be in order, but they all must be there.
     * Save often by clicking "Save all files" in the ribbon bar.
-* Once you have completed the translation, [post the resx file you created to the forum](http://forum.mremoteng.org/viewforum.php?f=9) or [e-mail it to us](mailto:translations@mremoteng.org). Include your full name so that I can give you credit in CREDITS.TXT.
+* Once you have completed the translation, [submit a pull request](https://github.com/mRemoteNG/mRemoteNG/wiki/Pull-Requests) or [e-mail it to us](mailto:support@mremoteng.org). Include your full name so that I can give you credit in CREDITS.TXT.
 
 ## Test the Translation
 

@@ -42,3 +42,15 @@ If you find that the installer is not working as expected, there are several thi
 - Turn on verbose logging by using the `/lv* <log path>` argument at the command line.
 Example:
 `msiexec /i C:\Path\To\mRemoteNG-Installer.msi /l*v C:\mremoteng_install.log`
+
+## Manual Uninstallation
+If for some reason you cannot uninstall mRemoteNG from the Windows control panel, you can manually uninstall the program using the following steps.
+
+> Note: If you are using the Portable version, simply deleting the folder that contains mRemoteNG should be sufficient. These uninstall instructions are only necessary for the normal .MSI version of mRemoteNG.
+
+1. Delete the folder where mRemoteNG was installed. By default, this is `C:\Program Files (x86)\mRemoteNG`
+1. Delete all mRemoteNG custom registry entries ([see above table for locations](#registry-entries))
+1. Delete the mRemoteNG install entry from one of the following locations. Search for "mRemoteNG" in the DisplayName field.
+   - x86: `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\`
+   - x64: `HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\`
+1. (Optional) If you would also like to delete user data, delete the folders mentioned here: https://github.com/mRemoteNG/mRemoteNG/wiki/User-settings-file

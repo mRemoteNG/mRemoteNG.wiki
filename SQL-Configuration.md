@@ -21,4 +21,4 @@ I recommend you to do a full backup of your connections and settings before swit
 1. You should now be able to do everything you were able to do with the XML storage plus see the changes live on another mRemoteNG instance that is connected to the same Database.
 
 ## SQL Table creation Script
-[Click here to view the SQL script](../blob/develop/mRemoteV1/Resources/Help/SQLScript.txt)
+[Click here to view the SQL script](../blob/master/mRemoteV1/Resources/Help/SQLScript.txt)

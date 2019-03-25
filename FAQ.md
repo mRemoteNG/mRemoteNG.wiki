@@ -15,6 +15,7 @@ If your question is not covered here, you can also check the following places:
 1. [Cannot click some UI elements in an RDP connection window](#cantclickui)
 1. [SSH login fails when password contains extended ASCII characters](#sshextendedascii)
 1. [RDP Reconnects whenever I resize the window](#rdpreconnectonresize)
+1. [AltGr key combinations stop working in other apps when connected to RDP](#altgrstopsworking)
 
 
 ***
@@ -102,3 +103,10 @@ If your question is not covered here, you can also check the following places:
 > - Turn off `Automatic Resize`. When the view window size changes, you will see scroll bars or dead space.
 >
 > There is no way to update the view window size without a reconnect. This is an RDP protocol limitation.
+
+#### AltGr key combinations stop working in other apps when connected to RDP <a name="altgrstopsworking" />
+> When connected to an RDP session AltGr keyboard combinations sometimes stop working.
+>
+> This is a known issue with The Microsoft RDP library that cannot be solved by mRemoteNG. The only known work around is to disconnect the RDP session which caused the issue. Since it can be difficult to determine which connection is to blame, you may need to disconnect all RDP sessions. Once you have confirmed AltGr is working again, you may reconnect your RDP session(s).
+>
+> Related issue: [#655](https://github.com/mRemoteNG/mRemoteNG/issues/655)

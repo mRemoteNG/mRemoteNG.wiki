@@ -1,6 +1,6 @@
 Hello, and welcome to the mRemoteNG wiki!
 
-This wiki aims primarily to developers of mRemoteNG and those who are aspiring to become such. For all information/documentation that does not aim at developers specifically please take a look at the in-app help or head on over to [readthedocs](https://mremoteng.rtfd.io).
+This wiki aims primarily at developers of mRemoteNG and those who are aspiring to become such. For all information/documentation that does not aim at developers specifically please take a look at the in-app help or head on over to [readthedocs](https://mremoteng.rtfd.io).
 
 ## mRemoteNG Documentation
 

@@ -114,7 +114,7 @@ If your question is not covered here, you can also check the following places:
 >
 > Related issue: [#655](https://github.com/mRemoteNG/mRemoteNG/issues/655)
 
-#### PuTTY displays a weird icon in the terminal <a name="puttyicon" />
+#### PuTTY sometimes displays icons in the terminal <a name="puttyicon" />
 > You sometimes see PuTTY icons on the side of the terminal (example below).
 >
 > ![image](https://user-images.githubusercontent.com/6999446/55489754-2efb9200-55f8-11e9-9a90-3096a3141050.png)

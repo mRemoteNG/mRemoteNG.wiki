@@ -16,6 +16,7 @@ If your question is not covered here, you can also check the following places:
 1. [SSH login fails when password contains extended ASCII characters](#sshextendedascii)
 1. [RDP Reconnects whenever I resize the window](#rdpreconnectonresize)
 1. [AltGr key combinations stop working in other apps when connected to RDP](#altgrstopsworking)
+1. [PuTTY displays a weird icon in the terminal](#puttyicon)
 
 
 ***
@@ -112,3 +113,10 @@ If your question is not covered here, you can also check the following places:
 > 1. When the issue occurs, hold down the <kbd>Ctrl</kbd> key in addition to the normal <kbd>AltGr</kbd> + `key` combination. (What would normally be <kbd>AltGr</kbd> + <kbd>Q</kbd> becomes <kbd>Ctrl</kbd> + <kbd>AltGr</kbd> + <kbd>Q</kbd>)
 >
 > Related issue: [#655](https://github.com/mRemoteNG/mRemoteNG/issues/655)
+
+#### PuTTY displays a weird icon in the terminal <a name="puttyicon" />
+> You sometimes see PuTTY icons on the side of the terminal (example below).
+>
+> ![image](https://user-images.githubusercontent.com/6999446/55489754-2efb9200-55f8-11e9-9a90-3096a3141050.png)
+>
+> This is a new security feature in PuTTY 0.71. It is meant to signify that PuTTY is "saying" those lines and not some remote server. Full details are available here: https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/vuln-auth-prompt-spoofing.html

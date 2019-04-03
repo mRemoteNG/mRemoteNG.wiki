@@ -16,7 +16,7 @@ If your question is not covered here, you can also check the following places:
 1. [SSH login fails when password contains extended ASCII characters](#sshextendedascii)
 1. [RDP Reconnects whenever I resize the window](#rdpreconnectonresize)
 1. [AltGr key combinations stop working in other apps when connected to RDP](#altgrstopsworking)
-1. [PuTTY displays a weird icon in the terminal](#puttyicon)
+1. [PuTTY sometimes displays icons in the terminal](#puttyicon)
 
 
 ***

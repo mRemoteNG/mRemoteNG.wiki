@@ -3,11 +3,11 @@ This guide will direct you in setting up your development environment.
 
 ## Steps
 1. Ensure you have met all of the [[Prerequisites]] to run mRemoteNG
-1. Install Visual Studio. We support these versions:
-    - [Visual Studio 2017 Community Edition](https://www.visualstudio.com/downloads/) with the following workloads:
+1. Install Visual Studio. We support these versions (Community Edition is just fine!):
+    - [Visual Studio 2017](https://www.visualstudio.com/downloads/) with the following workloads:
         - .NET desktop development
         - Desktop development with C++
-    - [Visual Studio 2019 Community Edition](https://www.visualstudio.com/downloads/) with the following workloads:
+    - [Visual Studio 2019](https://www.visualstudio.com/downloads/) with the following workloads:
         - .NET desktop development
         - Desktop development with C++
         - Please note: while mRemoteNG can be built with VS2019, we are not yet accepting code which *requires* VS2019. This means that pull requests that use new compiler or C#8 features will not be accepted. We will update this note when that changes.

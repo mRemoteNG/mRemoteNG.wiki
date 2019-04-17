@@ -7,6 +7,10 @@ This guide will direct you in setting up your development environment.
     - [Visual Studio 2017 Community Edition](https://www.visualstudio.com/downloads/) with the following workloads:
         - .NET desktop development
         - Desktop development with C++
+    - [Visual Studio 2019 Community Edition](https://www.visualstudio.com/downloads/) with the following workloads:
+        - .NET desktop development
+        - Desktop development with C++
+        - Please note: while mRemoteNG can be built with VS2019, we are not yet accepting code which *requires* VS2019. This means that pull requests that use new compiler or C#8 features will not be accepted. We will update this note when that changes.
 1. Download and install [Citrix Receiver](https://www.citrix.com/downloads/citrix-receiver.html)
    - This provides several DLL files that are necessary to build mRemoteNG
 1. Within Visual Studio, install the following Extensions

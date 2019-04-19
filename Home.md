@@ -18,6 +18,7 @@ Want to help but don't know where to start? Check out the issues that we've labe
 Even if you don't know C# you can heck out the issues that we've labeled with [`Documentation`](https://github.com/mRemoteNG/mRemoteNG/labels/Documentation).
 
 ## Contribute
+* [How to Contribute](https://github.com/mRemoteNG/community-health/blob/master/CONTRIBUTING.md)
 * [Development Environment](Development_Environment)
 * [Development Resources](Development_Resources)
 * [Translate](Translate)

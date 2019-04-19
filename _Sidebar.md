@@ -1,27 +1,23 @@
-- [Home](.)
-- Documentation
-  - [[Prerequisites]]
-  - [[Installing]]
-  - [[Update Channels]]
-  - [[Version Numbering]]
-  - [[User Manual]]
-  - [[Common External Tool Configurations]]
-- Support
-  - [Frequently Asked Questions (FAQ)](FAQ)
-  - [[User settings file]]
-  - [[Troubleshooting and Logging]]
-  - [Report a Bug](https://github.com/mRemoteNG/mRemoteNG/blob/develop/.github/CONTRIBUTING.md#bug-reports)
-  - [Request a Feature or Improvement](https://github.com/mRemoteNG/mRemoteNG/blob/develop/.github/CONTRIBUTING.md#feature-requests)
-- [[Development]]
-  - [[Development Environment]]
-  - [[Git Workflow]]
-  - [[Code Testing]]
-  - [[Pull Requests]]
-  - [[Development Resources]]
-  - [[Release Checklist]]
-  - [[Setting up Jenkins build agents]]
-- How to Contribute
-  - [Read our contribution guidelines](https://github.com/mRemoteNG/mRemoteNG/blob/develop/.github/CONTRIBUTING.md)
-  - [Become a developer!](https://github.com/mRemoteNG/mRemoteNG/wiki/Development)
-  - [[How to Help Translating mRemoteNG]]
-  - [Donate](http://www.mremoteng.org/contribute)
+* [Home](.)
+* Contribute
+  * [Submitting Issues](Submitting_Issues)
+  * [Development Environment](Development_Environment)
+  * [Development Resources](Development_Resources)
+  * [Code Style](Code_Style)
+  * [Translate](Translate)
+
+* Workflow
+  * [Branches](Branches)
+  * [Pull Requests](Pull_Requests)
+  * [Release Checklist](Release_Checklist)
+
+* Developer Guides
+  * [Add Connection Property](Add_Connection_Property)
+  * [Credential Management System](Credential_Management_System)
+  * [Create New Credential Provider](Create_NewCredential_Provider)
+  * [MSTSCAX Checklist](MSTSCAX_Checklist)
+  * [User Settings File](User_Settings_File)
+
+* Testing
+  * [Code Testing](Code_Testing)
+  * [Acceptance Testing](Acceptance_Testing)

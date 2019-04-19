@@ -13,7 +13,7 @@ Supporting document: <http://nvie.com/posts/a-successful-git-branching-model/>
 ## Master Branch
 The master branch (origin/master) represents production-ready code. Each commit in master represents a stable version of the application that has been released to the public.
 
-_Committing code directly to the master branch is not allowed._
+_Committing code directly to the master branch is not allowed!_
 
 
 ## Develop Branch

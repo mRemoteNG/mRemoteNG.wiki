@@ -1,6 +1,3 @@
-## mRemoteNG Technical Docs
-- [[The Credential Management System]]
-
 ## Useful Tools
 | Link | Comments |
 |------|----------|

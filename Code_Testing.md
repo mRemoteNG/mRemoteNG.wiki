@@ -12,7 +12,7 @@ Unit testing refers to testing individual components of mRemoteNG in isolation. 
 
 Integration testing seeks to verify that several components work together correctly. While components may perform correctly in isolation, bringing them together to perform a function creates more complexity that needs to be tested.
 
-## [[Acceptance Testing]]
+## [Acceptance Testing](Acceptance_Testing)
 
 Acceptance testing is the highest level of testing performed on mRemoteNG code. During this testing, the entire application is tested through key user journeys. These user journeys are actions that a user could perform while using the program. Many times, these actions are testing multiple different subsystems of mRemoteNG.
 

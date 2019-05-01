@@ -26,6 +26,8 @@ Even if you don't know C# you can heck out the issues that we've labeled with [`
 
 ## Workflow
 * [[Branches]]
+* [[Feature Requests]]
+* [[Bug Reports]]
 * [[Pull Requests]]
 * [[Release Checklist]]
 
@@ -33,7 +35,7 @@ Even if you don't know C# you can heck out the issues that we've labeled with [`
 * [[Add Connection Property]]
 * [[Credential Management System]]
 * [[Create New Credential Provider]]
-* [[MSTSCAX Checklist]]
+* [[MSTSCAX Properties]]
 * [[User Settings File]]
 
 ## Testing

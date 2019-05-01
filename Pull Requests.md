@@ -1,3 +1,0 @@
-Under construction... But in short...
-
-Create a [Fork](https://help.github.com/articles/fork-a-repo/) and submit a [Pull Request](https://help.github.com/articles/using-pull-requests/). The [mRemoteNG Dev team](https://github.com/orgs/mRemoteNG/teams/developers) will review and comment or accept accordingly. Thanks!

@@ -19,22 +19,22 @@ Even if you don't know C# you can heck out the issues that we've labeled with [`
 
 ## Contribute
 * [How to Contribute](https://github.com/mRemoteNG/community-health/blob/master/CONTRIBUTING.md)
-* [Development Environment](Development_Environment)
-* [Development Resources](Development_Resources)
-* [Translate](Translate)
+* [[Development Environment]]
+* [[Development Resources]]
+* [[Translate]]
 
 ## Workflow
-* [Branches](Branches)
-* [Pull Requests](Pull Requests)
-* [Release Checklist](Release Checklist)
+* [[Branches]]
+* [[Pull Requests]]
+* [[Release Checklist]]
 
 ## Developer Guides
-* [Add Connection Property](Add_Connection_Property)
-* [Credential Management System](Credential_Management_System)
-* [Create New Credential Provider](Create_NewCredential_Provider)
-* [MSTSCAX Checklist](MSTSCAX_Checklist)
-* [User Settings File](User_Settings_File)
+* [[Add Connection Property]]
+* [[Credential Management System]]
+* [[Create New Credential Provider]]
+* [[MSTSCAX Checklist]]
+* [[User Settings File]]
 
 ## Testing
-* [Code Testing](Code_Testing)
-* [Acceptance Testing](Acceptance_Testing)
+* [[Code Testing]]
+* [[Acceptance Testing]]

@@ -25,8 +25,8 @@ Even if you don't know C# you can heck out the issues that we've labeled with [`
 
 ## Workflow
 * [Branches](Branches)
-* [Pull Requests](Pull_Requests)
-* [Release Checklist](Release_Checklist)
+* [Pull Requests](Pull Requests)
+* [Release Checklist](Release Checklist)
 
 ## Developer Guides
 * [Add Connection Property](Add_Connection_Property)

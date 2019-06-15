@@ -21,6 +21,7 @@ Even if you don't know C# you can heck out the issues that we've labeled with [`
 * [How to Contribute](https://github.com/mRemoteNG/community-health/blob/master/CONTRIBUTING.md)
 * [[Development Environment]]
 * [[Development Resources]]
+* [[Help with documentation]]
 * [[Code Style]]
 * [[Translate]]
 

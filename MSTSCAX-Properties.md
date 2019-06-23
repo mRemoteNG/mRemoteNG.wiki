@@ -142,7 +142,7 @@ Properties taken from mstscax.dll v10.0.17134.191
 | TS_PROP_MAX_UPDATE_PDU_SIZE | ? |  | |
 | TS_PROP_MTSTACK_PROTOCOL | ? |  | |
 | TS_PROP_MTSTACK_REQUEST_ID | ? |  | |
-| TS_PROP_NETWORK_CONNECTION_TYPE | ? |  | |
+| TS_PROP_NETWORK_CONNECTION_TYPE | UINT | IMsRdpClientAdvancedSettings7::NetworkConnectionType | https://docs.microsoft.com/en-us/windows/desktop/TermServ/imsrdpclientadvancedsettings7-networkconnectiontype |
 | TS_PROP_PERSIST_WORKSPACE_CRED | ? |  | |
 | PhysicalDesktopHeight | ULONG |  | |
 | TS_PROP_PHYSICAL_DESKTOP_WIDTH | ULONG |  | |

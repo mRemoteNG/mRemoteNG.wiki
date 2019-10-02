@@ -38,6 +38,7 @@ Even if you don't know C# you can heck out the issues that we've labeled with [`
 * [[Create New Credential Provider]]
 * [[MSTSCAX Properties]]
 * [[User Settings File]]
+* [[Design Guidelines]]
 
 ## Testing
 * [[Code Testing]]

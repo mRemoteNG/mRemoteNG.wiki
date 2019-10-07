@@ -8,3 +8,8 @@ We may request that the .editorconfig changes be removed before the PR is accept
 - Please make use of simple types and var where possible
 - Prefer `using` over `.Dispose()`
 - Avoid nesting `using`
+- Place attributes on a separate line:
+  ```csharp
+  [Browsable(false)]
+  public RootPuttySessionsNodeInfo RootRootPuttySessionsInfo { get; set; }
+  ```

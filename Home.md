@@ -9,7 +9,7 @@ Hello, and welcome to the mRemoteNG wiki!
 Open source software is best when shared with others. This also applies to the work that goes into the software. Your ideas and passion are what make this software great!
 There are many ways that you can help improve mRemoteNG, even if you don't know how to program:
 
-- add documentation or "how-to" articles on the Wiki
+- add documentation or articles on the Wiki
 - answer support questions on the forum
 - add or improve a translation
 - submit a pull request for a bug or feature ticket

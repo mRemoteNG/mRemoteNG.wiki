@@ -5,7 +5,7 @@ Make sure that you have met at least all of the non-optional prerequisites.
    - .NET desktop development
 1. Microsoft .NET Framework 4.7
 1. Microsoft Terminal Service Client 6.0 or later
-   - Already included in all WIndows Versions > Windows XP SP2
+   - Already included in all Windows Versions > Windows XP SP2
 1. [Citrix ICA Client](https://www.citrix.com/downloads/citrix-receiver.html)
    - This provides several DLL files that are necessary to build mRemoteNG
 1. (**Optional**) If you would like to build the MSI installer project get [WiX toolset](https://wixtoolset.org/releases/) and the [WiX Toolset Visual Studio Extension](https://wixtoolset.org/releases/).

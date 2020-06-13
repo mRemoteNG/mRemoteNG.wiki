@@ -9,7 +9,7 @@ Make sure that you have met at least all of the non-optional prerequisites.
    - Already included in all Windows Versions > Windows XP SP2
 1. [Citrix ICA Client](https://www.citrix.com/downloads/citrix-receiver.html)
    - This provides several DLL files that are necessary to build mRemoteNG
-1. (**Optional**) If you would like to build the MSI installer project get [WiX toolset](https://wixtoolset.org/releases/) and the [WiX Toolset Visual Studio Extension](https://wixtoolset.org/releases/).
+1. (**Optional**) If you would like to build the MSI installer project get [WiX toolset](https://wixtoolset.org/releases/) and the [WiX Toolset Visual Studio Extension](https://wixtoolset.org/releases/) otherwise unload the _mRemoteNGInstaller_ project in VisualStudio.
    - Version 3.10 or higher required.
 1. (**Optional**) If you would like to build the Sphinx documentation install [Python](https://www.python.org/downloads/) and the following python modules:
    - sphinx

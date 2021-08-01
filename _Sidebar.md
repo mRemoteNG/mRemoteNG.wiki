@@ -1,8 +1,9 @@
 * [Home](.)
 * Contribute
-  * [Submitting Issues](Submitting-Issues)
+  * [How to Contribute](https://github.com/mRemoteNG/.github/blob/master/CONTRIBUTING.md)
   * [Development Environment](Development-Environment)
   * [Development Resources](Development-Resources)
+  * [Help with documentation](Help-with-documentation)
   * [Code Style](Code-Style)
   * [Translate](Translate)
 

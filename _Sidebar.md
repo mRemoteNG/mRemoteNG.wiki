@@ -12,9 +12,9 @@
   * [Release Checklist](Release-Checklist)
 
 * Developer Guides
-  * [Add Connection Property](Add_Connection-Property)
+  * [Add Connection Property](Add-Connection-Property)
   * [Credential Management System](Credential-Management-System)
-  * [Create New Credential Provider](Create-NewCredential-Provider)
+  * [Create New Credential Provider](Create-New-Credential-Provider)
   * [MSTSCAX Checklist](MSTSCAX-Checklist)
   * [User Settings File](User-Settings-File)
 

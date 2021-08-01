@@ -1,7 +1,7 @@
 * [Home](.)
 * Contribute
   * [Submitting Issues](Submitting_Issues)
-  * [Development Environment](Development_Environment)
+  * [Development Environment](Development-Environment)
   * [Development Resources](Development_Resources)
   * [Code Style](Code_Style)
   * [Translate](Translate)
